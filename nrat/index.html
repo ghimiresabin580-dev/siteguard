@@ -1,0 +1,1912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  =====================================================================
+  NEPAL RAPID ACTION TEAM (NRAT): single-file website
+  ---------------------------------------------------------------------
+  HOW PHOTOS WORK
+  Every photo points to a file in the "images/" folder next to this file
+  (for example images/hero.jpg). Until you add that file, a branded
+  placeholder marked "REPLACE WITH NRAT PHOTO" is drawn in its place.
+  Drop your photos in with the same file names and they appear on their
+  own. The full list of names is in images/README.md.
+
+  Search this file for "REPLACE" to find every placeholder:
+  contact details, links, quotes, logos and the form endpoint.
+  =====================================================================
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nepal Rapid Action Team (NRAT): Youth-led humanitarian response in Nepal</title>
+<meta name="description" content="Nepal Rapid Action Team (NRAT) is a youth-led, volunteer-powered humanitarian consortium that deploys trained volunteers to bring relief, health care, protection and hope to flood-affected communities in Nepal.">
+<meta name="keywords" content="NRAT, Nepal Rapid Action Team, Nepal floods 2026, humanitarian response Nepal, volunteer Nepal, disaster relief Nuwakot, Rasuwa, youth volunteers">
+<meta name="author" content="Nepal Rapid Action Team">
+<meta name="theme-color" content="#1C4E68">
+<!-- REPLACE: your real website address -->
+<link rel="canonical" href="https://www.example.org/">
+
+<!-- Open Graph (Facebook, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nepal Rapid Action Team">
+<meta property="og:title" content="When disaster strikes, we act. | Nepal Rapid Action Team">
+<meta property="og:description" content="Trained youth volunteers bringing relief, health care, protection and hope to flood-affected communities in Nepal. 275 families reached, 1,375+ people supported in health camps, 87+ volunteers trained.">
+<!-- REPLACE: absolute URLs to your site and a 1200x630 share image -->
+<meta property="og:url" content="https://www.example.org/">
+<meta property="og:image" content="https://www.example.org/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NRAT volunteers in yellow vests working with children in a flood-affected community">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ne_NP">
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="When disaster strikes, we act. | Nepal Rapid Action Team">
+<meta name="twitter:description" content="Youth-led humanitarian response in Nepal: relief, health, WASH, child protection and psychological first aid.">
+<meta name="twitter:image" content="https://www.example.org/images/og-image.jpg">
+
+<!-- Favicon: the three logo triangles (REPLACE with your logo file if you like) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='o' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23F28A2E'/%3E%3Cstop offset='1' stop-color='%23D9361E'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpolygon points='6,6 58,6 32,28' fill='%234DB3B3'/%3E%3Cpolygon points='6,58 58,58 32,36' fill='%233A8DB5'/%3E%3Cpolygon points='2,10 2,54 26,32' fill='url(%23o)'/%3E%3C/svg%3E">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Structured data for search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  "name": "Nepal Rapid Action Team",
+  "alternateName": "NRAT",
+  "url": "https://www.example.org/",
+  "logo": "https://www.example.org/images/logo.png",
+  "description": "A youth-led, volunteer-powered humanitarian response consortium in Nepal.",
+  "areaServed": ["Nuwakot, Nepal", "Rasuwa, Nepal"],
+  "sameAs": ["https://www.facebook.com/"]
+}
+</script>
+
+<script>
+  /* -------------------------------------------------------------------
+     Runs before anything renders.
+     1) Marks the page as JS-enabled (animations only apply with JS).
+     2) Draws a branded "REPLACE WITH NRAT PHOTO" placeholder for any
+        photo whose file is missing in images/.
+  ------------------------------------------------------------------- */
+  document.documentElement.classList.add('js');
+
+  function nratPlaceholder(label, w, h, dark) {
+    w = w || 1200; h = h || 800;
+    var esc = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/'/g, '&apos;'); };
+    var c1 = dark ? '#0F2633' : '#2A6F91', c2 = dark ? '#1C4E68' : '#4DB3B3';
+    var big = Math.max(18, Math.round(Math.min(w, h * 1.6) / (dark ? 60 : 20)));
+    var small = Math.max(12, Math.round(big * 0.6));
+    var svg =
+      "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 " + w + " " + h + "' preserveAspectRatio='xMidYMid slice'>" +
+      "<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='" + c1 + "'/><stop offset='1' stop-color='" + c2 + "'/></linearGradient></defs>" +
+      "<rect width='100%' height='100%' fill='url(#g)'/>" +
+      "<polygon points='0," + h + " " + (w * 0.38) + "," + h + " 0," + (h * 0.42) + "' fill='#E8562A' opacity='.55'/>" +
+      "<polygon points='" + w + ",0 " + (w * 0.62) + ",0 " + w + "," + (h * 0.5) + "' fill='#fff' opacity='.1'/>" +
+      (dark ? "" : "<polygon points='" + (w * 0.5 - big) + "," + (h * 0.5 - big * 2.6) + " " + (w * 0.5 + big) + "," + (h * 0.5 - big * 2.6) + " " + (w * 0.5) + "," + (h * 0.5 - big * 1.3) + "' fill='#fff' opacity='.85'/>") +
+      (dark ? "<g transform='translate(" + (w * 0.1) + "," + (h * 0.32) + ")' opacity='.75'>" : "<g>") +
+      "<text x='50%' y='" + (h * 0.5 + big * 0.2) + "' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='" + big + "' fill='#fff' letter-spacing='1'>REPLACE WITH NRAT PHOTO</text>" +
+      "<text x='50%' y='" + (h * 0.5 + big * 1.5) + "' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-size='" + small + "' fill='#fff' opacity='.85'>" + esc(label) + "</text></g>" +
+      "</svg>";
+    return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  }
+
+  // Catch image load errors anywhere on the page (capture phase, because "error" does not bubble).
+  document.addEventListener('error', function (e) {
+    var img = e.target;
+    if (!img || img.tagName !== 'IMG' || img.dataset.ph === undefined || img.dataset.phDone) return;
+    img.dataset.phDone = '1';
+    img.classList.add('is-placeholder');
+    img.src = nratPlaceholder(img.dataset.ph || img.alt, +img.getAttribute('width'), +img.getAttribute('height'), img.hasAttribute('data-ph-dark'));
+  }, true);
+</script>
+
+<style>
+/* =====================================================================
+   1. DESIGN TOKENS
+   Brand colours come from the NRAT logo. "-ink" shades are darker
+   versions used for text so it meets WCAG AA contrast on white.
+   ===================================================================== */
+:root{
+  --blue:#3A8DB5;          /* steel blue (main) */
+  --blue-ink:#2A6F91;      /* steel blue for text on white (5.5:1) */
+  --blue-deep:#1C4E68;
+  --navy:#0F2633;
+  --teal:#4DB3B3;
+  --teal-ink:#2B7A7A;
+  --accent:#E8562A;        /* warm orange-red (highlights, triangles) */
+  --accent-btn:#CF4520;    /* button orange: white text passes AA (4.6:1) */
+  --accent-hover:#B13A17;
+  --orange:#F28A2E;
+  --red:#D9361E;
+  --char:#2B2B2B;
+  --grey:#8E8E8E;
+  --grey-ink:#5B6168;      /* body grey text on white (6.3:1) */
+  --bg:#FFFFFF;
+  --bg-soft:#F3F6F8;
+  --line:#E2E8ED;
+
+  --f-display:'Barlow Condensed','Noto Sans Devanagari','Arial Narrow',sans-serif;
+  --f-body:'Inter','Noto Sans Devanagari',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+
+  --radius:20px;
+  --radius-sm:12px;
+  --shadow-sm:0 2px 8px rgba(15,38,51,.06);
+  --shadow:0 18px 40px -18px rgba(15,38,51,.28);
+  --shadow-lg:0 30px 70px -25px rgba(15,38,51,.4);
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --header-h:72px;
+  --gutter:clamp(16px,4vw,48px);
+}
+
+/* =====================================================================
+   2. BASE
+   ===================================================================== */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f-body);font-size:1rem;line-height:1.65;color:var(--char);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased}
+html[lang="ne"] body{line-height:1.8}
+img,svg,video{display:block;max-width:100%}
+img{height:auto}
+a{color:var(--blue-ink)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+h1,h2,h3,h4{font-family:var(--f-display);font-weight:800;line-height:1.02;margin:0;letter-spacing:.005em;color:var(--char)}
+html[lang="ne"] :is(h1,h2,h3,h4){line-height:1.3;letter-spacing:0}
+p{margin:0 0 1em}
+.container{width:min(1200px,100% - 2*var(--gutter));margin-inline:auto}
+section[id]{scroll-margin-top:calc(var(--header-h) - 1px)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip-link{position:fixed;left:16px;top:-80px;z-index:200;background:var(--char);color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600;transition:top .2s}
+.skip-link:focus{top:16px}
+
+/* =====================================================================
+   3. REUSABLE PIECES: buttons, eyebrows, triangle motif
+   ===================================================================== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:52px;padding:.85rem 1.6rem;border-radius:999px;border:2px solid transparent;font-weight:700;font-size:1rem;line-height:1.2;text-decoration:none;transition:transform .3s var(--ease),background-color .25s,color .25s,border-color .25s,box-shadow .3s;white-space:nowrap}
+.btn svg{width:18px;height:18px;transition:transform .3s var(--ease);flex:none}
+.btn:hover svg{transform:translateX(4px)}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--accent-btn);color:#fff;box-shadow:0 14px 30px -12px rgba(207,69,32,.75)}
+.btn-primary:hover{background:var(--accent-hover);transform:translateY(-2px);box-shadow:0 18px 36px -12px rgba(207,69,32,.85)}
+.btn-ghost{border-color:rgba(255,255,255,.75);color:#fff;background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:#fff;color:var(--char);border-color:#fff;transform:translateY(-2px)}
+.btn-outline{border-color:var(--blue-ink);color:var(--blue-ink);background:transparent}
+.btn-outline:hover{background:var(--blue-ink);color:#fff;transform:translateY(-2px)}
+.btn-white{background:#fff;color:var(--char)}
+.btn-white:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-sm{min-height:42px;padding:.55rem 1.1rem;font-size:.92rem}
+
+/* Small label above section titles, led by a logo triangle */
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;margin:0 0 1rem;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-ink)}
+html[lang="ne"] .eyebrow{letter-spacing:.02em;font-size:.92rem}
+.eyebrow::before{content:"";width:12px;height:12px;background:var(--accent);clip-path:polygon(0 0,100% 50%,0 100%);flex:none}
+.eyebrow.light{color:#9FD6EA}
+
+.section{position:relative;padding:clamp(80px,11vw,150px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(40px,6vw,72px)}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head.center .eyebrow{justify-content:center}
+.section-title{font-size:clamp(2.3rem,5.4vw,4rem);text-transform:uppercase}
+.section-lead{margin-top:1.25rem;font-size:clamp(1.05rem,1.6vw,1.2rem);color:var(--grey-ink);max-width:640px}
+.section-head.center .section-lead{margin-inline:auto}
+.hl{color:var(--accent)}
+
+/* Triangle bullet list */
+.tri-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.tri-list li{position:relative;padding-left:1.6rem}
+.tri-list li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;background:var(--accent);clip-path:polygon(0 0,100% 50%,0 100%)}
+.tri-list li:nth-child(3n+2)::before{background:var(--teal)}
+.tri-list li:nth-child(3n)::before{background:var(--blue)}
+
+/* Mountain-and-triangle divider placed at the bottom edge of a section.
+   Its fill (currentColor) is set to the next section's background. */
+.divider{position:absolute;left:0;right:0;bottom:-1px;height:clamp(44px,7vw,100px);pointer-events:none;z-index:2}
+.divider svg{width:100%;height:100%}
+
+/* Floating background triangles */
+.float-tri{position:absolute;pointer-events:none;opacity:.9;animation:floatY 9s ease-in-out infinite}
+.float-tri.slow{animation-duration:13s}
+@keyframes floatY{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-18px) rotate(6deg)}}
+
+/* Scroll reveal (only when JS is running) */
+.js .reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal.from-left{transform:translateX(-40px)}
+.js .reveal.from-right{transform:translateX(40px)}
+.js .reveal.zoom{transform:scale(.94)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* =====================================================================
+   4. LOADER: three logo triangles assembling
+   ===================================================================== */
+.loader{display:none}
+.js .loader{display:flex;position:fixed;inset:0;z-index:300;background:var(--navy);align-items:center;justify-content:center;transition:opacity .6s var(--ease),visibility .6s}
+.loader.done{opacity:0;visibility:hidden}
+.loader-mark{position:relative;width:72px;height:72px}
+.loader-mark i{position:absolute;inset:0;animation:triPop 1.4s var(--ease) infinite}
+.loader-mark .t1{background:var(--teal);clip-path:polygon(8% 8%,92% 8%,50% 44%);animation-delay:0s}
+.loader-mark .t2{background:linear-gradient(135deg,var(--orange),var(--red));clip-path:polygon(2% 14%,2% 86%,40% 50%);animation-delay:.18s}
+.loader-mark .t3{background:var(--blue);clip-path:polygon(8% 92%,92% 92%,50% 56%);animation-delay:.36s}
+@keyframes triPop{0%,100%{opacity:.25;transform:scale(.8)}40%{opacity:1;transform:scale(1)}}
+
+/* =====================================================================
+   5. HEADER / NAVIGATION
+   ===================================================================== */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:100;height:var(--header-h);transition:background-color .35s,box-shadow .35s,backdrop-filter .35s}
+.site-header .container{height:100%;display:flex;align-items:center;gap:1rem}
+.site-header.is-solid,.site-header.menu-open{background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);box-shadow:0 1px 0 var(--line),0 10px 30px -20px rgba(15,38,51,.3)}
+
+/* Logo colours change with the header state */
+.logo{display:flex;align-items:center;text-decoration:none;flex:none;--logo-rat:#fff;--logo-word:#BFE3F2;border-radius:8px}
+.logo svg{height:44px;width:auto}
+.is-solid .logo,.menu-open .logo,.logo.on-light{--logo-rat:#8E8E8E;--logo-word:#3A8DB5}
+
+.nav{margin-left:auto;display:none}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{position:relative;display:block;padding:.6rem .55rem;color:rgba(255,255,255,.92);text-decoration:none;font-weight:600;font-size:.9rem;white-space:nowrap;border-radius:8px;transition:color .2s}
+.nav a::after{content:"";position:absolute;left:50%;bottom:0;width:10px;height:7px;background:var(--accent);clip-path:polygon(50% 0,100% 100%,0 100%);transform:translateX(-50%) scale(0);transition:transform .3s var(--ease)}
+.nav a:hover,.nav a.active{color:#fff}
+.nav a.active::after,.nav a:hover::after{transform:translateX(-50%) scale(1)}
+.is-solid .nav a{color:var(--char)}
+.is-solid .nav a:hover,.is-solid .nav a.active{color:var(--blue-ink)}
+
+.header-actions{display:flex;align-items:center;gap:.6rem;margin-left:auto}
+.nav + .header-actions{margin-left:.6rem}
+.header-cta{display:none}
+
+/* EN / नेपाली toggle */
+.lang-toggle{display:inline-flex;align-items:center;padding:3px;border-radius:999px;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.08);font-size:.8rem;font-weight:700;color:#fff}
+.lang-toggle span{padding:.35rem .6rem;border-radius:999px;transition:background-color .25s,color .25s;line-height:1}
+.lang-toggle span:last-child{font-family:'Noto Sans Devanagari',sans-serif}
+.lang-toggle span.on{background:#fff;color:var(--char)}
+.is-solid .lang-toggle,.menu-open .lang-toggle{border-color:var(--line);color:var(--char);background:var(--bg-soft)}
+.is-solid .lang-toggle span.on,.menu-open .lang-toggle span.on{background:var(--blue-ink);color:#fff}
+
+/* Hamburger */
+.menu-btn{width:46px;height:46px;border-radius:12px;border:0;background:transparent;display:grid;place-items:center;color:#fff}
+.is-solid .menu-btn,.menu-open .menu-btn{color:var(--char)}
+.menu-btn span{display:block;width:22px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:transform .3s,background-color .3s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:22px;height:2px;background:currentColor;border-radius:2px;transition:transform .3s var(--ease)}
+.menu-btn span::before{top:-7px}.menu-btn span::after{top:7px}
+.menu-open .menu-btn span{background:transparent}
+.menu-open .menu-btn span::before{transform:translateY(7px) rotate(45deg)}
+.menu-open .menu-btn span::after{transform:translateY(-7px) rotate(-45deg)}
+
+/* Mobile drawer */
+.drawer{position:fixed;inset:var(--header-h) 0 0 0;z-index:99;background:#fff;padding:24px var(--gutter) 120px;overflow-y:auto;transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .3s var(--ease),transform .3s var(--ease),visibility .3s}
+.drawer.open{opacity:1;transform:none;visibility:visible}
+.drawer ul{list-style:none;margin:0 0 28px;padding:0}
+.drawer li{border-bottom:1px solid var(--line)}
+.drawer a.dlink{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;font-family:var(--f-display);font-weight:700;font-size:1.7rem;text-transform:uppercase;color:var(--char);text-decoration:none}
+.drawer a.dlink::after{content:"";width:12px;height:12px;background:var(--accent);clip-path:polygon(0 0,100% 50%,0 100%)}
+.drawer .btn{width:100%}
+
+@media (min-width:1200px){
+  .nav{display:block}
+  .header-actions{margin-left:0}
+  .header-cta{display:inline-flex}
+  .menu-btn,.drawer{display:none}
+}
+
+/* =====================================================================
+   6. HERO
+   ===================================================================== */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--navy);isolation:isolate}
+.hero-media{position:absolute;inset:0;z-index:-2}
+.hero-media img,.hero-media video{width:100%;height:100%;object-fit:cover;animation:kenburns 26s ease-in-out infinite alternate;transform-origin:60% 40%}
+@keyframes kenburns{from{transform:scale(1.04)}to{transform:scale(1.16) translate(-1.5%,-1%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(90deg,rgba(8,22,31,.92) 0%,rgba(8,22,31,.7) 42%,rgba(8,22,31,.25) 100%),
+  linear-gradient(0deg,rgba(8,22,31,.85) 0%,rgba(8,22,31,0) 45%)}
+.hero-inner{padding:calc(var(--header-h) + 60px) 0 clamp(120px,14vw,170px)}
+.hero-badge{display:inline-flex;align-items:center;gap:.6rem;padding:.45rem .95rem .45rem .7rem;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);font-size:.85rem;font-weight:600;margin-bottom:1.6rem}
+.pulse{position:relative;width:10px;height:10px;border-radius:50%;background:var(--accent);flex:none}
+.pulse::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--accent);animation:pulse 1.8s ease-out infinite}
+@keyframes pulse{to{transform:scale(3);opacity:0}}
+.hero h1{font-size:clamp(3.2rem,11vw,8.5rem);text-transform:uppercase;line-height:.9;color:#fff;max-width:11ch;letter-spacing:-.005em}
+html[lang="ne"] .hero h1{font-size:clamp(2.6rem,8vw,6rem);line-height:1.2;max-width:14ch}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line > span{display:inline-block}
+.js .hero h1 .line > span{animation:rise 1.1s var(--ease) both}
+.js .hero h1 .line:nth-child(2) > span{animation-delay:.15s}
+@keyframes rise{from{transform:translateY(105%)}to{transform:none}}
+.hero-sub{margin:1.6rem 0 2.2rem;max-width:560px;font-size:clamp(1.05rem,1.8vw,1.3rem);color:rgba(255,255,255,.88);line-height:1.6}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem}
+.js .hero-fade{animation:fadeUp 1s var(--ease) both;animation-delay:var(--d,.35s)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:clamp(44px,7vw,72px);max-width:680px;border-radius:16px;overflow:hidden;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.18)}
+.hero-stats div{padding:1rem 1.1rem;background:rgba(8,22,31,.45);backdrop-filter:blur(8px)}
+.hero-stats strong{display:block;font-family:var(--f-display);font-size:clamp(1.6rem,4vw,2.3rem);line-height:1}
+.hero-stats strong em{font-style:normal;color:var(--orange)}
+.hero-stats span{font-size:.8rem;color:rgba(255,255,255,.78);line-height:1.35;display:block;margin-top:.3rem}
+
+.hero-tris{position:absolute;right:-60px;top:18%;width:min(42vw,520px);aspect-ratio:1;z-index:-1;opacity:.85;display:none}
+@media (min-width:900px){.hero-tris{display:block}}
+.scroll-cue{position:absolute;left:50%;bottom:clamp(64px,8vw,96px);transform:translateX(-50%);display:none;flex-direction:column;align-items:center;gap:.4rem;color:rgba(255,255,255,.75);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;z-index:3}
+.scroll-cue i{width:14px;height:10px;background:currentColor;clip-path:polygon(0 0,100% 0,50% 100%);animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+@media (min-width:900px) and (min-height:760px){.scroll-cue{display:flex}}
+
+/* =====================================================================
+   7. ABOUT
+   ===================================================================== */
+.about-grid{display:grid;gap:clamp(48px,7vw,96px);align-items:center}
+@media (min-width:960px){.about-grid{grid-template-columns:1.02fr 1fr}}
+.collage{position:relative;padding:0 0 18% 0}
+.collage .ph-main{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);width:82%}
+.collage .ph-main img{width:100%;aspect-ratio:9/11;object-fit:cover}
+.collage .ph-small{position:absolute;right:0;bottom:0;width:52%;border-radius:var(--radius);overflow:hidden;border:8px solid #fff;box-shadow:var(--shadow-lg)}
+.collage .ph-small img{width:100%;aspect-ratio:7/6;object-fit:cover}
+.collage .tri-a{position:absolute;left:-26px;top:-26px;width:110px;z-index:-1}
+.collage-badge{position:absolute;left:6%;bottom:6%;z-index:2;background:var(--accent-btn);color:#fff;padding:1rem 1.25rem;border-radius:16px;box-shadow:var(--shadow);max-width:180px}
+.collage-badge strong{display:block;font-family:var(--f-display);font-size:2.6rem;line-height:1}
+.collage-badge span{font-size:.82rem;line-height:1.35;display:block}
+.about-copy .section-title{margin-bottom:1.4rem}
+.about-copy p{color:var(--grey-ink);font-size:1.08rem}
+.about-copy p.big{font-size:clamp(1.15rem,1.8vw,1.35rem);color:var(--char);font-weight:500;line-height:1.55}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.6rem 0 2rem;padding:0;list-style:none}
+.chip{display:inline-flex;align-items:center;gap:.45rem;padding:.45rem .85rem;border-radius:999px;background:var(--bg-soft);border:1px solid var(--line);font-size:.88rem;font-weight:600;color:var(--char)}
+.chip::before{content:"";width:8px;height:8px;background:var(--teal);clip-path:polygon(0 0,100% 50%,0 100%)}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin-bottom:2rem}
+.pillar{padding:1.1rem 1rem;border-radius:var(--radius-sm);background:#fff;border:1px solid var(--line);position:relative;overflow:hidden}
+.pillar::before{content:"";position:absolute;right:0;top:0;width:34px;height:34px;clip-path:polygon(0 0,100% 0,100% 100%);background:var(--c,var(--accent))}
+.pillar strong{display:block;font-family:var(--f-display);font-size:1.35rem;text-transform:uppercase;line-height:1.05}
+.pillar span{font-size:.82rem;color:var(--grey-ink);line-height:1.4;display:block;margin-top:.3rem}
+
+/* =====================================================================
+   8. IMPACT (dark band, animated counters)
+   ===================================================================== */
+.impact{background:radial-gradient(1200px 600px at 85% 0%,#1C4E68 0%,transparent 60%),linear-gradient(160deg,#10222D 0%,#0D1C25 100%);color:#fff;overflow:hidden}
+.impact .section-title{color:#fff}
+.impact .section-lead{color:rgba(255,255,255,.75)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,20px);position:relative;z-index:1}
+@media (min-width:900px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stat{position:relative;padding:clamp(1.2rem,2.5vw,2rem);border-radius:var(--radius);background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.025));border:1px solid rgba(255,255,255,.1);overflow:hidden;transition:transform .4s var(--ease),border-color .4s,background-color .4s}
+.stat:hover{transform:translateY(-6px);border-color:rgba(255,255,255,.25)}
+.stat::before{content:"";position:absolute;left:0;top:0;width:44px;height:44px;background:var(--c,var(--accent));clip-path:polygon(0 0,100% 0,0 100%);opacity:.95}
+.stat-num{font-family:var(--f-display);font-weight:800;font-size:clamp(2.6rem,6vw,4.4rem);line-height:1;margin-top:.6rem;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.stat-num .suffix{color:var(--orange)}
+.stat-label{margin:.6rem 0 0;color:rgba(255,255,255,.78);font-size:clamp(.85rem,1.3vw,.98rem);line-height:1.45}
+.impact-note{margin-top:2rem;font-size:.85rem;color:rgba(255,255,255,.55);text-align:center}
+
+/* =====================================================================
+   9. WHAT WE DO (service cards)
+   ===================================================================== */
+.services{background:var(--bg-soft)}
+.cards{display:grid;gap:clamp(14px,2vw,22px)}
+@media (min-width:620px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1080px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{position:relative;display:flex;flex-direction:column;padding:1.8rem 1.6rem 1.6rem;border-radius:var(--radius);background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm);overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .45s}
+.card::after{content:"";position:absolute;right:0;bottom:0;width:140px;height:140px;background:var(--c,var(--accent));clip-path:polygon(100% 0,100% 100%,0 100%);opacity:.08;transform:translate(40%,40%);transition:transform .6s var(--ease),opacity .6s}
+.card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:transparent}
+.card:hover::after{transform:none;opacity:.14}
+.card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.icon{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:color-mix(in srgb,var(--c,var(--accent)) 14%,#fff);color:var(--ci,var(--accent-btn));transition:transform .5s var(--ease),background-color .4s,color .4s}
+.icon svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card:hover .icon{transform:rotate(-8deg) scale(1.06);background:var(--ci,var(--accent-btn));color:#fff}
+.card-num{font-family:var(--f-display);font-weight:700;font-size:1rem;color:var(--grey);letter-spacing:.08em}
+.card h3{font-size:1.55rem;text-transform:uppercase;margin-bottom:.6rem}
+.card p{color:var(--grey-ink);font-size:.95rem;margin:0 0 1.2rem;flex:1}
+.card .tag{align-self:flex-start;display:inline-flex;align-items:center;gap:.4rem;padding:.35rem .7rem;border-radius:8px;background:var(--bg-soft);font-size:.8rem;font-weight:700;color:var(--char)}
+.card .tag b{color:var(--ci,var(--accent-btn))}
+
+/* =====================================================================
+   10. PROGRAMS (timeline)
+   ===================================================================== */
+.timeline{position:relative;list-style:none;margin:0;padding:0}
+.timeline::before{content:"";position:absolute;left:15px;top:0;bottom:0;width:2px;background:linear-gradient(var(--teal),var(--blue) 50%,var(--accent))}
+.t-item{position:relative;padding-left:48px;margin-bottom:clamp(28px,4vw,48px)}
+.t-item:last-child{margin-bottom:0}
+.t-marker{position:absolute;left:4px;top:26px;width:24px;height:24px;background:var(--accent);clip-path:polygon(0 0,100% 50%,0 100%);transition:transform .4s var(--ease)}
+.t-item:nth-child(3n+2) .t-marker{background:var(--teal)}
+.t-item:nth-child(3n) .t-marker{background:var(--blue)}
+.t-item:hover .t-marker{transform:scale(1.25)}
+.t-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .45s var(--ease),box-shadow .45s}
+.t-item:hover .t-card{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.t-media{position:relative;overflow:hidden}
+.t-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform 1.2s var(--ease)}
+.t-item:hover .t-media img{transform:scale(1.06)}
+.t-date{position:absolute;left:14px;top:14px;padding:.4rem .75rem;border-radius:10px;background:rgba(255,255,255,.95);font-weight:700;font-size:.8rem;color:var(--char);box-shadow:var(--shadow-sm)}
+.t-body{padding:1.4rem 1.5rem 1.6rem}
+.t-loc{display:flex;align-items:center;gap:.4rem;font-size:.82rem;font-weight:600;color:var(--teal-ink);margin-bottom:.5rem}
+.t-loc svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2}
+.t-body h3{font-size:clamp(1.45rem,2.4vw,1.8rem);text-transform:uppercase;margin-bottom:.6rem}
+.t-body p{color:var(--grey-ink);font-size:.96rem}
+.t-stats{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.t-stats span{padding:.35rem .7rem;border-radius:8px;background:var(--bg-soft);font-size:.8rem;font-weight:600}
+.t-stats b{color:var(--accent-btn);font-family:var(--f-display);font-size:1.05rem}
+@media (min-width:920px){
+  .timeline::before{left:50%;transform:translateX(-1px)}
+  .t-item{width:50%;padding:0 56px 0 0}
+  .t-item:nth-child(even){margin-left:50%;padding:0 0 0 56px}
+  .t-item:nth-child(odd) .t-marker{left:auto;right:-12px;clip-path:polygon(100% 0,0 50%,100% 100%)}
+  .t-item:nth-child(even) .t-marker{left:-12px}
+  .t-item:nth-child(n+2){margin-top:-90px}
+}
+
+/* =====================================================================
+   11. WHERE WE WORK (map)
+   ===================================================================== */
+.where{background:var(--bg-soft)}
+.where-grid{display:grid;gap:clamp(20px,3vw,32px)}
+@media (min-width:980px){.where-grid{grid-template-columns:1.45fr 1fr;align-items:start}}
+.map-wrap{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#DCE7EC;border:1px solid var(--line)}
+@media (min-width:980px){.map-wrap{position:sticky;top:calc(var(--header-h) + 20px)}}
+#map{height:clamp(360px,55vw,580px);width:100%}
+.map-fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:2rem;color:var(--grey-ink);font-size:.95rem}
+.map-tools{position:absolute;right:12px;bottom:28px;z-index:500;display:flex;gap:.5rem}
+.map-tools button{border:0;background:#fff;border-radius:10px;padding:.55rem .85rem;font-size:.82rem;font-weight:700;box-shadow:var(--shadow-sm);color:var(--char)}
+.map-tools button:hover{color:var(--blue-ink)}
+.map-hint{position:absolute;left:12px;top:12px;z-index:500;background:rgba(255,255,255,.95);padding:.45rem .75rem;border-radius:10px;font-size:.78rem;font-weight:600;box-shadow:var(--shadow-sm)}
+.locs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.loc{width:100%;text-align:left;display:grid;grid-template-columns:auto 1fr;gap:.2rem 1rem;padding:1.15rem 1.2rem;border-radius:16px;background:#fff;border:1.5px solid var(--line);transition:border-color .3s,box-shadow .3s,transform .3s var(--ease)}
+.loc:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.loc[aria-pressed="true"]{border-color:var(--accent);box-shadow:var(--shadow)}
+.loc-pin{grid-row:span 3;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 12%,#fff)}
+.loc-pin i{width:14px;height:12px;background:var(--accent);clip-path:polygon(0 0,100% 0,50% 100%)}
+.loc[aria-pressed="true"] .loc-pin{background:var(--accent)}
+.loc[aria-pressed="true"] .loc-pin i{background:#fff}
+.loc h3{font-size:1.3rem;text-transform:uppercase}
+.loc small{font-size:.8rem;font-weight:700;color:var(--teal-ink);letter-spacing:.02em}
+.loc p{margin:.35rem 0 0;font-size:.88rem;color:var(--grey-ink);line-height:1.5}
+
+/* Leaflet overrides */
+.nrat-pin-wrap{background:none!important;border:0!important}
+.nrat-pin{position:relative;width:30px;height:30px;filter:drop-shadow(0 6px 6px rgba(0,0,0,.3));transition:transform .3s var(--ease)}
+.nrat-pin span{position:absolute;inset:0;background:linear-gradient(180deg,var(--orange),var(--red));clip-path:polygon(0 0,100% 0,50% 100%)}
+.nrat-pin.active{transform:scale(1.3)}
+.nrat-pin.active span{background:linear-gradient(180deg,var(--teal),var(--blue))}
+.nrat-pin::after{content:"";position:absolute;left:50%;bottom:-6px;width:16px;height:6px;margin-left:-8px;border-radius:50%;background:rgba(232,86,42,.45);animation:pulse 2s ease-out infinite}
+.leaflet-popup-content-wrapper{border-radius:14px!important;box-shadow:var(--shadow)!important}
+.leaflet-popup-content{margin:14px 16px!important;font-family:var(--f-body);font-size:.85rem;line-height:1.5}
+.leaflet-popup-content strong{font-family:var(--f-display);font-size:1.2rem;text-transform:uppercase;display:block;line-height:1.1}
+.leaflet-popup-content em{font-style:normal;color:var(--teal-ink);font-weight:700;font-size:.78rem}
+
+/* =====================================================================
+   12. CONSORTIUM & PARTNERS (logo wall)
+   ===================================================================== */
+.logo-wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+@media (min-width:700px){.logo-wall{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1080px){.logo-wall{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.org{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.8rem;min-height:170px;padding:1.4rem 1rem;background:#fff;transition:background-color .3s}
+.org:hover{background:var(--bg-soft)}
+.org-mark{width:72px;height:72px;border-radius:18px;display:grid;place-items:center;font-family:var(--f-display);font-weight:800;font-size:1.25rem;letter-spacing:.02em;color:#fff;background:var(--c,var(--blue-ink));filter:grayscale(.15);transition:transform .4s var(--ease),filter .3s;position:relative;overflow:hidden}
+.org-mark::after{content:"";position:absolute;right:0;bottom:0;width:26px;height:26px;background:rgba(255,255,255,.25);clip-path:polygon(100% 0,100% 100%,0 100%)}
+.org:hover .org-mark{transform:translateY(-4px) rotate(-3deg);filter:none}
+.org img{max-height:72px;width:auto}
+.org > span:not(.org-mark){font-size:.86rem;font-weight:600;line-height:1.35;color:var(--char)}
+.org-cta{background:linear-gradient(140deg,var(--blue-deep),var(--blue-ink));color:#fff}
+.org-cta:hover{background:linear-gradient(140deg,var(--blue-deep),var(--blue))}
+.org-cta > span:not(.org-mark){color:#fff}
+.org-cta a{color:#fff;font-weight:700}
+.partners-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
+@media (min-width:860px){.partners-row{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.partner{display:flex;align-items:center;gap:.9rem;padding:1.1rem 1.2rem;border-radius:16px;background:var(--bg-soft);border:1px solid var(--line);transition:transform .3s var(--ease),box-shadow .3s}
+.partner:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.partner .org-mark{width:48px;height:48px;border-radius:12px;font-size:.95rem;flex:none}
+.partner > span:not(.org-mark){font-weight:600;font-size:.92rem;line-height:1.3}
+.subhead{display:flex;align-items:center;gap:1rem;margin:clamp(48px,6vw,72px) 0 0;font-family:var(--f-display);font-size:1.5rem;text-transform:uppercase}
+.subhead::after{content:"";flex:1;height:1px;background:var(--line)}
+
+/* =====================================================================
+   13. GALLERY (masonry + lightbox)
+   ===================================================================== */
+.gallery{background:var(--bg-soft)}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin-bottom:clamp(28px,4vw,44px)}
+.filter{border:1.5px solid var(--line);background:#fff;padding:.55rem 1.1rem;border-radius:999px;font-weight:600;font-size:.9rem;transition:all .25s}
+.filter:hover{border-color:var(--blue-ink);color:var(--blue-ink)}
+.filter[aria-pressed="true"]{background:var(--char);border-color:var(--char);color:#fff}
+.masonry{columns:2 150px;column-gap:12px}
+@media (min-width:700px){.masonry{columns:3 220px;column-gap:16px}}
+.m-item{break-inside:avoid;margin:0 0 12px;position:relative;border-radius:16px;overflow:hidden;cursor:zoom-in;background:#dde6eb}
+@media (min-width:700px){.m-item{margin-bottom:16px}}
+.m-item button{all:unset;display:block;width:100%;cursor:zoom-in}
+.m-item button:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.m-item img{width:100%;transition:transform .9s var(--ease),filter .5s}
+.m-item figcaption{position:absolute;inset:auto 0 0 0;padding:2.2rem 1rem .9rem;color:#fff;font-size:.82rem;font-weight:600;line-height:1.35;background:linear-gradient(0deg,rgba(8,22,31,.85),transparent);opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s var(--ease);pointer-events:none}
+.m-item:hover img{transform:scale(1.06)}
+.m-item:hover figcaption,.m-item:focus-within figcaption{opacity:1;transform:none}
+@media (hover:none){.m-item figcaption{opacity:1;transform:none;padding-top:1.6rem;font-size:.75rem}}
+.m-item.hide{display:none}
+.m-item.show{animation:fadeUp .5s var(--ease)}
+
+.lightbox{position:fixed;inset:0;z-index:250;background:rgba(6,16,22,.94);display:flex;align-items:center;justify-content:center;padding:64px 16px 90px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.lightbox.open{opacity:1;visibility:visible}
+.lightbox figure{margin:0;max-width:min(1100px,100%);max-height:100%;display:flex;flex-direction:column;align-items:center}
+.lightbox img{max-height:calc(100vh - 180px);max-height:calc(100svh - 180px);width:auto;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.5);transform:scale(.96);transition:transform .4s var(--ease)}
+.lightbox.open img{transform:none}
+.lightbox figcaption{color:#fff;margin-top:1rem;text-align:center;font-size:.95rem;max-width:640px}
+.lightbox figcaption small{display:block;color:rgba(255,255,255,.6);margin-top:.25rem}
+.lb-btn{position:absolute;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;display:grid;place-items:center;transition:background-color .25s}
+.lb-btn:hover{background:rgba(255,255,255,.2)}
+.lb-btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.lb-close{top:14px;right:14px}
+.lb-prev{left:14px;top:50%;transform:translateY(-50%)}
+.lb-next{right:14px;top:50%;transform:translateY(-50%)}
+@media (max-width:700px){.lb-prev,.lb-next{top:auto;bottom:20px;transform:none}.lb-prev{left:calc(50% - 64px)}.lb-next{right:calc(50% - 64px)}}
+
+/* =====================================================================
+   14. VOLUNTEER STORIES
+   ===================================================================== */
+.stories-track{display:grid;grid-auto-flow:column;grid-auto-columns:min(86%,380px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 20px;margin:0 -4px;scrollbar-width:thin}
+@media (min-width:980px){.stories-track{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible}}
+@media (min-width:1180px){.stories-track{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.story{scroll-snap-align:start;position:relative;display:flex;flex-direction:column;padding:2rem 1.6rem 1.6rem;border-radius:var(--radius);background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm);transition:transform .4s var(--ease),box-shadow .4s}
+.story:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.story-mark{width:42px;height:34px;margin-bottom:1rem;color:var(--c,var(--accent))}
+.story blockquote{margin:0 0 1.5rem;font-size:1.04rem;line-height:1.6;color:var(--char);flex:1}
+.story footer{display:flex;align-items:center;gap:.8rem;padding-top:1.1rem;border-top:1px solid var(--line)}
+.story footer img{width:48px;height:48px;border-radius:50%;object-fit:cover}
+.story footer strong{display:block;font-size:.95rem}
+.story footer span{font-size:.8rem;color:var(--grey-ink)}
+.placeholder-flag{position:absolute;top:14px;right:14px;padding:.25rem .55rem;border-radius:6px;background:#FFF1EA;color:#A3360F;font-size:.66rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:1px dashed #E8562A}
+
+/* =====================================================================
+   15. CTA BAND
+   ===================================================================== */
+.band{position:relative;overflow:hidden;background:linear-gradient(120deg,#C2401C 0%,#E8562A 55%,#F28A2E 100%);color:#fff;padding:clamp(64px,8vw,100px) 0}
+.band h2{color:#fff;font-size:clamp(2.2rem,6vw,4.6rem);text-transform:uppercase;max-width:14ch}
+.band p{font-size:1.15rem;max-width:520px;margin:1rem 0 2rem;color:rgba(255,255,255,.92)}
+.band .btn-primary{background:#fff;color:var(--accent-hover);box-shadow:0 14px 30px -12px rgba(0,0,0,.4)}
+.band .btn-primary:hover{background:var(--char);color:#fff}
+.band-tris{position:absolute;right:-40px;top:50%;transform:translateY(-50%);width:min(50vw,460px);opacity:.28}
+
+/* =====================================================================
+   16. JOIN US (form + partner/support)
+   ===================================================================== */
+.join{overflow:hidden}
+.join-grid{display:grid;gap:clamp(32px,5vw,64px)}
+@media (min-width:1000px){.join-grid{grid-template-columns:.9fr 1.1fr;align-items:start}}
+.join-aside .tri-list{margin:1.6rem 0 2.2rem;font-size:1.02rem}
+.side-cards{display:grid;gap:14px}
+@media (min-width:600px) and (max-width:999px){.side-cards{grid-template-columns:1fr 1fr}}
+.side-card{position:relative;overflow:hidden;padding:1.6rem;border-radius:var(--radius);color:#fff}
+.side-card h3{color:#fff;font-size:1.7rem;text-transform:uppercase;margin-bottom:.4rem}
+.side-card p{color:rgba(255,255,255,.85);font-size:.95rem;margin-bottom:1.2rem}
+.side-card::after{content:"";position:absolute;right:-20px;top:-20px;width:120px;height:120px;background:rgba(255,255,255,.12);clip-path:polygon(0 0,100% 0,100% 100%)}
+.side-card.partner-c{background:linear-gradient(140deg,var(--blue-deep),var(--blue))}
+.side-card.support-c{background:linear-gradient(140deg,var(--teal-ink),var(--teal))}
+
+.form-card{position:relative;padding:clamp(1.5rem,4vw,2.75rem);border-radius:24px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-lg)}
+.form-card::before{content:"";position:absolute;left:0;top:0;right:0;height:6px;border-radius:24px 24px 0 0;background:linear-gradient(90deg,var(--accent),var(--teal),var(--blue))}
+.form-card h3{font-size:clamp(1.8rem,3vw,2.3rem);text-transform:uppercase;margin-bottom:.3rem}
+.form-card > p{color:var(--grey-ink);margin-bottom:1.6rem}
+.f-grid{display:grid;gap:1rem 1.1rem}
+@media (min-width:640px){.f-grid{grid-template-columns:1fr 1fr}.f-full{grid-column:1/-1}}
+.field label,.field legend{display:block;font-weight:600;font-size:.92rem;margin-bottom:.4rem;padding:0}
+.field label .req,.field legend .req{color:var(--accent-btn)}
+.field fieldset{border:0;margin:0;padding:0;min-width:0}
+.input{width:100%;min-height:52px;padding:.8rem 1rem;border-radius:12px;border:1.5px solid #CFD8DE;background:#FBFCFD;font-size:1rem;transition:border-color .2s,box-shadow .2s,background-color .2s;-webkit-appearance:none;appearance:none}
+textarea.input{min-height:96px;resize:vertical}
+select.input{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%235B6168' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;background-size:12px;padding-right:2.6rem}
+.input:hover{border-color:#AEBCC5}
+.input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(58,141,181,.18);background:#fff}
+.field.invalid .input{border-color:#C62828;background:#FFF8F7}
+.field.valid .input{border-color:#2E8B57}
+.err{min-height:0;margin:.35rem 0 0;font-size:.82rem;color:#B71C1C;font-weight:500}
+.err:empty{display:none}
+.hint{font-size:.8rem;color:var(--grey-ink);margin:.35rem 0 0}
+
+.choice-group{display:flex;flex-wrap:wrap;gap:.5rem}
+.choice{position:relative}
+.choice input{position:absolute;opacity:0;width:1px;height:1px}
+.choice span{display:inline-flex;align-items:center;gap:.4rem;min-height:42px;padding:.5rem .95rem;border-radius:999px;border:1.5px solid #CFD8DE;background:#FBFCFD;font-size:.88rem;font-weight:500;cursor:pointer;transition:all .2s;user-select:none}
+.choice span::before{content:"";width:8px;height:8px;background:#B9C5CC;clip-path:polygon(0 0,100% 50%,0 100%);transition:background-color .2s}
+.choice span:hover{border-color:var(--blue)}
+.choice input:checked + span{background:color-mix(in srgb,var(--blue) 12%,#fff);border-color:var(--blue-ink);color:var(--blue-deep);font-weight:700}
+.choice input:checked + span::before{background:var(--accent)}
+.choice input:focus-visible + span{outline:3px solid var(--accent);outline-offset:2px}
+.field.invalid .choice span{border-color:#E0A39C}
+.consent{display:flex;gap:.7rem;align-items:flex-start;font-size:.9rem;color:var(--grey-ink);cursor:pointer}
+.consent input{width:22px;height:22px;margin:.1rem 0 0;accent-color:var(--accent-btn);flex:none}
+.form-actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:.6rem}
+.form-actions .btn{flex:1 1 260px}
+.form-actions small{color:var(--grey-ink);font-size:.8rem;flex:1 1 200px}
+.btn[aria-busy="true"]{pointer-events:none;opacity:.85}
+.btn[aria-busy="true"] svg{animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.thanks{text-align:center;padding:clamp(1rem,4vw,2.5rem) .5rem}
+.thanks:focus{outline:none}
+.thanks-mark{width:96px;height:96px;margin:0 auto 1.4rem;position:relative}
+.thanks-mark i{position:absolute;inset:0;animation:triIn .7s var(--ease) both}
+.thanks-mark .t1{background:var(--teal);clip-path:polygon(8% 8%,92% 8%,50% 44%)}
+.thanks-mark .t2{background:linear-gradient(135deg,var(--orange),var(--red));clip-path:polygon(2% 14%,2% 86%,40% 50%);animation-delay:.12s}
+.thanks-mark .t3{background:var(--blue);clip-path:polygon(8% 92%,92% 92%,50% 56%);animation-delay:.24s}
+@keyframes triIn{from{opacity:0;transform:scale(.4) rotate(-20deg)}to{opacity:1;transform:none}}
+.thanks h3{font-size:clamp(2rem,4vw,2.8rem);text-transform:uppercase;margin-bottom:.6rem}
+.thanks p{color:var(--grey-ink);max-width:440px;margin:0 auto 1.6rem}
+
+/* =====================================================================
+   17. CONTACT
+   ===================================================================== */
+.contact{background:var(--bg-soft)}
+.contact-grid{display:grid;gap:14px}
+@media (min-width:700px){.contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1080px){.contact-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.c-card{display:flex;flex-direction:column;gap:.35rem;padding:1.6rem;border-radius:var(--radius);background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--char);transition:transform .35s var(--ease),box-shadow .35s,border-color .35s}
+a.c-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+.c-card .icon{width:50px;height:50px;border-radius:14px;margin-bottom:.8rem}
+.c-card .icon svg{width:24px;height:24px}
+.c-card small{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--grey-ink)}
+.c-card strong{font-size:1.05rem;word-break:break-word}
+
+/* =====================================================================
+   18. FOOTER
+   ===================================================================== */
+.footer{background:#0B1A22;color:rgba(255,255,255,.72);padding:clamp(64px,8vw,96px) 0 0;position:relative;overflow:hidden}
+.footer a{color:rgba(255,255,255,.8);text-decoration:none;transition:color .2s}
+.footer a:hover{color:#fff}
+.f-top{display:grid;gap:40px;padding-bottom:48px}
+@media (min-width:800px){.f-top{grid-template-columns:1.4fr 1fr 1fr 1.2fr}}
+.footer .logo{margin-bottom:1.2rem}
+.footer p{font-size:.93rem;max-width:340px}
+.footer h4{color:#fff;font-size:1.15rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:1.1rem}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;font-size:.93rem}
+.socials{display:flex;gap:.6rem;margin-top:1.4rem}
+.socials a{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);transition:background-color .25s,transform .25s var(--ease)}
+.socials a:hover{background:var(--accent-btn);transform:translateY(-3px)}
+.socials svg{width:19px;height:19px;fill:currentColor}
+.f-bottom{display:flex;flex-wrap:wrap;gap:.8rem 2rem;justify-content:space-between;align-items:center;padding:22px 0 28px;border-top:1px solid rgba(255,255,255,.1);font-size:.85rem}
+.f-stripe{height:6px;background:linear-gradient(90deg,var(--accent) 0 33.3%,var(--teal) 33.3% 66.6%,var(--blue) 66.6%)}
+
+/* =====================================================================
+   19. MOBILE STICKY CTA + BACK TO TOP
+   ===================================================================== */
+.mobile-cta{position:fixed;left:0;right:0;bottom:0;z-index:90;display:flex;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 -10px 30px -12px rgba(15,38,51,.25);transform:translateY(0);transition:transform .4s var(--ease)}
+.mobile-cta.hidden{transform:translateY(110%)}
+.mobile-cta .btn{flex:1;min-height:50px}
+.mobile-cta .btn-call{flex:0 0 50px;padding:0;border-color:var(--line);color:var(--blue-ink)}
+.mobile-cta .btn-call svg{width:20px;height:20px}
+body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+@media (min-width:1200px){.mobile-cta{display:none}body{padding-bottom:0}}
+.to-top{position:fixed;right:22px;bottom:22px;z-index:90;width:50px;height:50px;border-radius:14px;border:0;background:var(--char);color:#fff;display:none;place-items:center;box-shadow:var(--shadow);opacity:0;transform:translateY(12px);transition:opacity .3s,transform .3s var(--ease),background-color .25s}
+.to-top.show{opacity:1;transform:none}
+.to-top:hover{background:var(--accent-btn)}
+.to-top i{width:16px;height:12px;background:currentColor;clip-path:polygon(50% 0,100% 100%,0 100%)}
+@media (min-width:1200px){.to-top{display:grid}}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:96px;z-index:260;transform:translate(-50%,20px);background:var(--char);color:#fff;padding:.85rem 1.2rem;border-radius:12px;font-size:.92rem;box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:all .35s var(--ease);max-width:calc(100% - 32px)}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* =====================================================================
+   20. REDUCED MOTION
+   ===================================================================== */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+
+<body>
+<!-- ==================== LOADER ==================== -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-mark"><i class="t1"></i><i class="t2"></i><i class="t3"></i></div>
+</div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ==================== SVG SPRITE: logo, gradients, icons ==================== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gOrange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F28A2E"/><stop offset="1" stop-color="#D9361E"/>
+    </linearGradient>
+  </defs>
+  <!--
+    LOGO (recreated in SVG from the brand description).
+    REPLACE: if you have the official logo as SVG/PNG, swap the <svg class="logo-svg">
+    in the header and footer for <img src="images/logo.svg" alt="Nepal Rapid Action Team">.
+  -->
+  <symbol id="logo" viewBox="0 0 232 64">
+    <polygon points="9,3 47,3 28,26" fill="#4DB3B3"/>
+    <polygon points="9,61 47,61 28,38" fill="#3A8DB5"/>
+    <polygon points="2,9 2,55 25,32" fill="url(#gOrange)"/>
+    <text x="52" y="50" font-family="'Barlow Condensed','Arial Narrow',Arial,sans-serif" font-weight="800" font-size="52" letter-spacing="1" style="fill:var(--logo-rat,#8E8E8E)">RAT</text>
+    <text x="136" y="28" font-family="'Barlow Condensed','Arial Narrow',Arial,sans-serif" font-weight="800" font-size="24" letter-spacing="3" style="fill:var(--logo-word,#3A8DB5)">NEPAL</text>
+    <text x="137" y="42" font-family="'Barlow Condensed','Arial Narrow',Arial,sans-serif" font-weight="700" font-size="11.5" letter-spacing="1.4" style="fill:var(--logo-word,#3A8DB5)">RAPID ACTION</text>
+    <text x="137" y="54" font-family="'Barlow Condensed','Arial Narrow',Arial,sans-serif" font-weight="700" font-size="11.5" letter-spacing="1.4" style="fill:var(--logo-word,#3A8DB5)">TEAM</text>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 42 34"><path fill="currentColor" d="M0 34V20.6C0 8.8 6.4 1.9 17.6 0l1.9 4.4C13 6.5 9.9 10.4 9.6 16H18v18H0zm23.5 0V20.6C23.5 8.8 29.9 1.9 41.1 0L43 4.4c-6.5 2.1-9.6 6-9.9 11.6h8.4v18H23.5z"/></symbol>
+  <symbol id="tris" viewBox="0 0 200 200">
+    <polygon points="30,10 190,10 110,85" fill="#4DB3B3"/>
+    <polygon points="30,190 190,190 110,115" fill="#3A8DB5"/>
+    <polygon points="0,30 0,170 85,100" fill="url(#gOrange)"/>
+  </symbol>
+</svg>
+
+<!-- ==================== HEADER ==================== -->
+<header class="site-header" id="header">
+  <div class="container">
+    <a href="#home" class="logo" aria-label="Nepal Rapid Action Team, back to top">
+      <svg class="logo-svg" viewBox="0 0 232 64" role="img" aria-hidden="true"><use href="#logo"/></svg>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="#home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#impact" data-i18n="nav.impact">Impact</a></li>
+        <li><a href="#what-we-do" data-i18n="nav.work">What We Do</a></li>
+        <li><a href="#programs" data-i18n="nav.programs">Programs</a></li>
+        <li><a href="#where" data-i18n="nav.where">Where We Work</a></li>
+        <li><a href="#join" data-i18n="nav.join">Join Us</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language to Nepali">
+        <span class="on" lang="en">EN</span><span lang="ne">नेपाली</span>
+      </button>
+      <a href="#join" class="btn btn-primary btn-sm header-cta"><span data-i18n="cta.volunteer">Join as a Volunteer</span></a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="drawer" id="drawer" aria-label="Mobile menu">
+  <ul>
+    <li><a class="dlink" href="#home" data-i18n="nav.home">Home</a></li>
+    <li><a class="dlink" href="#about" data-i18n="nav.about">About</a></li>
+    <li><a class="dlink" href="#impact" data-i18n="nav.impact">Impact</a></li>
+    <li><a class="dlink" href="#what-we-do" data-i18n="nav.work">What We Do</a></li>
+    <li><a class="dlink" href="#programs" data-i18n="nav.programs">Programs</a></li>
+    <li><a class="dlink" href="#where" data-i18n="nav.where">Where We Work</a></li>
+    <li><a class="dlink" href="#join" data-i18n="nav.join">Join Us</a></li>
+    <li><a class="dlink" href="#contact" data-i18n="nav.contact">Contact</a></li>
+  </ul>
+  <a href="#join" class="btn btn-primary"><span data-i18n="cta.volunteer">Join as a Volunteer</span><svg><use href="#i-arrow"/></svg></a>
+</div>
+
+<main id="main">
+
+<!-- ==================== 1. HERO ==================== -->
+<section class="hero" id="home" aria-labelledby="hero-title">
+  <div class="hero-media">
+    <!--
+      REPLACE WITH NRAT PHOTO: images/hero.jpg (at least 1920x1080, volunteers in yellow NRAT vests with children).
+      Prefer a slow video? Swap the <img> for:
+      <video autoplay muted loop playsinline poster="images/hero.jpg"><source src="images/hero.mp4" type="video/mp4"></video>
+    -->
+    <img src="images/hero.jpg" width="1920" height="1080" alt="NRAT volunteers in yellow vests working with children in a flood-affected community" fetchpriority="high" data-ph="Hero: volunteers in yellow NRAT vests with children" data-ph-dark>
+  </div>
+
+  <svg class="hero-tris float-tri slow" aria-hidden="true"><use href="#tris"/></svg>
+
+  <div class="container hero-inner">
+    <p class="hero-badge hero-fade" style="--d:.1s"><span class="pulse" aria-hidden="true"></span><span data-i18n="hero.badge">Active in the 2026 flood response · Nuwakot &amp; Rasuwa</span></p>
+    <h1 id="hero-title" data-i18n-html="hero.title"><span class="line"><span>When disaster</span></span><span class="line"><span>strikes, <span class="hl">we act.</span></span></span></h1>
+    <p class="hero-sub hero-fade" style="--d:.45s" data-i18n="hero.sub">Nepal Rapid Action Team mobilizes trained youth volunteers to bring relief, health care, protection and hope to flood-affected communities.</p>
+    <div class="hero-ctas hero-fade" style="--d:.6s">
+      <a href="#join" class="btn btn-primary"><span data-i18n="cta.volunteer">Join as a Volunteer</span><svg><use href="#i-arrow"/></svg></a>
+      <a href="#impact" class="btn btn-ghost"><span data-i18n="hero.impact">See Our Impact</span></a>
+    </div>
+    <div class="hero-stats hero-fade" style="--d:.8s">
+      <div><strong>275</strong><span data-i18n="hero.s1">families reached with relief</span></div>
+      <div><strong>1,375<em>+</em></strong><span data-i18n="hero.s2">people supported in health camps</span></div>
+      <div><strong>87<em>+</em></strong><span data-i18n="hero.s3">volunteers trained</span></div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About"><span>Scroll</span><i></i></a>
+
+  <div class="divider" style="color:#fff" aria-hidden="true">
+    <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+      <polygon points="1040,100 1180,22 1290,100" fill="#4DB3B3" opacity=".9"/>
+      <polygon points="140,100 260,38 380,100" fill="#E8562A" opacity=".9"/>
+      <path fill="currentColor" d="M0 100V66l120 22 140-50 170 50 190-38 160 44 170-58 150 46 120-30 220 44v14z"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ==================== 2. ABOUT ==================== -->
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="container about-grid">
+    <div class="collage reveal from-left">
+      <svg class="tri-a" aria-hidden="true"><use href="#tris"/></svg>
+      <div class="ph-main">
+        <!-- REPLACE WITH NRAT PHOTO: images/about-1.jpg (portrait, volunteers at a Volunteer Work Camp) -->
+        <img src="images/about-1.jpg" width="900" height="1100" loading="lazy" decoding="async" alt="NRAT volunteers at a Volunteer Work Camp in Nuwakot" data-ph="About: Volunteer Work Camp">
+      </div>
+      <div class="ph-small">
+        <!-- REPLACE WITH NRAT PHOTO: images/about-2.jpg (relief distribution) -->
+        <img src="images/about-2.jpg" width="700" height="600" loading="lazy" decoding="async" alt="Relief materials being handed to a flood-affected family" data-ph="About: relief distribution">
+      </div>
+      <div class="collage-badge"><strong>87+</strong><span data-i18n="about.badge">trained youth volunteers deployed</span></div>
+    </div>
+
+    <div class="about-copy">
+      <p class="eyebrow reveal" data-i18n="about.eyebrow">Who we are</p>
+      <h2 class="section-title reveal" style="--d:.05s" id="about-title" data-i18n="about.title">A consortium of Nepali organizations, powered by youth.</h2>
+      <p class="big reveal" style="--d:.1s" data-i18n="about.p1">NRAT is a consortium of Nepali organizations that runs relief distribution and Volunteer Work Camps in disaster-affected areas.</p>
+      <p class="reveal" style="--d:.15s" data-i18n="about.p2">During the 2026 floods, NRAT volunteers served in Bidur Municipality, Belkotgadhi, Trishuli and Nuwakot, and in Uttargaya Rural Municipality in Rasuwa.</p>
+      <ul class="chips reveal" style="--d:.2s" aria-label="Areas served">
+        <li class="chip">Bidur</li><li class="chip">Belkotgadhi</li><li class="chip">Trishuli</li><li class="chip">Nuwakot</li><li class="chip">Uttargaya, Rasuwa</li>
+      </ul>
+      <div class="pillars reveal" style="--d:.25s">
+        <div class="pillar" style="--c:var(--accent)"><strong data-i18n="about.r">Relief</strong><span data-i18n="about.rd">Food, shelter and essentials, fast</span></div>
+        <div class="pillar" style="--c:var(--teal)"><strong data-i18n="about.rc">Recovery</strong><span data-i18n="about.rcd">Health, WASH and safe spaces</span></div>
+        <div class="pillar" style="--c:var(--blue)"><strong data-i18n="about.e">Engagement</strong><span data-i18n="about.ed">Schools, families and follow-up</span></div>
+      </div>
+      <a href="#consortium" class="btn btn-outline reveal" style="--d:.3s"><span data-i18n="about.cta">Meet the consortium</span><svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 3. IMPACT ==================== -->
+<section class="section impact" id="impact" aria-labelledby="impact-title">
+  <svg class="float-tri" style="width:160px;left:-50px;top:12%;opacity:.12" aria-hidden="true"><use href="#tris"/></svg>
+  <svg class="float-tri slow" style="width:240px;right:-70px;bottom:8%;opacity:.1" aria-hidden="true"><use href="#tris"/></svg>
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow light reveal" data-i18n="impact.eyebrow">Impact in numbers</p>
+      <h2 class="section-title reveal" style="--d:.05s" id="impact-title" data-i18n="impact.title">The 2026 flood response at a glance</h2>
+      <p class="section-lead reveal" style="--d:.1s" data-i18n="impact.lead">Every number is a person, a family or a volunteer who showed up when it mattered.</p>
+    </div>
+
+    <!-- Counters: the number in the HTML is the final value (shown if JS is off). JS counts up to data-target. -->
+    <div class="stats">
+      <div class="stat reveal" style="--c:var(--accent)"><div class="stat-num"><span class="count" data-target="275">275</span></div><p class="stat-label" data-i18n="st.1">families reached with relief</p></div>
+      <div class="stat reveal" style="--d:.06s;--c:var(--teal)"><div class="stat-num"><span class="count" data-target="700">700</span><span class="suffix">+</span></div><p class="stat-label" data-i18n="st.2">people fed through the community kitchen</p></div>
+      <div class="stat reveal" style="--d:.12s;--c:var(--blue)"><div class="stat-num"><span class="count" data-target="1272">1,272</span></div><p class="stat-label" data-i18n="st.3">people reached through cholera prevention / Oral Cholera Vaccination</p></div>
+      <div class="stat reveal" style="--d:.18s;--c:var(--accent)"><div class="stat-num"><span class="count" data-target="1375">1,375</span><span class="suffix">+</span></div><p class="stat-label" data-i18n="st.4">people supported in health camps</p></div>
+      <div class="stat reveal" style="--c:var(--teal)"><div class="stat-num"><span class="count" data-target="450">450</span><span class="suffix">+</span></div><p class="stat-label" data-i18n="st.5">children reached through protection and recreation</p></div>
+      <div class="stat reveal" style="--d:.06s;--c:var(--blue)"><div class="stat-num"><span class="count" data-target="150">150</span><span class="suffix">+</span></div><p class="stat-label" data-i18n="st.6">people reached through WASH / handwashing</p></div>
+      <div class="stat reveal" style="--d:.12s;--c:var(--accent)"><div class="stat-num"><span class="count" data-target="87">87</span><span class="suffix">+</span></div><p class="stat-label" data-i18n="st.7">volunteers trained</p></div>
+      <div class="stat reveal" style="--d:.18s;--c:var(--teal)"><div class="stat-num"><span class="count" data-target="70">70</span><span class="suffix">+</span></div><p class="stat-label" data-i18n="st.8">volunteers trained in Psychological First Aid and humanitarian assistance</p></div>
+    </div>
+    <p class="impact-note reveal" data-i18n="impact.note">Figures from NRAT's 2026 flood response in Nuwakot and Rasuwa.</p>
+  </div>
+</section>
+
+<!-- ==================== 4. WHAT WE DO ==================== -->
+<section class="section services" id="what-we-do" aria-labelledby="work-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal" data-i18n="work.eyebrow">What we do</p>
+      <h2 class="section-title reveal" style="--d:.05s" id="work-title" data-i18n="work.title">From first relief to lasting recovery</h2>
+      <p class="section-lead reveal" style="--d:.1s" data-i18n="work.lead">Eight areas of work, delivered by trained volunteers alongside the communities they serve.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal" style="--c:#E8562A;--ci:#CF4520">
+        <div class="card-top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8M7.5 5.5l9 5"/></svg></div><span class="card-num">01</span></div>
+        <h3>Relief &amp; Basic Needs</h3>
+        <p>Rice, lentils, oil, tents, mosquito nets, hygiene and clothing materials delivered to flood-affected families.</p>
+        <span class="tag"><b>275</b> families</span>
+      </article>
+      <article class="card reveal" style="--d:.06s;--c:#4DB3B3;--ci:#2B7A7A">
+        <div class="card-top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/><path d="M3.5 12h4l2-3 3 6 2-3h6"/></svg></div><span class="card-num">02</span></div>
+        <h3>Health &amp; Vaccination</h3>
+        <p>Health camps with registration, vital signs, blood pressure and glucose checks, and referrals, plus cholera vaccination support.</p>
+        <span class="tag"><b>1,375+</b> people</span>
+      </article>
+      <article class="card reveal" style="--d:.12s;--c:#3A8DB5;--ci:#2A6F91">
+        <div class="card-top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7l5.7 5.6a8 8 0 1 1-11.4 0z"/><path d="M8.5 14a3.5 3.5 0 0 0 3.5 3.5"/></svg></div><span class="card-num">03</span></div>
+        <h3>WASH</h3>
+        <p>Handwashing awareness, plus toilet and bathroom facilities and a 5,000-litre water tank installed at Post Bahadur Bogati Park.</p>
+        <span class="tag"><b>5,000 L</b> water tank</span>
+      </article>
+      <article class="card reveal" style="--d:.18s;--c:#E8562A;--ci:#CF4520">
+        <div class="card-top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="9.5" r="2"/><path d="M8.5 15.5a3.5 3.5 0 0 1 7 0"/></svg></div><span class="card-num">04</span></div>
+        <h3>Child Protection</h3>
+        <p>Safe spaces, games, colouring and good-touch-bad-touch sessions that help children feel safe again.</p>
+        <span class="tag"><b>450+</b> children</span>
+      </article>
+      <article class="card reveal" style="--c:#4DB3B3;--ci:#2B7A7A">
+        <div class="card-top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M12 13.5l-2.6-2.5a1.6 1.6 0 0 1 2.3-2.3l.3.3.3-.3a1.6 1.6 0 0 1 2.3 2.3z"/></svg></div><span class="card-num">05</span></div>
+        <h3>MHPSS / Psychological First Aid</h3>
+        <p>One-to-one Psychological First Aid for people in distress, and oxygen concentrator support.</p>
+        <span class="tag"><b>70+</b> PFA-trained volunteers</span>
+      </article>
+      <article class="card reveal" style="--d:.06s;--c:#3A8DB5;--ci:#2A6F91">
+        <div class="card-top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20L12 4l9 16H3z"/><path d="M9 20l3-6 3 6"/><path d="M1 20h22"/></svg></div><span class="card-num">06</span></div>
+        <h3>Community Support &amp; Logistics</h3>
+        <p>Relocated 14 families and installed 15 tents at Bhaise; ropeway operations helped 100+ people cross between Bidur-3 and Bidur-5.</p>
+        <span class="tag"><b>100+</b> people via ropeway</span>
+      </article>
+      <article class="card reveal" style="--d:.12s;--c:#E8562A;--ci:#CF4520">
+        <div class="card-top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l6 8-6 8-6-8z"/><path d="M6 10h12M12 2v16"/><path d="M12 18c-.5 2-2.5 2.2-3.5 4"/></svg></div><span class="card-num">07</span></div>
+        <h3>Child &amp; Community Engagement</h3>
+        <p>267+ school attendances and 158+ tuition sessions, plus a Dashain kite-flying day that brought the community together.</p>
+        <span class="tag"><b>158+</b> tuition sessions</span>
+      </article>
+      <article class="card reveal" style="--d:.18s;--c:#4DB3B3;--ci:#2B7A7A">
+        <div class="card-top"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 4V2h6v2"/><circle cx="11.5" cy="12.5" r="2.5"/><path d="M13.4 14.4L16 17"/></svg></div><span class="card-num">08</span></div>
+        <h3>Specialized Assistance</h3>
+        <p>Household case studies to identify vulnerable families and follow up with the support they need.</p>
+        <span class="tag"><b>Household</b> follow-up</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 5. PROGRAMS (timeline, newest first) ==================== -->
+<section class="section" id="programs" aria-labelledby="programs-title">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow reveal" data-i18n="programs.eyebrow">Recent programs</p>
+      <h2 class="section-title reveal" style="--d:.05s" id="programs-title" data-i18n="programs.title">Fresh from the field</h2>
+      <p class="section-lead reveal" style="--d:.1s" data-i18n="programs.lead">Beyond emergency relief, our volunteers stay to run school and community programmes.</p>
+    </div>
+
+    <ol class="timeline">
+      <li class="t-item reveal">
+        <span class="t-marker" aria-hidden="true"></span>
+        <article class="t-card">
+          <div class="t-media">
+            <!-- REPLACE WITH NRAT PHOTO: images/program-idpd.jpg -->
+            <img src="images/program-idpd.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="Participants receiving white canes and power banks on International Day of Persons with Disabilities in Bidur-5" data-ph="International Day of Persons with Disabilities">
+            <span class="t-date">4 Dec 2026</span>
+          </div>
+          <div class="t-body">
+            <p class="t-loc"><svg aria-hidden="true"><use href="#i-pin"/></svg>Bidur-5, Nuwakot</p>
+            <h3>International Day of Persons with Disabilities</h3>
+            <p>Organized with the Nuwakot Handicapped Welfare Organization, with white canes and power banks distributed to participants.</p>
+            <div class="t-stats"><span><b>53</b> participants</span><span><b>15</b> white canes</span><span><b>52</b> power banks</span></div>
+          </div>
+        </article>
+      </li>
+      <li class="t-item reveal">
+        <span class="t-marker" aria-hidden="true"></span>
+        <article class="t-card">
+          <div class="t-media">
+            <!-- REPLACE WITH NRAT PHOTO: images/program-winter.jpg -->
+            <img src="images/program-winter.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="Students receiving winter clothes during the winterization distribution" data-ph="Winterization Cloth Distribution">
+            <span class="t-date">3 Dec 2026</span>
+          </div>
+          <div class="t-body">
+            <p class="t-loc"><svg aria-hidden="true"><use href="#i-pin"/></svg>Winterization support</p>
+            <h3>Winterization Cloth Distribution</h3>
+            <p>Winter clothes for students, supported by the Rotary Club of Bangalore Cantonment and implemented by the Rotary Club of Chandragiri.</p>
+            <div class="t-stats"><span><b>63</b> students</span></div>
+          </div>
+        </article>
+      </li>
+      <li class="t-item reveal">
+        <span class="t-marker" aria-hidden="true"></span>
+        <article class="t-card">
+          <div class="t-media">
+            <!-- REPLACE WITH NRAT PHOTO: images/program-16days.jpg -->
+            <img src="images/program-16days.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="Community members at an awareness session against gender-based violence" data-ph="16 Days of Activism against GBV">
+            <span class="t-date">25 Nov – 10 Dec 2026</span>
+          </div>
+          <div class="t-body">
+            <p class="t-loc"><svg aria-hidden="true"><use href="#i-pin"/></svg>Community session</p>
+            <h3>16 Days of Activism against Gender-Based Violence</h3>
+            <p>A community awareness session on preventing and responding to gender-based violence.</p>
+            <div class="t-stats"><span><b>1</b> community awareness session</span></div>
+          </div>
+        </article>
+      </li>
+      <li class="t-item reveal">
+        <span class="t-marker" aria-hidden="true"></span>
+        <article class="t-card">
+          <div class="t-media">
+            <!-- REPLACE WITH NRAT PHOTO: images/program-toilet-day.jpg -->
+            <img src="images/program-toilet-day.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="Students taking a sanitation pledge on World Toilet Day at Shree Shiwalaya Basic School" data-ph="World Toilet Day">
+            <span class="t-date">19 Nov 2026</span>
+          </div>
+          <div class="t-body">
+            <p class="t-loc"><svg aria-hidden="true"><use href="#i-pin"/></svg>Shree Shiwalaya Basic School, Rasuwa</p>
+            <h3>World Toilet Day</h3>
+            <p>An awareness talk, a sanitation pledge, a Tree of Hope and a handwashing session with students.</p>
+            <div class="t-stats"><span><b>53</b> students</span><span>Tree of Hope</span><span>Handwashing</span></div>
+          </div>
+        </article>
+      </li>
+      <li class="t-item reveal">
+        <span class="t-marker" aria-hidden="true"></span>
+        <article class="t-card">
+          <div class="t-media">
+            <!-- REPLACE WITH NRAT PHOTO: images/program-childrens-day.jpg -->
+            <img src="images/program-childrens-day.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="Children sharing a healthy breakfast on Children's Day at Shree Shiwalaya Basic School" data-ph="Children's Day">
+            <span class="t-date">2026</span><!-- REPLACE: add the exact date -->
+          </div>
+          <div class="t-body">
+            <p class="t-loc"><svg aria-hidden="true"><use href="#i-pin"/></svg>Shree Shiwalaya Basic School, Rasuwa</p>
+            <h3>Children's Day</h3>
+            <p>A school clean-up, a healthy breakfast and a quiz to celebrate the day with students.</p>
+            <div class="t-stats"><span><b>37</b> students</span><span>Clean-up</span><span>Quiz</span></div>
+          </div>
+        </article>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ==================== 6. WHERE WE WORK ==================== -->
+<section class="section where" id="where" aria-labelledby="where-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal" data-i18n="where.eyebrow">Where we work</p>
+      <h2 class="section-title reveal" style="--d:.05s" id="where-title" data-i18n="where.title">On the ground in Nuwakot &amp; Rasuwa</h2>
+      <p class="section-lead reveal" style="--d:.1s" data-i18n="where.lead">Tap a location to see it on the map.</p>
+    </div>
+
+    <div class="where-grid">
+      <div class="map-wrap reveal zoom">
+        <div id="map" role="region" aria-label="Map of NRAT working areas in Nepal"></div>
+        <div class="map-fallback" id="mapFallback">Loading map…</div>
+        <span class="map-hint" id="mapHint" hidden>Click the map to zoom with your mouse wheel</span>
+        <div class="map-tools"><button type="button" id="mapNepal">View all of Nepal</button><button type="button" id="mapAreas">Our areas</button></div>
+      </div>
+
+      <!-- Location cards. Map coordinates live in the LOCATIONS list in the script at the bottom. -->
+      <ul class="locs">
+        <li><button class="loc reveal" type="button" data-loc="bidur" aria-pressed="false">
+          <span class="loc-pin" aria-hidden="true"><i></i></span>
+          <h3>Bidur Municipality</h3><small>Nuwakot · Wards 3, 5, 10</small>
+          <p>Devighat, Chandra Jyoti Secondary School, Post Bahadur Bogati Park, Bhaise and others.</p>
+        </button></li>
+        <li><button class="loc reveal" style="--d:.05s" type="button" data-loc="belkot" aria-pressed="false">
+          <span class="loc-pin" aria-hidden="true"><i></i></span>
+          <h3>Belkotgadhi Municipality</h3><small>Nuwakot · Wards 7, 8</small>
+          <p>Mahadev Secondary School and Shree Siladevi Secondary School.</p>
+        </button></li>
+        <li><button class="loc reveal" style="--d:.1s" type="button" data-loc="trishuli" aria-pressed="false">
+          <span class="loc-pin" aria-hidden="true"><i></i></span>
+          <h3>Trishuli</h3><small>Nuwakot</small>
+          <p>Bandre.</p>
+        </button></li>
+        <li><button class="loc reveal" style="--d:.15s" type="button" data-loc="nuwakot" aria-pressed="false">
+          <span class="loc-pin" aria-hidden="true"><i></i></span>
+          <h3>Nuwakot</h3><small>Health partner site</small>
+          <p>Ayurveda &amp; Alternative Hospital.</p>
+        </button></li>
+        <li><button class="loc reveal" style="--d:.2s" type="button" data-loc="rasuwa" aria-pressed="false">
+          <span class="loc-pin" aria-hidden="true"><i></i></span>
+          <h3>Uttargaya, Rasuwa</h3><small>Rasuwa · Uttargaya-5</small>
+          <p>Lahrepauwa and Shree Shiwalaya Basic School.</p>
+        </button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 7. CONSORTIUM & PARTNERS ==================== -->
+<section class="section" id="consortium" aria-labelledby="members-title">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow reveal" data-i18n="members.eyebrow">Consortium members</p>
+      <h2 class="section-title reveal" style="--d:.05s" id="members-title" data-i18n="members.title">Stronger together</h2>
+      <p class="section-lead reveal" style="--d:.1s" data-i18n="members.lead">NRAT brings together Nepali organizations with deep roots in their communities.</p>
+    </div>
+
+    <!--
+      LOGO WALL. The coloured initials are stand-ins.
+      REPLACE each <span class="org-mark">…</span> with the member's logo, e.g.
+      <img src="images/logos/spw-urjaa.png" alt="SPW Urjaa Nepal logo" loading="lazy">
+    -->
+    <div class="logo-wall reveal">
+      <div class="org"><span class="org-mark" style="--c:#CF4520" aria-hidden="true">SPW</span><span>SPW Urjaa Nepal</span></div>
+      <div class="org"><span class="org-mark" style="--c:#2A6F91" aria-hidden="true">VSN</span><span>Volunteer Service in Nepal (VSN)</span></div>
+      <div class="org"><span class="org-mark" style="--c:#2B7A7A" aria-hidden="true">SETU</span><span>Setu Nepal</span></div>
+      <div class="org"><span class="org-mark" style="--c:#1C4E68" aria-hidden="true">TSEN</span><span>The Small Earth Nepal</span></div>
+      <div class="org"><span class="org-mark" style="--c:#B13A17" aria-hidden="true">CDS</span><span>Community Development Society (CDS) Nuwakot</span></div>
+      <div class="org"><span class="org-mark" style="--c:#2A6F91" aria-hidden="true">NHWO</span><span>Nuwakot Handicapped Welfare Organization</span></div>
+      <div class="org"><span class="org-mark" style="--c:#2B7A7A" aria-hidden="true">RAIDC</span><span>Rural Awareness and Infrastructure Development Centre (RAIDC)</span></div>
+      <div class="org org-cta"><span>Want to strengthen Nepal's humanitarian response?</span><a href="#join">Partner with us →</a></div>
+    </div>
+
+    <h3 class="subhead reveal" data-i18n="partners.title">Partners &amp; supporters</h3>
+    <!-- REPLACE: swap the initials for partner logos as above -->
+    <div class="partners-row">
+      <div class="partner reveal"><span class="org-mark" style="--c:#CF4520" aria-hidden="true">VoC</span><span>Voice of Children</span></div>
+      <div class="partner reveal" style="--d:.05s"><span class="org-mark" style="--c:#2A6F91" aria-hidden="true">VG</span><span>VG Foundation</span></div>
+      <div class="partner reveal" style="--d:.1s"><span class="org-mark" style="--c:#1C4E68" aria-hidden="true">RC</span><span>Rotary Club of Chandragiri</span></div>
+      <div class="partner reveal" style="--d:.15s"><span class="org-mark" style="--c:#2B7A7A" aria-hidden="true">RC</span><span>Rotary Club of Bangalore Cantonment</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 8. GALLERY ==================== -->
+<section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="section-head center">
+      <p class="eyebrow reveal" data-i18n="gallery.eyebrow">Gallery</p>
+      <h2 class="section-title reveal" style="--d:.05s" id="gallery-title" data-i18n="gallery.title">Moments from the field</h2>
+    </div>
+
+    <div class="filters reveal" role="group" aria-label="Filter photos">
+      <button class="filter" type="button" data-filter="all" aria-pressed="true" data-i18n="f.all">All</button>
+      <button class="filter" type="button" data-filter="relief" aria-pressed="false" data-i18n="f.relief">Relief</button>
+      <button class="filter" type="button" data-filter="health" aria-pressed="false" data-i18n="f.health">Health</button>
+      <button class="filter" type="button" data-filter="children" aria-pressed="false" data-i18n="f.children">Children</button>
+      <button class="filter" type="button" data-filter="wash" aria-pressed="false" data-i18n="f.wash">WASH</button>
+      <button class="filter" type="button" data-filter="events" aria-pressed="false" data-i18n="f.events">Events</button>
+    </div>
+
+    <!-- REPLACE WITH NRAT PHOTOS: images/gallery-01.jpg … gallery-12.jpg. Change data-cat to move a photo between filters. -->
+    <div class="masonry" id="masonry">
+      <figure class="m-item" data-cat="relief"><button type="button"><img src="images/gallery-01.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="Volunteers distributing rice and lentils to flood-affected families" data-ph="Relief distribution"></button><figcaption>Rice and lentils for flood-affected families</figcaption></figure>
+      <figure class="m-item" data-cat="health"><button type="button"><img src="images/gallery-02.jpg" width="800" height="600" loading="lazy" decoding="async" alt="A health camp volunteer checking a woman's blood pressure" data-ph="Health camp"></button><figcaption>Blood pressure checks at a health camp</figcaption></figure>
+      <figure class="m-item" data-cat="children"><button type="button"><img src="images/gallery-03.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Children colouring in a child-friendly safe space" data-ph="Child-friendly space"></button><figcaption>Colouring in a child-friendly space</figcaption></figure>
+      <figure class="m-item" data-cat="wash"><button type="button"><img src="images/gallery-04.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="A volunteer showing schoolchildren how to wash their hands" data-ph="Handwashing session"></button><figcaption>Handwashing awareness with students</figcaption></figure>
+      <figure class="m-item" data-cat="relief"><button type="button"><img src="images/gallery-05.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Volunteers installing tents for relocated families at Bhaise" data-ph="Tents at Bhaise"></button><figcaption>Installing tents for relocated families at Bhaise</figcaption></figure>
+      <figure class="m-item" data-cat="events"><button type="button"><img src="images/gallery-06.jpg" width="800" height="900" loading="lazy" decoding="async" alt="Children and volunteers flying kites during Dashain" data-ph="Dashain kite-flying day"></button><figcaption>Dashain kite-flying day</figcaption></figure>
+      <figure class="m-item" data-cat="health"><button type="button"><img src="images/gallery-07.jpg" width="800" height="1000" loading="lazy" decoding="async" alt="Volunteers supporting an Oral Cholera Vaccination campaign" data-ph="Cholera vaccination"></button><figcaption>Supporting Oral Cholera Vaccination</figcaption></figure>
+      <figure class="m-item" data-cat="children"><button type="button"><img src="images/gallery-08.jpg" width="800" height="600" loading="lazy" decoding="async" alt="Children playing games led by NRAT volunteers" data-ph="Games and recreation"></button><figcaption>Games and recreation for children</figcaption></figure>
+      <figure class="m-item" data-cat="wash"><button type="button"><img src="images/gallery-09.jpg" width="800" height="800" loading="lazy" decoding="async" alt="The 5,000-litre water tank installed at Post Bahadur Bogati Park" data-ph="Water tank, Post Bahadur Bogati Park"></button><figcaption>The 5,000-litre water tank at Post Bahadur Bogati Park</figcaption></figure>
+      <figure class="m-item" data-cat="events"><button type="button"><img src="images/gallery-10.jpg" width="800" height="600" loading="lazy" decoding="async" alt="White canes being handed out on International Day of Persons with Disabilities" data-ph="Day of Persons with Disabilities"></button><figcaption>International Day of Persons with Disabilities, Bidur-5</figcaption></figure>
+      <figure class="m-item" data-cat="relief"><button type="button"><img src="images/gallery-11.jpg" width="800" height="900" loading="lazy" decoding="async" alt="Volunteers serving hot meals at the community kitchen" data-ph="Community kitchen"></button><figcaption>Hot meals from the community kitchen</figcaption></figure>
+      <figure class="m-item" data-cat="events"><button type="button"><img src="images/gallery-12.jpg" width="800" height="700" loading="lazy" decoding="async" alt="Students taking the World Toilet Day pledge at Shree Shiwalaya Basic School" data-ph="World Toilet Day pledge"></button><figcaption>World Toilet Day pledge, Rasuwa</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 9. VOLUNTEER STORIES ==================== -->
+<section class="section" id="stories" aria-labelledby="stories-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal" data-i18n="stories.eyebrow">Volunteer stories</p>
+      <h2 class="section-title reveal" style="--d:.05s" id="stories-title" data-i18n="stories.title">In their own words</h2>
+    </div>
+
+    <!-- REPLACE: all four quotes, names, roles and photos below are PLACEHOLDERS. Delete the .placeholder-flag spans once replaced. -->
+    <div class="stories-track">
+      <figure class="story reveal" style="--c:var(--accent)">
+        <span class="placeholder-flag">Placeholder</span>
+        <svg class="story-mark" aria-hidden="true"><use href="#i-quote"/></svg>
+        <blockquote>[PLACEHOLDER QUOTE] Replace with a real volunteer's words, for example what they saw on their first day in Bidur and what kept them going.</blockquote>
+        <footer><img src="images/volunteer-1.jpg" width="96" height="96" loading="lazy" alt="Portrait of volunteer (placeholder)" data-ph="Volunteer 1"><div><strong>[Volunteer name]</strong><span>Relief volunteer, Bidur</span></div></footer>
+      </figure>
+      <figure class="story reveal" style="--d:.06s;--c:var(--teal)">
+        <span class="placeholder-flag">Placeholder</span>
+        <svg class="story-mark" aria-hidden="true"><use href="#i-quote"/></svg>
+        <blockquote>[PLACEHOLDER QUOTE] Replace with a story from a health camp volunteer: a patient they helped, a referral that mattered.</blockquote>
+        <footer><img src="images/volunteer-2.jpg" width="96" height="96" loading="lazy" alt="Portrait of volunteer (placeholder)" data-ph="Volunteer 2"><div><strong>[Volunteer name]</strong><span>Health camp volunteer</span></div></footer>
+      </figure>
+      <figure class="story reveal" style="--d:.12s;--c:var(--blue)">
+        <span class="placeholder-flag">Placeholder</span>
+        <svg class="story-mark" aria-hidden="true"><use href="#i-quote"/></svg>
+        <blockquote>[PLACEHOLDER QUOTE] Replace with a reflection from a child-protection volunteer about the safe space and the children's laughter.</blockquote>
+        <footer><img src="images/volunteer-3.jpg" width="96" height="96" loading="lazy" alt="Portrait of volunteer (placeholder)" data-ph="Volunteer 3"><div><strong>[Volunteer name]</strong><span>Child protection volunteer</span></div></footer>
+      </figure>
+      <figure class="story reveal" style="--d:.18s;--c:var(--accent)">
+        <span class="placeholder-flag">Placeholder</span>
+        <svg class="story-mark" aria-hidden="true"><use href="#i-quote"/></svg>
+        <blockquote>[PLACEHOLDER QUOTE] Replace with words from a PFA-trained volunteer on listening, care and what the training taught them.</blockquote>
+        <footer><img src="images/volunteer-4.jpg" width="96" height="96" loading="lazy" alt="Portrait of volunteer (placeholder)" data-ph="Volunteer 4"><div><strong>[Volunteer name]</strong><span>PFA volunteer, Rasuwa</span></div></footer>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CTA BAND ==================== -->
+<section class="band" aria-labelledby="band-title">
+  <svg class="band-tris float-tri slow" aria-hidden="true"><use href="#tris"/></svg>
+  <div class="container">
+    <h2 class="reveal" id="band-title" data-i18n="band.title">The next disaster won't wait. Neither do we.</h2>
+    <p class="reveal" style="--d:.08s" data-i18n="band.p">Train with NRAT today, and be ready to stand with a community when it needs you most.</p>
+    <a href="#join" class="btn btn-primary reveal" style="--d:.14s"><span data-i18n="cta.volunteer">Join as a Volunteer</span><svg><use href="#i-arrow"/></svg></a>
+  </div>
+</section>
+
+<!-- ==================== 10. JOIN US ==================== -->
+<section class="section join" id="join" aria-labelledby="join-title">
+  <svg class="float-tri" style="width:200px;left:-80px;bottom:10%;opacity:.08" aria-hidden="true"><use href="#tris"/></svg>
+  <div class="container join-grid">
+    <div class="join-aside">
+      <p class="eyebrow reveal" data-i18n="join.eyebrow">Join us</p>
+      <h2 class="section-title reveal" style="--d:.05s" id="join-title" data-i18n="join.title">Be there for the next response</h2>
+      <p class="section-lead reveal" style="--d:.1s" data-i18n="join.lead">Whatever your skills, there is a place for you in NRAT.</p>
+      <ul class="tri-list reveal" style="--d:.15s">
+        <li data-i18n="join.b1">Get trained in Psychological First Aid and humanitarian assistance</li>
+        <li data-i18n="join.b2">Serve in Volunteer Work Camps in disaster-affected communities</li>
+        <li data-i18n="join.b3">Join a network of 87+ trained youth volunteers</li>
+      </ul>
+
+      <div class="side-cards">
+        <div class="side-card partner-c reveal">
+          <h3 data-i18n="join.partner">Partner with us</h3>
+          <p data-i18n="join.partnerp">Organizations, local governments and donors: let's plan the next response together.</p>
+          <!-- REPLACE: partnership email -->
+          <a class="btn btn-white btn-sm" href="mailto:partnerships@example.org?subject=Partnership%20with%20NRAT"><span data-i18n="join.partner">Partner with us</span><svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="side-card support-c reveal" style="--d:.06s">
+          <h3 data-i18n="join.support">Support us</h3>
+          <p data-i18n="join.supportp">Fund relief kits, health camps and volunteer training, or donate goods.</p>
+          <!-- REPLACE: link to your donation page or bank details -->
+          <a class="btn btn-white btn-sm" href="mailto:support@example.org?subject=Supporting%20NRAT"><span data-i18n="join.support">Support us</span><svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-card reveal from-right">
+      <!--
+        VOLUNTEER FORM
+        REPLACE: to receive sign-ups, put your form endpoint in action="" (for example a
+        Formspree, Getform or Google Apps Script URL). With action empty, the form
+        validates and shows the thank-you message but sends nothing.
+      -->
+      <form id="volunteerForm" action="" method="post" novalidate>
+        <h3 data-i18n="form.title">Volunteer sign-up</h3>
+        <p data-i18n="form.lead">It takes two minutes. Our volunteer coordinator will get in touch.</p>
+        <div class="f-grid">
+          <div class="field">
+            <label for="f-name"><span data-i18n="f.name">Full name</span> <span class="req" aria-hidden="true">*</span></label>
+            <input class="input" id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+            <p class="err" id="e-name" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-phone"><span data-i18n="f.phone">Phone</span> <span class="req" aria-hidden="true">*</span></label>
+            <input class="input" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="98XXXXXXXX" required aria-describedby="e-phone">
+            <p class="err" id="e-phone" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-email"><span data-i18n="f.email">Email</span> <span class="req" aria-hidden="true">*</span></label>
+            <input class="input" id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="e-email">
+            <p class="err" id="e-email" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-district"><span data-i18n="f.district">District</span> <span class="req" aria-hidden="true">*</span></label>
+            <select class="input" id="f-district" name="district" required aria-describedby="e-district">
+              <option value="" data-i18n="f.choose">Choose your district</option>
+              <!-- The 77 districts are added by the script, grouped by province -->
+            </select>
+            <p class="err" id="e-district" aria-live="polite"></p>
+          </div>
+          <div class="field f-full" id="skillsField">
+            <fieldset aria-describedby="e-skills">
+              <legend><span data-i18n="f.skills">Skills</span> <span class="req" aria-hidden="true">*</span> <span class="hint" style="display:inline" data-i18n="f.skillsHint">(choose any)</span></legend>
+              <div class="choice-group">
+                <label class="choice"><input type="checkbox" name="skills" value="First aid"><span>First aid</span></label>
+                <label class="choice"><input type="checkbox" name="skills" value="Medical / health"><span>Medical / health</span></label>
+                <label class="choice"><input type="checkbox" name="skills" value="Psychosocial support"><span>Psychosocial support</span></label>
+                <label class="choice"><input type="checkbox" name="skills" value="Teaching / child activities"><span>Teaching / child activities</span></label>
+                <label class="choice"><input type="checkbox" name="skills" value="Logistics / driving"><span>Logistics / driving</span></label>
+                <label class="choice"><input type="checkbox" name="skills" value="WASH / construction"><span>WASH / construction</span></label>
+                <label class="choice"><input type="checkbox" name="skills" value="Cooking"><span>Cooking</span></label>
+                <label class="choice"><input type="checkbox" name="skills" value="Photo / media"><span>Photo / media</span></label>
+                <label class="choice"><input type="checkbox" name="skills" value="Data / IT"><span>Data / IT</span></label>
+                <label class="choice"><input type="checkbox" name="skills" value="Other"><span>Other</span></label>
+              </div>
+            </fieldset>
+            <p class="err" id="e-skills" aria-live="polite"></p>
+          </div>
+          <div class="field f-full" id="availField">
+            <fieldset aria-describedby="e-avail">
+              <legend><span data-i18n="f.avail">Availability</span> <span class="req" aria-hidden="true">*</span></legend>
+              <div class="choice-group">
+                <label class="choice"><input type="radio" name="availability" value="Immediately"><span>Immediately</span></label>
+                <label class="choice"><input type="radio" name="availability" value="Weekends"><span>Weekends</span></label>
+                <label class="choice"><input type="radio" name="availability" value="1-2 week deployment"><span>1–2 week deployment</span></label>
+                <label class="choice"><input type="radio" name="availability" value="1 month or more"><span>1 month or more</span></label>
+                <label class="choice"><input type="radio" name="availability" value="On call for emergencies"><span>On call for emergencies</span></label>
+              </div>
+            </fieldset>
+            <p class="err" id="e-avail" aria-live="polite"></p>
+          </div>
+          <div class="field f-full">
+            <label for="f-msg" data-i18n="f.msg">Anything else we should know? (optional)</label>
+            <textarea class="input" id="f-msg" name="message" rows="3"></textarea>
+          </div>
+          <div class="field f-full" id="consentField">
+            <label class="consent"><input type="checkbox" id="f-consent" name="consent" value="yes" aria-describedby="e-consent"><span data-i18n="f.consent">I agree that NRAT may contact me about volunteering and keep my details for that purpose.</span></label>
+            <p class="err" id="e-consent" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit" id="submitBtn"><span data-i18n="f.submit">Sign me up</span><svg><use href="#i-arrow"/></svg></button>
+          <small data-i18n="f.privacy">We never share your details.</small>
+        </div>
+      </form>
+
+      <div class="thanks" id="thanks" hidden tabindex="-1" role="status">
+        <div class="thanks-mark" aria-hidden="true"><i class="t1"></i><i class="t2"></i><i class="t3"></i></div>
+        <h3 id="thanksTitle">Dhanyabad!</h3>
+        <p id="thanksText">Your registration is in. Our volunteer coordinator will contact you soon about training and the next deployment.</p>
+        <button class="btn btn-outline" type="button" id="againBtn"><span data-i18n="f.again">Register another volunteer</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 11. CONTACT ==================== -->
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal" data-i18n="contact.eyebrow">Contact</p>
+      <h2 class="section-title reveal" style="--d:.05s" id="contact-title" data-i18n="contact.title">Let's talk</h2>
+      <p class="section-lead reveal" style="--d:.1s" data-i18n="contact.lead">Partners, donors, local bodies and volunteers: we'd love to hear from you.</p>
+    </div>
+    <div class="contact-grid">
+      <!-- REPLACE: email -->
+      <a class="c-card reveal" href="mailto:info@example.org" style="--c:#E8562A;--ci:#CF4520">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+        <small data-i18n="c.email">Email</small><strong>info@example.org</strong>
+      </a>
+      <!-- REPLACE: phone (keep the tel: link in international format) -->
+      <a class="c-card reveal" style="--d:.05s;--c:#4DB3B3;--ci:#2B7A7A" href="tel:+9779800000000">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+        <small data-i18n="c.phone">Phone</small><strong>+977 98XXXXXXXX</strong>
+      </a>
+      <!-- REPLACE: Facebook page URL -->
+      <a class="c-card reveal" style="--d:.1s;--c:#3A8DB5;--ci:#2A6F91" href="https://www.facebook.com/" target="_blank" rel="noopener">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v7h4v-7h3l.5-4h-3.5V9c0-.6.4-1 1-1z"/></svg></span>
+        <small>Facebook</small><strong>facebook.com/[your-page]</strong>
+      </a>
+      <div class="c-card reveal" style="--d:.15s;--c:#E8562A;--ci:#CF4520">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+        <small data-i18n="c.field">Field operations</small><strong>Nuwakot &amp; Rasuwa, Nepal</strong><!-- REPLACE: office address if you have one -->
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="f-top">
+      <div>
+        <a href="#home" class="logo" aria-label="Nepal Rapid Action Team, back to top"><svg class="logo-svg" viewBox="0 0 232 64" aria-hidden="true"><use href="#logo"/></svg></a>
+        <p data-i18n="footer.about">A youth-led, volunteer-powered humanitarian response consortium bringing relief, recovery and hope to disaster-affected communities in Nepal.</p>
+        <!-- REPLACE: social links (remove any you don't use) -->
+        <div class="socials">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="NRAT on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V9c0-.6.4-1 1-1z"/></svg></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="NRAT on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4 2.3 2.3 4 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.2 3.9 1.9 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.9-.2 5.6-1.9 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1C21.7 4 20 2.3 16.1 2.1 15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2.8.1 4 1.4 4.1 4.1.1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.7-1.3 4-4.1 4.1-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.8-.1-4-1.4-4.1-4.1-.1-1-.1-1.3-.1-4s0-3 .1-4C4 5.3 5.2 4 8 3.9c1-.1 1.3-.1 4-.1z"/></svg></a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="NRAT on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M23 7.5a3 3 0 0 0-2.1-2.1C19 5 12 5 12 5s-7 0-8.9.4A3 3 0 0 0 1 7.5 31 31 0 0 0 .6 12a31 31 0 0 0 .4 4.5 3 3 0 0 0 2.1 2.1C5 19 12 19 12 19s7 0 8.9-.4a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-4.5 31 31 0 0 0-.4-4.5zM9.8 15V9l5.7 3z"/></svg></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="NRAT on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+          <a href="https://x.com/" target="_blank" rel="noopener" aria-label="NRAT on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8 8 10.2h-6.3l-4.9-6.4L5.3 21H2.2l7.3-8.3L1.8 3h6.4l4.4 5.9zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4 data-i18n="footer.links">Quick links</h4>
+        <ul>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#impact" data-i18n="nav.impact">Impact</a></li>
+          <li><a href="#what-we-do" data-i18n="nav.work">What We Do</a></li>
+          <li><a href="#programs" data-i18n="nav.programs">Programs</a></li>
+          <li><a href="#where" data-i18n="nav.where">Where We Work</a></li>
+          <li><a href="#gallery" data-i18n="footer.gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.involved">Get involved</h4>
+        <ul>
+          <li><a href="#join" data-i18n="cta.volunteer">Join as a Volunteer</a></li>
+          <li><a href="mailto:partnerships@example.org" data-i18n="join.partner">Partner with us</a></li><!-- REPLACE -->
+          <li><a href="mailto:support@example.org" data-i18n="join.support">Support us</a></li><!-- REPLACE -->
+          <li><a href="#consortium" data-i18n="footer.members">Consortium members</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="nav.contact">Contact</h4>
+        <ul>
+          <li><a href="mailto:info@example.org">info@example.org</a></li><!-- REPLACE -->
+          <li><a href="tel:+9779800000000">+977 98XXXXXXXX</a></li><!-- REPLACE -->
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook page</a></li><!-- REPLACE -->
+          <li>Nuwakot &amp; Rasuwa, Nepal</li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 Nepal Rapid Action Team</span>
+      <span lang="ne" style="font-family:'Noto Sans Devanagari',sans-serif">नेपाल र्‍यापिड एक्सन टिम</span>
+    </div>
+  </div>
+  <div class="f-stripe" aria-hidden="true"></div>
+</footer>
+
+<!-- Sticky mobile call-to-action -->
+<div class="mobile-cta" id="mobileCta">
+  <a href="#join" class="btn btn-primary"><span data-i18n="cta.volunteer">Join as a Volunteer</span><svg><use href="#i-arrow"/></svg></a>
+  <!-- REPLACE: phone -->
+  <a href="tel:+9779800000000" class="btn btn-outline btn-call" aria-label="Call NRAT"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top"><i></i></button>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+  <figure><img id="lbImg" src="data:," alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Close photo viewer"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var lang = 'en';
+
+  /* ------------------------------------------------------------------
+     1. LOADER: hide once the page has loaded (never longer than 2s)
+  ------------------------------------------------------------------ */
+  var loader = $('#loader');
+  var hideLoader = function () { loader && loader.classList.add('done'); };
+  window.addEventListener('load', function () { setTimeout(hideLoader, 250); });
+  setTimeout(hideLoader, 2000);
+
+  /* ------------------------------------------------------------------
+     2. HEADER: solid on scroll, mobile menu, active link (scrollspy)
+  ------------------------------------------------------------------ */
+  var header = $('#header'), toTop = $('#toTop');
+  var onScroll = function () {
+    var y = window.scrollY;
+    header.classList.toggle('is-solid', y > 40);
+    toTop.classList.toggle('show', y > 900);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }); });
+
+  var menuBtn = $('#menuBtn'), drawer = $('#drawer');
+  var setMenu = function (open) {
+    drawer.classList.toggle('open', open);
+    header.classList.toggle('menu-open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    document.body.style.overflow = open ? 'hidden' : '';
+    if (open) { var first = $('a', drawer); first && first.focus(); }
+  };
+  menuBtn.addEventListener('click', function () { setMenu(!drawer.classList.contains('open')); });
+  $$('a', drawer).forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && drawer.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+  });
+  window.addEventListener('resize', function () { if (window.innerWidth >= 1200 && drawer.classList.contains('open')) setMenu(false); });
+
+  // Scrollspy: highlight the nav link of the section in the middle of the screen
+  var navLinks = $$('.nav a');
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var id = en.target.id;
+        // Gallery, stories and consortium sit between nav items; map them to the nearest one
+        var map = { consortium: 'where', gallery: 'where', stories: 'where' };
+        id = map[id] || id;
+        navLinks.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + id); });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    $$('main section[id]').forEach(function (s) { spy.observe(s); });
+  }
+
+  /* ------------------------------------------------------------------
+     3. SCROLL REVEAL
+  ------------------------------------------------------------------ */
+  var reveals = $$('.reveal');
+  if (!('IntersectionObserver' in window) || reduceMotion) {
+    reveals.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var rio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); rio.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    reveals.forEach(function (el) { rio.observe(el); });
+  }
+
+  /* ------------------------------------------------------------------
+     4. ANIMATED COUNTERS (start when visible)
+  ------------------------------------------------------------------ */
+  var fmt = function (n) { return Math.round(n).toLocaleString('en-US'); };
+  var counters = $$('.count');
+  var runCounter = function (el) {
+    var target = +el.dataset.target, dur = 1800, start = null;
+    if (reduceMotion) { el.textContent = fmt(target); return; }
+    var step = function (ts) {
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      el.textContent = fmt(target * (1 - Math.pow(1 - p, 3)));   // ease-out cubic
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  if ('IntersectionObserver' in window) {
+    counters.forEach(function (el) { el.textContent = '0'; });
+    var cio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { runCounter(en.target); cio.unobserve(en.target); }
+      });
+    }, { threshold: 0.6 });
+    counters.forEach(function (el) { cio.observe(el); });
+  }
+
+  /* ------------------------------------------------------------------
+     5. GALLERY: filters + lightbox
+  ------------------------------------------------------------------ */
+  var items = $$('.m-item'), filters = $$('.filter');
+  filters.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var f = btn.dataset.filter;
+      filters.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      items.forEach(function (it) {
+        var show = f === 'all' || it.dataset.cat === f;
+        it.classList.toggle('hide', !show);
+        if (show) { it.classList.remove('show'); void it.offsetWidth; it.classList.add('show'); }
+      });
+    });
+  });
+
+  var lb = $('#lightbox'), lbImg = $('#lbImg'), lbCap = $('#lbCap'), lbIndex = 0, lbReturn = null;
+  var visibleItems = function () { return items.filter(function (it) { return !it.classList.contains('hide'); }); };
+  var showLb = function (i) {
+    var list = visibleItems(); if (!list.length) return;
+    lbIndex = (i + list.length) % list.length;
+    var img = $('img', list[lbIndex]);
+    lbImg.src = img.currentSrc || img.src;
+    lbImg.alt = img.alt;
+    var cat = list[lbIndex].dataset.cat;
+    lbCap.innerHTML = '';
+    lbCap.appendChild(document.createTextNode($('figcaption', list[lbIndex]).textContent));
+    var small = document.createElement('small');
+    small.textContent = (lbIndex + 1) + ' / ' + list.length + ' · ' + cat.toUpperCase();
+    lbCap.appendChild(small);
+  };
+  var openLb = function (i) {
+    lbReturn = document.activeElement;
+    showLb(i);
+    lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    $('#lbClose').focus();
+  };
+  var closeLb = function () {
+    lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    lbReturn && lbReturn.focus();
+  };
+  items.forEach(function (it) {
+    $('button', it).addEventListener('click', function () { openLb(visibleItems().indexOf(it)); });
+  });
+  $('#lbClose').addEventListener('click', closeLb);
+  $('#lbPrev').addEventListener('click', function () { showLb(lbIndex - 1); });
+  $('#lbNext').addEventListener('click', function () { showLb(lbIndex + 1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowLeft') showLb(lbIndex - 1);
+    if (e.key === 'ArrowRight') showLb(lbIndex + 1);
+    if (e.key === 'Tab') {  // keep focus inside the dialog
+      var f = $$('button', lb), first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  // Swipe on phones
+  var tx = null;
+  lb.addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (tx === null) return;
+    var dx = e.changedTouches[0].clientX - tx;
+    if (Math.abs(dx) > 50) showLb(lbIndex + (dx < 0 ? 1 : -1));
+    tx = null;
+  });
+
+  /* ------------------------------------------------------------------
+     6. MAP (Leaflet, loaded only when the section comes near)
+     REPLACE / CHECK: coordinates below are approximate. Adjust lat/lng
+     to the exact sites if you have them.
+  ------------------------------------------------------------------ */
+  var LOCATIONS = [
+    { id: 'bidur',    name: 'Bidur Municipality',       area: 'Nuwakot · Wards 3, 5, 10', lat: 27.9015, lng: 85.1510, note: 'Devighat, Chandra Jyoti Secondary School, Post Bahadur Bogati Park, Bhaise and others.' },
+    { id: 'belkot',   name: 'Belkotgadhi Municipality', area: 'Nuwakot · Wards 7, 8',     lat: 27.8560, lng: 85.0780, note: 'Mahadev Secondary School, Shree Siladevi Secondary School.' },
+    { id: 'trishuli', name: 'Trishuli',                 area: 'Nuwakot',                  lat: 27.9330, lng: 85.1800, note: 'Bandre.' },
+    { id: 'nuwakot',  name: 'Nuwakot',                  area: 'Health partner site',      lat: 27.9150, lng: 85.1640, note: 'Ayurveda & Alternative Hospital.' },
+    { id: 'rasuwa',   name: 'Uttargaya, Rasuwa',        area: 'Rasuwa · Uttargaya-5',     lat: 28.0300, lng: 85.2150, note: 'Lahrepauwa, Shree Shiwalaya Basic School.' }
+  ];
+  var map = null, markers = {}, mapStarted = false;
+  var esc = function (s) { var d = document.createElement('div'); d.textContent = s; return d.innerHTML; };
+
+  function loadLeaflet(cb) {
+    var css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css';
+    document.head.appendChild(css);
+    var js = document.createElement('script');
+    js.src = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
+    js.onload = cb;
+    js.onerror = function () { $('#mapFallback').textContent = 'The map could not load. Our areas are listed alongside.'; };
+    document.head.appendChild(js);
+  }
+
+  function setActiveLoc(id) {
+    $$('.loc').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.loc === id)); });
+    Object.keys(markers).forEach(function (k) {
+      var el = markers[k].getElement && markers[k].getElement();
+      if (el) { var pin = el.querySelector('.nrat-pin'); pin && pin.classList.toggle('active', k === id); }
+    });
+  }
+
+  function fitAreas() {
+    if (!map) return;
+    map.flyToBounds(L.latLngBounds(LOCATIONS.map(function (l) { return [l.lat, l.lng]; })), { padding: [50, 50], duration: reduceMotion ? 0 : 1 });
+  }
+
+  function initMap() {
+    var mobile = L.Browser.mobile;
+    map = L.map('map', { scrollWheelZoom: false, dragging: !mobile, zoomSnap: 0.5 });
+    L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/">CARTO</a>',
+      subdomains: 'abcd', maxZoom: 18
+    }).addTo(map);
+
+    var icon = L.divIcon({ className: 'nrat-pin-wrap', html: '<div class="nrat-pin"><span></span></div>', iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28] });
+    LOCATIONS.forEach(function (l) {
+      var m = L.marker([l.lat, l.lng], { icon: icon, title: l.name, alt: l.name, keyboard: true }).addTo(map);
+      m.bindPopup('<strong>' + esc(l.name) + '</strong><em>' + esc(l.area) + '</em><br>' + esc(l.note));
+      m.on('click', function () { setActiveLoc(l.id); });
+      markers[l.id] = m;
+    });
+    map.fitBounds(L.latLngBounds(LOCATIONS.map(function (l) { return [l.lat, l.lng]; })), { padding: [50, 50] });
+    $('#mapFallback').remove();
+
+    // Mouse-wheel zoom only after the user clicks the map (prevents scroll traps)
+    var hint = $('#mapHint');
+    if (!mobile) {
+      hint.hidden = false;
+      map.on('click focus', function () { map.scrollWheelZoom.enable(); hint.hidden = true; });
+      map.getContainer().addEventListener('mouseleave', function () { map.scrollWheelZoom.disable(); });
+    } else {
+      hint.textContent = 'Tap a location card to explore';
+      hint.hidden = false;
+    }
+  }
+
+  $$('.loc').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var l = LOCATIONS.filter(function (x) { return x.id === btn.dataset.loc; })[0];
+      setActiveLoc(l.id);
+      if (!map) return;
+      map.flyTo([l.lat, l.lng], 13, { duration: reduceMotion ? 0 : 1.1 });
+      setTimeout(function () { markers[l.id].openPopup(); }, reduceMotion ? 0 : 1150);
+      if (window.innerWidth < 980) $('#map').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+    });
+  });
+  $('#mapNepal').addEventListener('click', function () { map && map.flyTo([28.3, 84.1], 7, { duration: reduceMotion ? 0 : 1.2 }); });
+  $('#mapAreas').addEventListener('click', fitAreas);
+
+  var startMap = function () { if (mapStarted) return; mapStarted = true; loadLeaflet(initMap); };
+  if ('IntersectionObserver' in window) {
+    var mio = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { startMap(); mio.disconnect(); } }, { rootMargin: '600px 0px' });
+    mio.observe($('#where'));
+  } else { startMap(); }
+
+  /* ------------------------------------------------------------------
+     7. DISTRICTS (77 districts grouped by province)
+  ------------------------------------------------------------------ */
+  var DISTRICTS = {
+    'Koshi': ['Bhojpur', 'Dhankuta', 'Ilam', 'Jhapa', 'Khotang', 'Morang', 'Okhaldhunga', 'Panchthar', 'Sankhuwasabha', 'Solukhumbu', 'Sunsari', 'Taplejung', 'Terhathum', 'Udayapur'],
+    'Madhesh': ['Bara', 'Dhanusha', 'Mahottari', 'Parsa', 'Rautahat', 'Saptari', 'Sarlahi', 'Siraha'],
+    'Bagmati': ['Bhaktapur', 'Chitwan', 'Dhading', 'Dolakha', 'Kathmandu', 'Kavrepalanchok', 'Lalitpur', 'Makwanpur', 'Nuwakot', 'Ramechhap', 'Rasuwa', 'Sindhuli', 'Sindhupalchok'],
+    'Gandaki': ['Baglung', 'Gorkha', 'Kaski', 'Lamjung', 'Manang', 'Mustang', 'Myagdi', 'Nawalpur', 'Parbat', 'Syangja', 'Tanahun'],
+    'Lumbini': ['Arghakhanchi', 'Banke', 'Bardiya', 'Dang', 'Eastern Rukum', 'Gulmi', 'Kapilvastu', 'Palpa', 'Parasi', 'Pyuthan', 'Rolpa', 'Rupandehi'],
+    'Karnali': ['Dailekh', 'Dolpa', 'Humla', 'Jajarkot', 'Jumla', 'Kalikot', 'Mugu', 'Salyan', 'Surkhet', 'Western Rukum'],
+    'Sudurpashchim': ['Achham', 'Baitadi', 'Bajhang', 'Bajura', 'Dadeldhura', 'Darchula', 'Doti', 'Kailali', 'Kanchanpur']
+  };
+  var sel = $('#f-district');
+  Object.keys(DISTRICTS).forEach(function (prov) {
+    var og = document.createElement('optgroup');
+    og.label = prov + ' Province';
+    DISTRICTS[prov].forEach(function (d) { var o = document.createElement('option'); o.value = o.textContent = d; og.appendChild(o); });
+    sel.appendChild(og);
+  });
+
+  /* ------------------------------------------------------------------
+     8. VOLUNTEER FORM: validation + thank-you
+  ------------------------------------------------------------------ */
+  var MSG = {
+    en: {
+      name: 'Please tell us your full name.',
+      phone: 'Please enter a valid phone number, e.g. 98XXXXXXXX.',
+      email: 'Please enter a valid email address.',
+      district: 'Please choose your district.',
+      skills: 'Pick at least one skill. "Other" is fine.',
+      avail: 'Please let us know when you are available.',
+      consent: 'Please tick this box so we can contact you.',
+      fix: 'Almost there! Please check the highlighted fields.',
+      fail: 'Sorry, we could not send your form. Please try again or call us.',
+      thanksTitle: function (n) { return 'Dhanyabad, ' + n + '!'; },
+      thanksText: 'Your registration is in. Our volunteer coordinator will contact you soon about training and the next deployment.'
+    },
+    ne: {
+      name: 'कृपया आफ्नो पूरा नाम लेख्नुहोस्।',
+      phone: 'कृपया सही फोन नम्बर लेख्नुहोस्, जस्तै 98XXXXXXXX।',
+      email: 'कृपया सही इमेल ठेगाना लेख्नुहोस्।',
+      district: 'कृपया आफ्नो जिल्ला छान्नुहोस्।',
+      skills: 'कम्तीमा एउटा सीप छान्नुहोस्।',
+      avail: 'कृपया आफ्नो उपलब्धता छान्नुहोस्।',
+      consent: 'हामीले सम्पर्क गर्न सकौं भनेर कृपया यो बाकसमा चिनो लगाउनुहोस्।',
+      fix: 'कृपया रातो देखिएका ठाउँहरू जाँच्नुहोस्।',
+      fail: 'माफ गर्नुहोस्, फारम पठाउन सकिएन। कृपया फेरि प्रयास गर्नुहोस् वा फोन गर्नुहोस्।',
+      thanksTitle: function (n) { return 'धन्यवाद, ' + n + '!'; },
+      thanksText: 'तपाईंको दर्ता भयो। हाम्रो स्वयंसेवक संयोजकले तालिम र अर्को परिचालनबारे छिट्टै सम्पर्क गर्नुहुनेछ।'
+    }
+  };
+  var form = $('#volunteerForm');
+  var checks = {
+    name:     { el: $('#f-name'),     err: 'e-name',     ok: function () { return $('#f-name').value.trim().length >= 2; } },
+    phone:    { el: $('#f-phone'),    err: 'e-phone',    ok: function () { return /^(\+?977)?\d{7,10}$/.test($('#f-phone').value.replace(/[\s\-()]/g, '')); } },
+    email:    { el: $('#f-email'),    err: 'e-email',    ok: function () { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test($('#f-email').value.trim()); } },
+    district: { el: $('#f-district'), err: 'e-district', ok: function () { return !!$('#f-district').value; } },
+    skills:   { el: $('#skillsField'), err: 'e-skills',  ok: function () { return $$('input[name="skills"]:checked').length > 0; } },
+    avail:    { el: $('#availField'),  err: 'e-avail',   ok: function () { return !!$('input[name="availability"]:checked'); } },
+    consent:  { el: $('#f-consent'),   err: 'e-consent', ok: function () { return $('#f-consent').checked; } }
+  };
+  var validate = function (key) {
+    var c = checks[key], ok = c.ok();
+    var field = c.el.closest('.field');
+    field.classList.toggle('invalid', !ok);
+    field.classList.toggle('valid', ok && c.el.classList.contains('input'));
+    if (c.el.matches('input,select')) c.el.setAttribute('aria-invalid', String(!ok));
+    document.getElementById(c.err).textContent = ok ? '' : MSG[lang][key];
+    return ok;
+  };
+  // Validate on leaving a field, and re-check live once a field has been flagged
+  ['name', 'phone', 'email', 'district'].forEach(function (k) {
+    checks[k].el.addEventListener('blur', function () { if (checks[k].el.value) validate(k); });
+    checks[k].el.addEventListener('input', function () { if (checks[k].el.closest('.field').classList.contains('invalid')) validate(k); });
+    checks[k].el.addEventListener('change', function () { if (k === 'district') validate(k); });
+  });
+  $$('input[name="skills"]').forEach(function (i) { i.addEventListener('change', function () { validate('skills'); }); });
+  $$('input[name="availability"]').forEach(function (i) { i.addEventListener('change', function () { validate('avail'); }); });
+  $('#f-consent').addEventListener('change', function () { validate('consent'); });
+
+  var toastEl = $('#toast'), toastT;
+  var toast = function (msg) {
+    toastEl.textContent = msg; toastEl.classList.add('show');
+    clearTimeout(toastT); toastT = setTimeout(function () { toastEl.classList.remove('show'); }, 4000);
+  };
+
+  var showThanks = function () {
+    var first = $('#f-name').value.trim().split(/\s+/)[0];
+    $('#thanksTitle').textContent = MSG[lang].thanksTitle(first);
+    $('#thanksText').textContent = MSG[lang].thanksText;
+    form.hidden = true;
+    var t = $('#thanks'); t.hidden = false; t.focus();
+    t.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+  };
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var firstBad = null;
+    Object.keys(checks).forEach(function (k) {
+      if (!validate(k) && !firstBad) firstBad = checks[k].el.matches('input,select') ? checks[k].el : $('input', checks[k].el);
+    });
+    if (firstBad) { firstBad.focus(); toast(MSG[lang].fix); return; }
+
+    var btn = $('#submitBtn');
+    btn.setAttribute('aria-busy', 'true');
+    var action = form.getAttribute('action');
+    var done = function () { btn.removeAttribute('aria-busy'); showThanks(); };
+    if (action) {
+      fetch(action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); done(); })
+        .catch(function () { btn.removeAttribute('aria-busy'); toast(MSG[lang].fail); });
+    } else {
+      setTimeout(done, 900);   // no endpoint yet: simulate a short send
+    }
+  });
+  $('#againBtn').addEventListener('click', function () {
+    form.reset();
+    $$('.field', form).forEach(function (f) { f.classList.remove('valid', 'invalid'); });
+    $('#thanks').hidden = true; form.hidden = false;
+    $('#f-name').focus();
+  });
+
+  /* ------------------------------------------------------------------
+     9. MOBILE STICKY CTA: hide while the sign-up form is on screen
+  ------------------------------------------------------------------ */
+  var mcta = $('#mobileCta');
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (en) { mcta.classList.toggle('hidden', en[0].isIntersecting); }, { threshold: 0.15 }).observe($('.form-card'));
+  }
+
+  /* ------------------------------------------------------------------
+     10. LANGUAGE TOGGLE (English / नेपाली)
+     Translates navigation, headings, buttons and form labels.
+     REPLACE / CHECK: please have a native speaker review these strings.
+  ------------------------------------------------------------------ */
+  var NE = {
+    'nav.home': 'गृहपृष्ठ', 'nav.about': 'हाम्रो बारेमा', 'nav.impact': 'प्रभाव', 'nav.work': 'हाम्रो काम',
+    'nav.programs': 'कार्यक्रम', 'nav.where': 'कार्यक्षेत्र', 'nav.join': 'सहभागी हुनुहोस्', 'nav.contact': 'सम्पर्क',
+    'cta.volunteer': 'स्वयंसेवक बन्नुहोस्',
+    'hero.badge': '२०२६ बाढी प्रतिकार्यमा सक्रिय · नुवाकोट र रसुवा',
+    'hero.title': '<span class="line"><span>विपद् आउँदा,</span></span><span class="line"><span><span class="hl">हामी खटिन्छौं।</span></span></span>',
+    'hero.sub': 'नेपाल र्‍यापिड एक्सन टिमले बाढी प्रभावित समुदायमा राहत, स्वास्थ्य सेवा, संरक्षण र आशा पुर्‍याउन तालिमप्राप्त युवा स्वयंसेवकहरू परिचालन गर्छ।',
+    'hero.impact': 'हाम्रो प्रभाव हेर्नुहोस्',
+    'hero.s1': 'परिवारसम्म राहत', 'hero.s2': 'स्वास्थ्य शिविरमा सेवा', 'hero.s3': 'तालिमप्राप्त स्वयंसेवक',
+    'about.badge': 'तालिमप्राप्त युवा स्वयंसेवक परिचालित',
+    'about.eyebrow': 'हामी को हौं',
+    'about.title': 'युवाद्वारा सञ्चालित नेपाली संस्थाहरूको संगठन',
+    'about.p1': 'NRAT विपद् प्रभावित क्षेत्रमा राहत वितरण र स्वयंसेवक कार्य शिविर सञ्चालन गर्ने नेपाली संस्थाहरूको कन्सोर्टियम हो।',
+    'about.p2': '२०२६ को बाढीमा NRAT का स्वयंसेवकहरूले नुवाकोटको बिदुर नगरपालिका, बेलकोटगढी र त्रिशूली तथा रसुवाको उत्तरगया गाउँपालिकामा सेवा दिए।',
+    'about.r': 'राहत', 'about.rd': 'खाद्यान्न, आवास र आवश्यक सामग्री, छिटो',
+    'about.rc': 'पुनर्लाभ', 'about.rcd': 'स्वास्थ्य, वाश र सुरक्षित स्थान',
+    'about.e': 'सहभागिता', 'about.ed': 'विद्यालय, परिवार र निरन्तर सहयोग',
+    'about.cta': 'कन्सोर्टियम सदस्यहरू',
+    'impact.eyebrow': 'अंकमा प्रभाव', 'impact.title': '२०२६ बाढी प्रतिकार्य एक नजरमा',
+    'impact.lead': 'हरेक अंक एक व्यक्ति, एक परिवार वा आवश्यक बेला खटिएका एक स्वयंसेवक हो।',
+    'impact.note': 'नुवाकोट र रसुवामा NRAT को २०२६ बाढी प्रतिकार्यका तथ्यांक।',
+    'st.1': 'परिवारसम्म राहत पुगेको', 'st.2': 'सामुदायिक भान्साबाट खाना पाएका मानिस',
+    'st.3': 'हैजा रोकथाम / मुखबाट खाने हैजा खोपबाट लाभान्वित', 'st.4': 'स्वास्थ्य शिविरमा सेवा पाएका मानिस',
+    'st.5': 'संरक्षण र मनोरञ्जनमा सहभागी बालबालिका', 'st.6': 'वाश / हात धुने अभियानबाट लाभान्वित',
+    'st.7': 'तालिमप्राप्त स्वयंसेवक', 'st.8': 'मनोवैज्ञानिक प्राथमिक उपचार र मानवीय सहायतामा तालिमप्राप्त स्वयंसेवक',
+    'work.eyebrow': 'हामी के गर्छौं', 'work.title': 'तत्काल राहतदेखि दिगो पुनर्लाभसम्म',
+    'work.lead': 'तालिमप्राप्त स्वयंसेवकहरूले समुदायसँगै आठ क्षेत्रमा काम गर्छन्।',
+    'programs.eyebrow': 'हालैका कार्यक्रम', 'programs.title': 'मैदानबाट ताजा अपडेट',
+    'programs.lead': 'आपत्कालीन राहतपछि पनि हाम्रा स्वयंसेवकहरू विद्यालय र समुदायमा कार्यक्रम चलाउँछन्।',
+    'where.eyebrow': 'हाम्रो कार्यक्षेत्र', 'where.title': 'नुवाकोट र रसुवामा हाम्रो उपस्थिति',
+    'where.lead': 'नक्सामा हेर्न कुनै स्थानमा थिच्नुहोस्।',
+    'members.eyebrow': 'कन्सोर्टियम सदस्य', 'members.title': 'सँगै बलियो',
+    'members.lead': 'NRAT ले समुदायमा गहिरो जरा भएका नेपाली संस्थाहरूलाई एकै ठाउँमा ल्याउँछ।',
+    'partners.title': 'साझेदार तथा सहयोगी',
+    'gallery.eyebrow': 'तस्बिर संग्रह', 'gallery.title': 'मैदानका क्षणहरू',
+    'f.all': 'सबै', 'f.relief': 'राहत', 'f.health': 'स्वास्थ्य', 'f.children': 'बालबालिका', 'f.wash': 'वाश', 'f.events': 'कार्यक्रम',
+    'stories.eyebrow': 'स्वयंसेवकका अनुभव', 'stories.title': 'उहाँहरूकै शब्दमा',
+    'band.title': 'अर्को विपद् पर्खँदैन। हामी पनि पर्खँदैनौं।',
+    'band.p': 'आजै NRAT सँग तालिम लिनुहोस्, र समुदायलाई सबैभन्दा आवश्यक पर्दा साथ दिन तयार रहनुहोस्।',
+    'join.eyebrow': 'सहभागी हुनुहोस्', 'join.title': 'अर्को प्रतिकार्यमा हामीसँग जोडिनुहोस्',
+    'join.lead': 'तपाईंसँग जुनसुकै सीप भए पनि NRAT मा तपाईंको ठाउँ छ।',
+    'join.b1': 'मनोवैज्ञानिक प्राथमिक उपचार र मानवीय सहायताको तालिम लिनुहोस्',
+    'join.b2': 'विपद् प्रभावित समुदायमा स्वयंसेवक कार्य शिविरमा सेवा गर्नुहोस्',
+    'join.b3': '८७+ तालिमप्राप्त युवा स्वयंसेवकको सञ्जालमा जोडिनुहोस्',
+    'join.partner': 'साझेदार बन्नुहोस्', 'join.partnerp': 'संस्था, स्थानीय सरकार र दाताहरू: अर्को प्रतिकार्यको योजना सँगै बनाऔं।',
+    'join.support': 'सहयोग गर्नुहोस्', 'join.supportp': 'राहत सामग्री, स्वास्थ्य शिविर र स्वयंसेवक तालिममा सहयोग गर्नुहोस्।',
+    'form.title': 'स्वयंसेवक दर्ता', 'form.lead': 'दुई मिनेट मात्र लाग्छ। हाम्रो स्वयंसेवक संयोजकले सम्पर्क गर्नुहुनेछ।',
+    'f.name': 'पूरा नाम', 'f.phone': 'फोन', 'f.email': 'इमेल', 'f.district': 'जिल्ला', 'f.choose': 'आफ्नो जिल्ला छान्नुहोस्',
+    'f.skills': 'सीप', 'f.skillsHint': '(जति पनि छान्न सकिन्छ)', 'f.avail': 'उपलब्धता',
+    'f.msg': 'अरू केही जानकारी? (ऐच्छिक)',
+    'f.consent': 'स्वयंसेवा सम्बन्धमा NRAT ले मलाई सम्पर्क गर्न र मेरो विवरण सोही प्रयोजनका लागि राख्न म सहमत छु।',
+    'f.submit': 'दर्ता गर्नुहोस्', 'f.privacy': 'हामी तपाईंको विवरण कसैलाई दिँदैनौं।', 'f.again': 'अर्को स्वयंसेवक दर्ता गर्नुहोस्',
+    'contact.eyebrow': 'सम्पर्क', 'contact.title': 'हामीसँग कुरा गर्नुहोस्',
+    'contact.lead': 'साझेदार, दाता, स्थानीय निकाय र स्वयंसेवक: हामी तपाईंसँग कुरा गर्न चाहन्छौं।',
+    'c.email': 'इमेल', 'c.phone': 'फोन', 'c.field': 'कार्यक्षेत्र',
+    'footer.about': 'विपद् प्रभावित समुदायमा राहत, पुनर्लाभ र आशा पुर्‍याउने युवा नेतृत्वको, स्वयंसेवकमा आधारित मानवीय प्रतिकार्य कन्सोर्टियम।',
+    'footer.links': 'छिटो लिंक', 'footer.gallery': 'तस्बिर संग्रह', 'footer.involved': 'सहभागी हुनुहोस्', 'footer.members': 'कन्सोर्टियम सदस्य'
+  };
+  var EN = {};  // English originals, captured from the page on first switch
+
+  function setLang(next) {
+    lang = next;
+    $$('[data-i18n]').forEach(function (el) {
+      var k = el.dataset.i18n;
+      if (!(k in EN)) EN[k] = el.textContent;
+      if (next === 'ne' && NE[k]) el.textContent = NE[k];
+      else if (next === 'en') el.textContent = EN[k];
+    });
+    $$('[data-i18n-html]').forEach(function (el) {
+      var k = el.dataset.i18nHtml, key = 'html:' + k;
+      if (!(key in EN)) EN[key] = el.innerHTML;
+      el.innerHTML = next === 'ne' && NE[k] ? NE[k] : EN[key];
+    });
+    document.documentElement.lang = next;
+    var spans = $$('#langToggle span');
+    spans[0].classList.toggle('on', next === 'en');
+    spans[1].classList.toggle('on', next === 'ne');
+    $('#langToggle').setAttribute('aria-label', next === 'en' ? 'Switch language to Nepali' : 'Switch language to English');
+    // Refresh any error messages already shown
+    Object.keys(checks).forEach(function (k) { if (checks[k].el.closest('.field').classList.contains('invalid')) validate(k); });
+    try { localStorage.setItem('nrat-lang', next); } catch (e) {}
+  }
+  $('#langToggle').addEventListener('click', function () { setLang(lang === 'en' ? 'ne' : 'en'); });
+  try { if (localStorage.getItem('nrat-lang') === 'ne') setLang('ne'); } catch (e) {}
+})();
+</script>
+</body>
+</html>
