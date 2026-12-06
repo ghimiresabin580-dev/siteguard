@@ -1,0 +1,446 @@
+{
+  "video": {
+    "width": 1696,
+    "height": 956,
+    "fps": 30,
+    "duration_s": 104.559,
+    "aspect_ratio": "848:478 (original, rendered at 2x)"
+  },
+  "timing_source": "transcript.json phrase timestamps (VAD-snapped) + word_timestamps.json cues",
+  "global_overlays": [
+    "Nepali narration captions (phrase chunks, bottom safe area)",
+    "chapter tag (top-right) from 01",
+    "thin progress bar (top)"
+  ],
+  "audio": {
+    "voice": "voice_clean.wav",
+    "music": "bg_music.wav",
+    "mix": "final_audio.wav (sidechain-ducked bed)"
+  },
+  "scenes": [
+    {
+      "id": "1",
+      "segments": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "draw": "hook",
+      "concept": "Hypothetical currency parity (Rs 1 = ₹1)",
+      "visual": "Cinematic open on a Himalayan ridge with a slow sunrise ('भोलि बिहान'); NPR and INR coins face each other with a pulsing '?', then glide together and lock into equality. Large animated 1 : 1.",
+      "overlays": [
+        "कल्पना गर्नुस् / भोलि बिहान… (kicker)",
+        "1 : 1",
+        "Rs 1 (Nepal) = ₹1 (India)",
+        "काल्पनिक परिस्थिति · HYPOTHETICAL",
+        "के होला?"
+      ],
+      "animation": "Coins scale-in (ease-out-back) in the first 0.7 s for an immediate hook; glide-in on the equation phrase; flash ring on lock; 1:1 scale-up; question replaces sub-line.",
+      "transition_in": "open from dark",
+      "music": "Fade-in 2 s; sparse piano + pads; ducked under voice",
+      "speech_start": 0.4,
+      "speech_end": 8.6,
+      "start": 0.0,
+      "end": 9.47,
+      "narration": "एउटा कुरा कल्पना गर्नुस् त, भोलि बिहान तपाईं ब्युँझिँदा Rs 1 (Nepal) = ₹1 (India) के होला?",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "cross-dissolve 0.45s"
+    },
+    {
+      "id": "2",
+      "segments": [
+        5
+      ],
+      "draw": "imports",
+      "concept": "Indian imports would become cheaper",
+      "visual": "Three product cards revealed exactly as each is named: clothing, gadgets, groceries. Prices count down from Rs 160 to Rs 100 on 'एक्कासि सस्तो' with a -37.5% badge.",
+      "overlays": [
+        "IMPORTS FROM INDIA · भारतबाट आयात",
+        "लुगा / ग्याजेट / खाद्यान्न",
+        "Rs 160 → Rs 100",
+        "Example footnote (₹100 item; before duties/transport)"
+      ],
+      "animation": "Card fade+slide-up per keyword; numeric counter; strike-through draw; badge pop.",
+      "transition_in": "cross-dissolve",
+      "music": "Ducked; bed swells in the 0.5 s pause after",
+      "speech_start": 9.32,
+      "speech_end": 14.11,
+      "start": 9.02,
+      "end": 14.75,
+      "narration": "के भारतबाट आउने लुगा, Gadget वा खाद्यान्नहरू एक्कासि सस्तो होलान्?",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "cross-dissolve 0.45s"
+    },
+    {
+      "id": "3",
+      "segments": [
+        6
+      ],
+      "draw": "remittance",
+      "concept": "Remittance from Nepali workers in India",
+      "visual": "India node with a worker icon and a ring of small figures ('लाखौँ'), Nepal node with home icon; a gold arc draws India→Nepal and coins flow along it. REMITTANCE title, then the value question: ₹10,000 = Rs 16,000 today vs Rs 10,000 at 1:1.",
+      "overlays": [
+        "भारतमा काम गर्ने नेपाली",
+        "REMITTANCE",
+        "₹10,000 → आज Rs 16,000 | 1:1 मा Rs 10,000?"
+      ],
+      "animation": "Staggered figure reveal; arc line-draw; looping coin particles; panel slide-up.",
+      "transition_in": "cross-dissolve",
+      "music": "Ducked",
+      "speech_start": 14.6,
+      "speech_end": 20.29,
+      "start": 14.3,
+      "end": 20.75,
+      "narration": "भारतमा पसिना बगाइरहेका लाखौँ नेपाली दाजुभाइले पठाउने Remittance को मूल्य के होला?",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "cross-dissolve 0.45s"
+    },
+    {
+      "id": "4",
+      "segments": [
+        7
+      ],
+      "draw": "overnight",
+      "concept": "Does a stronger currency make a country rich overnight?",
+      "visual": "Economic balance scale: exchange rate on one pan vs production & productivity on the other; the rate ticks 1.60→1.00 but the scale tips toward real production. Moon icon for 'रातारात'.",
+      "overlays": [
+        "EXCHANGE RATE · विनिमय दर",
+        "रातारात धनी बन्छौँ त?",
+        "मुद्राको मूल्य ≠ राष्ट्रको सम्पत्ति"
+      ],
+      "animation": "Beam rotation with ease-in-out; counter; question slide-in; ≠ line reveal.",
+      "transition_in": "cross-dissolve",
+      "music": "Ducked; swell in the ~0.8 s pause before scene 5",
+      "speech_start": 20.6,
+      "speech_end": 25.63,
+      "start": 20.3,
+      "end": 26.56,
+      "narration": "अनि के Exchange Rate परिवर्तन हुँदैमा हामी रातारात धनी बन्छौँ त?",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "cross-dissolve 0.45s"
+    },
+    {
+      "id": "5",
+      "segments": [
+        8,
+        9,
+        10
+      ],
+      "draw": "beyond",
+      "concept": "Economics beyond simple currency conversion",
+      "visual": "A currency-converter widget (₹100 ⇄ Rs 160) on 'Currency Conversion'; on 'तर' it collapses into a hub that sprouts four connected nodes: Economic History, International Trade, Global Economics, Complex Principles — each revealed on its spoken word.",
+      "overlays": [
+        "Currency Conversion / मुद्रा रूपान्तरण",
+        "BEYOND CONVERSION · यसको पछाडि",
+        "आर्थिक इतिहास",
+        "अन्तर्राष्ट्रिय व्यापार",
+        "विश्व अर्थतन्त्र",
+        "जटिल सिद्धान्त"
+      ],
+      "animation": "Typewriter title; widget→hub morph; bezier line-drawing; travelling pulses.",
+      "transition_in": "cross-dissolve",
+      "music": "Shaker/pulse enter (~26 s); ducked",
+      "speech_start": 26.41,
+      "speech_end": 39.49,
+      "start": 26.11,
+      "end": 39.98,
+      "narration": "सुन्दा एउटा Currency Conversion को विषय जस्तो लाग्न सक्छ। तर, यो एउटा Conversion को पछाडि नेपालको आर्थिक इतिहास, अन्तर्राष्ट्रिय व्यापार र विश्व अर्थतन्त्रका जटिल सिद्धान्तहरू लुकेका छन्।",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "cross-dissolve 0.45s"
+    },
+    {
+      "id": "5b",
+      "segments": [
+        11
+      ],
+      "draw": "roadmap",
+      "concept": "Roadmap of the explainer",
+      "visual": "Three chapter cards: 01 Exchange Rate, 02 Currency Peg, 03 Trade Ties.",
+      "overlays": [
+        "WHAT WE'LL COVER · आजको विषय",
+        "01 विनिमय दर",
+        "02 मुद्रा पेग",
+        "03 व्यापारिक सम्बन्ध"
+      ],
+      "animation": "Staggered card reveal on 'रोचक / सरल / बुझ्ने'; connecting line draws.",
+      "transition_in": "cross-dissolve",
+      "music": "Ducked",
+      "speech_start": 39.83,
+      "speech_end": 43.58,
+      "start": 39.53,
+      "end": 43.97,
+      "narration": "आज हामी यही रोचक विषयलाई सरल भाषामा बुझ्ने प्रयास गर्नेछौँ।",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "cross-dissolve 0.45s"
+    },
+    {
+      "id": "6",
+      "segments": [
+        12,
+        13,
+        14
+      ],
+      "draw": "rate",
+      "concept": "Current NPR–INR exchange rate",
+      "visual": "Chapter 01 title; stylised INR and NPR currency cards with ₹1 = Rs 1.60; then a worked conversion: ₹100 card → ×1.60 arrow → Rs counter rolls to 160 on the spoken '160'.",
+      "overlays": [
+        "01 · विनिमय दर / EXCHANGE RATE",
+        "₹1 = Rs 1.60",
+        "Source: Nepal Rastra Bank fixed rate (₹100 = Rs 160.00 buy / 160.15 sell)",
+        "₹100 × 1.60 = Rs 160"
+      ],
+      "animation": "Cards slide in from both sides; = pops; counter 0→160 synced to 'त्यसको मूल्य 160'.",
+      "transition_in": "chapter cross-dissolve",
+      "music": "Ducked; swell in pause at ~59.3 s",
+      "speech_start": 43.82,
+      "speech_end": 59.32,
+      "start": 43.52,
+      "end": 60.22,
+      "narration": "सबैभन्दा पहिले, अहिलेको Exchange Rate ₹1 (India) = Rs 1.60 (Nepal) अर्थात्, यदि तपाईंले भारतको 100 रुपैयाँको सामान किन्नुभयो भने नेपालमा त्यसको मूल्य 160 रुपैयाँ पर्न जान्छ।",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "cross-dissolve 0.45s"
+    },
+    {
+      "id": "7a",
+      "segments": [
+        15
+      ],
+      "draw": "peg",
+      "concept": "Currency peg",
+      "visual": "NPR and INR coins joined by a chain that locks on 'स्थिर'; a flat 1.60 line from 1993 to today; then the CURRENCY PEG title reveal.",
+      "overlays": [
+        "NPR / INR",
+        "1993 देखि स्थिर: ₹1 = Rs 1.60",
+        "ECONOMICS",
+        "CURRENCY PEG",
+        "मुद्रा पेग · स्थिर विनिमय दर प्रणाली"
+      ],
+      "animation": "Chain line-draw; lock pop + flash; chart line-draw; title wipe reveal.",
+      "transition_in": "chapter cross-dissolve",
+      "music": "Ducked; slightly brighter arrangement from 60 s",
+      "speech_start": 60.07,
+      "speech_end": 67.25,
+      "start": 59.77,
+      "end": 67.4,
+      "narration": "नेपालले भारतीय रुपैयाँसँग आफ्नो Exchange Rate स्थिर राखेको छ, जसलाई Economics मा Currency Peg भनिन्छ।",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "cross-dissolve 0.45s"
+    },
+    {
+      "id": "7b",
+      "segments": [
+        16,
+        17,
+        18
+      ],
+      "draw": "why",
+      "concept": "Why peg to INR and not USD/EUR?",
+      "visual": "Large 'किन?'; then $, ₹, € coins — ₹ highlighted when 'भारतीय' is spoken, $ and € light up with question badges on 'डलर' and 'युरो'.",
+      "overlays": [
+        "किन? / WHY?",
+        "किन भारतीय रुपैयाँसँग?",
+        "USD / INR / EUR"
+      ],
+      "animation": "Scale-in question; coin highlight/dim states; badge pops.",
+      "transition_in": "cross-dissolve",
+      "music": "Ducked",
+      "speech_start": 67.25,
+      "speech_end": 76.02,
+      "start": 66.95,
+      "end": 76.61,
+      "narration": "तर यहाँ एउटा प्रश्न उठ्छ। नेपालले आफ्नो मुद्राको Exchange Rate भारतीय रुपैयाँसँगै किन स्थिर राख्यो त? डलर वा युरोसँग किन स्थिर राखेन?",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "cross-dissolve 0.45s"
+    },
+    {
+      "id": "7c",
+      "segments": [
+        19
+      ],
+      "draw": "tiesmap",
+      "concept": "Reasons: family (roti-beti) and trade ties; open border",
+      "visual": "Schematic dot-map of Nepal and northern India (city nodes at true coordinates; no political outline drawn). The open border draws as a dashed line; looping arcs for family ties; trade flows along real border crossings (Nepalgunj, Bhairahawa, Birgunj, Biratnagar).",
+      "overlays": [
+        "रोटीबेटी · पारिवारिक सम्बन्ध",
+        "व्यापार",
+        "1950 शान्ति तथा मैत्री सन्धि · खुला सिमाना"
+      ],
+      "animation": "West→east dot reveal; dashed border draw; animated flow dashes.",
+      "transition_in": "chapter cross-dissolve",
+      "music": "Ducked",
+      "speech_start": 76.46,
+      "speech_end": 80.43,
+      "start": 76.16,
+      "end": 81.09,
+      "narration": "यसको एउटा मुख्य कारण हो, हाम्रो रोटीबेटी र व्यापारको सम्बन्ध।",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "cross-dissolve 0.45s"
+    },
+    {
+      "id": "8a",
+      "segments": [
+        20
+      ],
+      "draw": "tiesmap",
+      "concept": "India is Nepal's largest trading partner",
+      "visual": "Map continues; India brightens and a #1 TRADE PARTNER badge pops; trade flows intensify.",
+      "overlays": [
+        "#1 TRADE PARTNER / व्यापारिक साझेदार"
+      ],
+      "animation": "Badge pop (ease-out-back); particle density up.",
+      "transition_in": "continuous (same map layer)",
+      "music": "Ducked",
+      "speech_start": 80.94,
+      "speech_end": 83.98,
+      "start": 80.64,
+      "end": 84.49,
+      "narration": "भारत नेपालको सबैभन्दा ठूलो व्यापारिक साझेदार हो।",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "cross-dissolve 0.45s"
+    },
+    {
+      "id": "8b",
+      "segments": [
+        21
+      ],
+      "draw": "goods",
+      "concept": "From kitchen essentials to development materials",
+      "visual": "Kitchen goods (pot, LPG cylinder, grain sack) and construction materials (crane, bricks) above a road where trucks cross the border gate from India into Nepal.",
+      "overlays": [
+        "भान्सादेखि विकाससम्म",
+        "भान्साका सामान",
+        "निर्माण सामग्री",
+        "भारत / नेपाल"
+      ],
+      "animation": "Icon groups reveal on 'भान्सादेखि' / 'विकासका आयोजना'; continuous truck motion; flow arrows.",
+      "transition_in": "cross-dissolve",
+      "music": "Ducked; swell in 1.1 s pause at ~89.3 s",
+      "speech_start": 84.34,
+      "speech_end": 89.26,
+      "start": 84.04,
+      "end": 90.5,
+      "narration": "हाम्रो भान्सादेखि विकासका आयोजनासम्मका अधिकांश सामान भारतबाटै आउँछन्।",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "cross-dissolve 0.45s"
+    },
+    {
+      "id": "8c",
+      "segments": [
+        22
+      ],
+      "draw": "pillars",
+      "concept": "Open border, employment and tourism link the two economies",
+      "visual": "Three pillars (open border, employment, tourism) then two interlocking rings (Nepal/India) that slide together on 'एकअर्कासँग जोडिएका'.",
+      "overlays": [
+        "खुला सिमाना",
+        "रोजगारी",
+        "पर्यटन",
+        "Interconnected economies"
+      ],
+      "animation": "Card reveals; cards shrink up; rings slide and interlock with gold overlap glow.",
+      "transition_in": "cross-dissolve",
+      "music": "Ducked",
+      "speech_start": 90.35,
+      "speech_end": 95.45,
+      "start": 90.05,
+      "end": 96.45,
+      "narration": "खुला सिमाना, रोजगारी र पर्यटनका कारण दुई देशको अर्थतन्त्र एकअर्कासँग जोडिएका छन्।",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "cross-dissolve 0.45s"
+    },
+    {
+      "id": "8d",
+      "segments": [
+        23
+      ],
+      "draw": "stability",
+      "concept": "A fixed rate reduces uncertainty and risk",
+      "visual": "A volatile exchange-rate line smooths into a flat, stable line on 'स्थिर राख्दा'; badges 'अनिश्चितता ↓' and 'जोखिम ↓' appear on their words.",
+      "overlays": [
+        "STABILITY · स्थिरता",
+        "अस्थिर दर → स्थिर दर · ₹1 = Rs 1.60",
+        "अनिश्चितता ↓",
+        "जोखिम ↓"
+      ],
+      "animation": "Line-draw then amplitude morph; colour shift coral→gold; badge pops.",
+      "transition_in": "cross-dissolve",
+      "music": "Ducked",
+      "speech_start": 96.3,
+      "speech_end": 102.25,
+      "start": 96.0,
+      "end": 102.4,
+      "narration": "यस्तो अवस्थामा Exchange Rate स्थिर राख्दा व्यापारमा हुने अनिश्चितता र जोखिम कम हुन्छ, जसले",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "cross-dissolve 0.45s"
+    },
+    {
+      "id": "8e",
+      "segments": [
+        24
+      ],
+      "draw": "closing",
+      "concept": "Closing: stability makes economic transactions easier",
+      "visual": "Sunrise over the Himalayan ridge (bookending the opening), locked NPR–INR coins, closing line.",
+      "overlays": [
+        "स्थिरता, सहज कारोबार",
+        "Stability that keeps trade moving"
+      ],
+      "animation": "Glow rise; coins lock; title slide; gentle final dim.",
+      "transition_in": "cross-dissolve",
+      "music": "3 s fade-out to silence at the end",
+      "speech_start": 102.25,
+      "speech_end": 104.55,
+      "start": 101.95,
+      "end": 104.559,
+      "narration": "आर्थिक कारोबारलाई सहज बनाउँछ।",
+      "assets": [
+        "procedural vector graphics (gfx.py)",
+        "fonts: Mukta (Devanagari), Poppins (Latin)"
+      ],
+      "transition_out": "gentle dim at end"
+    }
+  ]
+}

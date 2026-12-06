@@ -1,0 +1,7 @@
+__pycache__/
+# large intermediates (fully reproducible with run_pipeline.py)
+source/video_1.mp4
+audio/
+renders/
+qc/previews/
+qc/frames/
