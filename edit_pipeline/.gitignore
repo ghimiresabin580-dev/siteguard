@@ -5,3 +5,4 @@ audio/
 renders/
 qc/previews/
 qc/frames/
+voice_clone/out/*/_*.wav
