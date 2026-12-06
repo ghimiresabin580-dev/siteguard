@@ -75,7 +75,7 @@ def main():
             "subtitle_cues": caps, "key_terms_and_numbers": terms, **DESIGN[sid]})
     checks = {"narration_inside_its_scene": all(
         s["start"] - 0.5 <= n["start"] and n["end"] <= s["end"] + 0.6 for s in scenes for n in s["narration"]
-        if not (s["scene_id"] == 7 and n["segment_id"] == 36)),
+        if n["segment_id"] != 36),  # seg 36 deliberately spans the 7->8 cut
         "captions_do_not_overlap": all(a["end"] <= b["start"] + 1e-6 for a, b in zip(G.CAPTIONS, G.CAPTIONS[1:])),
         "speech_overlaps": al["speech_overlaps"]}
     save_json(ROOT / "master_timeline.json", {"duration_s": DURATION, "fps": 30, "resolution": "1696x956 (848x478 at 2x)",

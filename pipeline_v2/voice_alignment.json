@@ -1515,9 +1515,9 @@
    "planned_start": 83.5,
    "planned_end": 87.8,
    "actual_start": 83.5,
-   "actual_end": 85.07,
-   "raw_duration": 1.57,
-   "final_duration": 1.57,
+   "actual_end": 85.21,
+   "raw_duration": 1.71,
+   "final_duration": 1.71,
    "tempo": 1.0,
    "pitch_shift_st": 2.7,
    "offset_s": 0.0,
@@ -1533,15 +1533,15 @@
     ],
     [
      "फ्री",
-     83.725
+     83.766
     ],
     [
      "क्यापिटल",
-     83.972
+     84.031
     ],
     [
      "मुभमेन्ट।",
-     84.465
+     84.562
     ]
    ],
    "screen_words": [
@@ -1555,11 +1555,11 @@
     ],
     [
      "Capital",
-     83.725
+     83.766
     ],
     [
      "Movement",
-     83.972
+     84.031
     ]
    ]
   },

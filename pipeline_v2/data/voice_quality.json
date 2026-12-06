@@ -11,31 +11,29 @@
   "example2.flac": 0.129
  },
  "generated_final": {
-  "mean": 0.257,
+  "mean": 0.259,
   "median": 0.268,
-  "min": 0.15,
+  "min": 0.177,
   "max": 0.344,
-  "std": 0.042
+  "std": 0.039
  },
  "generated_raw": {
-  "mean": 0.188,
-  "min": 0.071,
+  "mean": 0.189,
+  "min": 0.078,
   "max": 0.286
  },
  "pitch_correction_effect": 0.07,
  "pitch": {
   "narrator_median_f0": 172.7,
-  "generated_segment_median_f0_mean": 174.5,
-  "generated_segment_median_f0_std": 8.5
+  "generated_segment_median_f0_mean": 175.0,
+  "generated_segment_median_f0_std": 8.8
  },
  "rate_chars_per_s": {
-  "mean": 12.23,
-  "std": 0.93,
+  "mean": 12.21,
+  "std": 0.83,
   "narrator_reference": 12.2
  },
- "outliers": [
-  18
- ],
+ "outliers": [],
  "below_other_speaker_plus_0.15": [
   1,
   2,
@@ -241,13 +239,13 @@
   },
   {
    "segment_id": 18,
-   "sim_raw": 0.071,
-   "sim_final": 0.15,
-   "median_f0": 168.2,
-   "chars_per_s": 15.92,
-   "spectral_centroid": 1586,
+   "sim_raw": 0.151,
+   "sim_final": 0.237,
+   "median_f0": 191.6,
+   "chars_per_s": 14.62,
+   "spectral_centroid": 1798,
    "tempo": 1.0,
-   "duration": 1.57
+   "duration": 1.71
   },
   {
    "segment_id": 19,
