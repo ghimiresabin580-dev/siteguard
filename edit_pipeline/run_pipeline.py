@@ -3,7 +3,7 @@ import subprocess
 import sys
 import time
 
-STAGES = ["analyze_video", "extract_audio", "enhance_voice", "align_transcript", "generate_music",
+STAGES = ["analyze_video", "extract_audio", "enhance_voice", "align_transcript", "prepare_voice_dataset", "generate_music",
           "mix_audio", "build_timeline", "generate_graphics", "compose_video", "validate_output"]
 
 if __name__ == "__main__":

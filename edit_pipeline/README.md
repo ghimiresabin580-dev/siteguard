@@ -16,6 +16,7 @@ python3 run_pipeline.py                # or: python3 run_pipeline.py generate_gr
 | 2 | `extract_audio.py` | `audio/voice_raw.wav` |
 | 3 | `enhance_voice.py` | `voice_clean.wav` (HPF, light denoise, EQ, de-ess, compression, −16 LUFS) |
 | 4 | `align_transcript.py` | `transcript.json`, `word_timestamps.json` |
+| 4b | `prepare_voice_dataset.py` | `voice_clone/`: 11 clips + `metadata.csv` (id\|Nepali text), `reference_sample.wav` (63.5 s) for voice cloning |
 | 5 | `generate_music.py` | `bg_music.wav` (original procedural score) |
 | 6 | `mix_audio.py` | `final_audio.wav` (sidechain-ducked, −15 LUFS, ≤ −1.5 dBTP) |
 | 7 | `build_timeline.py` | `timeline.json` (scenes tied to narration segments) |
