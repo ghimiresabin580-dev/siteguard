@@ -30,13 +30,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="comma list of segment ids to (re)generate")
     ap.add_argument("--seed", type=int, default=SEED)
+    ap.add_argument("--nfe", type=int, default=32, help="flow steps; 16 = ~2x faster, slightly rougher")
     args = ap.parse_args()
     RAW.mkdir(exist_ok=True)
     script = json.load(open(ROOT / "narration_script.json", encoding="utf-8"))
     only = {int(x) for x in args.only.split(",")} if args.only else None
     ref_wav, ref_text = cv.build_reference()
     t0 = time.time()
-    cloner = cv.Cloner(nfe=32)
+    cloner = cv.Cloner(nfe=args.nfe)
     print(f"model loaded in {time.time() - t0:.0f}s; reference: {ref_wav} | {ref_text}", flush=True)
     for s in script["segments"]:
         k = s["segment_id"]
