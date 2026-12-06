@@ -1,0 +1,13 @@
+{
+ "segment_id": 25,
+ "spoken": "यसलाई करेन्सी एप्रिसिएसन भनिन्छ।",
+ "model_text": "यसलाई करेन्सी एप्रिसिएसन भनिन्छ।",
+ "warnings": [],
+ "seed": 1993,
+ "speed": 0.87,
+ "nfe": 16,
+ "reference": "reference_f5.wav",
+ "raw_duration_s": 2.613,
+ "target_duration_s": 2.6,
+ "gen_time_s": 54.4
+}
