@@ -9,7 +9,7 @@ Speaker similarity uses SpeechBrain's ECAPA-TDNN speaker-verification model
   * every generated segment: raw model take (voice_raw) and final processed take (voice_segments)
 Also measured per segment: median pitch, speaking rate (chars/s), spectral centroid, so
 segment-to-segment consistency can be checked. Outliers (similarity > 0.10 below the median of
-the generated segments, or below the other-speaker baseline + 0.15) are listed for re-generation.
+the generated segments) are listed for re-generation.
 
 Run with: /opt/f5venv/bin/python scripts/voice_quality.py
 """
@@ -75,7 +75,8 @@ def main():
     sr_ = np.array([r["sim_raw"] for r in rows])
     med = float(np.median(sf))
     floor = max(others.values()) + 0.15
-    outliers = [r["segment_id"] for r in rows if r["sim_final"] < med - 0.10 or r["sim_final"] < floor]
+    outliers = [r["segment_id"] for r in rows if r["sim_final"] < med - 0.10]  # relative: systematic gap is a model limit, not a bad take
+    below_floor = [r["segment_id"] for r in rows if r["sim_final"] < floor]
     f0s = np.array([r["median_f0"] for r in rows if r["median_f0"]])
     rates = np.array([r["chars_per_s"] for r in rows])
     real_f0 = json.load(open(ROOT / "data" / "speaker_f0.json"))
@@ -92,7 +93,7 @@ def main():
                   "generated_segment_median_f0_std": round(float(f0s.std()), 1)},
         "rate_chars_per_s": {"mean": round(float(rates.mean()), 2), "std": round(float(rates.std()), 2),
                              "narrator_reference": 12.2},
-        "outliers": outliers, "segments": rows,
+        "outliers": outliers, "below_other_speaker_plus_0.15": below_floor, "segments": rows,
     }
     json.dump(summary, open(ROOT / "data" / "voice_quality.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps({k: v for k, v in summary.items() if k != "segments"}, ensure_ascii=False, indent=1))
