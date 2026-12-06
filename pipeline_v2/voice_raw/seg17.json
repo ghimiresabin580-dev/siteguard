@@ -1,0 +1,13 @@
+{
+ "segment_id": 17,
+ "spoken": "दुई, इन्डिपेन्डेन्ट मनिटरी पोलिसी।",
+ "model_text": "दुई, इन्डिपेन्डेन्ट मनिटरी पोलिसी।",
+ "warnings": [],
+ "seed": 1993,
+ "speed": 0.87,
+ "nfe": 16,
+ "reference": "reference_f5.wav",
+ "raw_duration_s": 2.731,
+ "target_duration_s": 4.25,
+ "gen_time_s": 57.7
+}
