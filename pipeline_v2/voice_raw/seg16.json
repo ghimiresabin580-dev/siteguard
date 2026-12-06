@@ -3,11 +3,11 @@
  "spoken": "एक, फिक्स्ड एक्सचेन्ज रेट।",
  "model_text": "एक, फिक्स्ड एक्सचेन्ज रेट।",
  "warnings": [],
- "seed": 2024,
+ "seed": 7,
  "speed": 0.87,
  "nfe": 16,
  "reference": "reference_f5.wav",
  "raw_duration_s": 2.027,
  "target_duration_s": 2.95,
- "gen_time_s": 53.1
+ "gen_time_s": 47.5
 }
