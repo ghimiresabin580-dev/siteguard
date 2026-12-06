@@ -1,0 +1,13 @@
+{
+ "segment_id": 31,
+ "spoken": "नेपालबाट भारत निर्यात हुने सामानहरु भारतीय बजारमा महँगो हुनेछन्।",
+ "model_text": "नेपालबाट भारत निर्यात हुने सामानहरु भारतीय बजारमा महँगो हुनेछन्।",
+ "warnings": [],
+ "seed": 1993,
+ "speed": 0.87,
+ "nfe": 16,
+ "reference": "reference_f5.wav",
+ "raw_duration_s": 5.131,
+ "target_duration_s": 4.95,
+ "gen_time_s": 69.9
+}
