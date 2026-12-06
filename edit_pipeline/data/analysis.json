@@ -1,0 +1,27 @@
+{
+  "file": "video_1.mp4",
+  "duration_s": 104.556708,
+  "video": {
+    "codec": "h264",
+    "width": 848,
+    "height": 478,
+    "fps": "30/1",
+    "pix_fmt": "yuv420p",
+    "frames": 3137,
+    "duration_s": 104.512333
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 44100,
+    "channels": 2,
+    "duration_s": 104.556708
+  },
+  "audio_loudness": {
+    "integrated_lufs": -16.9,
+    "true_peak_dbfs": -4.6
+  },
+  "notes": [
+    "Original visuals: kinetic Nepali typography on a maroon background with a few cut-out photos.",
+    "Audio is narration only (no music bed); L/R are effectively identical (mono)."
+  ]
+}

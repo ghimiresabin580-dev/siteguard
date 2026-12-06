@@ -1,0 +1,1377 @@
+{
+  "precision": "approximate word onsets (+/-0.25 s) derived from caption first-appearance; not forced alignment",
+  "words": [
+    {
+      "segment": 1,
+      "word": "एउटा",
+      "start_est": 0.4,
+      "caption_seen_at": 0.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 1,
+      "word": "कुरा",
+      "start_est": 0.4,
+      "caption_seen_at": 0.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 1,
+      "word": "कल्पना",
+      "start_est": 0.4,
+      "caption_seen_at": 0.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 1,
+      "word": "गर्नुस्",
+      "start_est": 0.75,
+      "caption_seen_at": 1.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 1,
+      "word": "त,",
+      "start_est": 1.25,
+      "caption_seen_at": 1.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 2,
+      "word": "भोलि",
+      "start_est": 1.75,
+      "caption_seen_at": 2.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 2,
+      "word": "बिहान",
+      "start_est": 2.25,
+      "caption_seen_at": 2.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 2,
+      "word": "तपाईं",
+      "start_est": 2.75,
+      "caption_seen_at": 3.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 2,
+      "word": "ब्युँझिँदा",
+      "start_est": 2.75,
+      "caption_seen_at": 3.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 3,
+      "word": "Rs 1 (Nepal) = ₹1 (India)",
+      "start_est": 4.25,
+      "caption_seen_at": 4.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 4,
+      "word": "के",
+      "start_est": 7.75,
+      "caption_seen_at": 8.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 4,
+      "word": "होला?",
+      "start_est": 8.25,
+      "caption_seen_at": 8.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 5,
+      "word": "के",
+      "start_est": 9.75,
+      "caption_seen_at": 10.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 5,
+      "word": "भारतबाट",
+      "start_est": 9.75,
+      "caption_seen_at": 10.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 5,
+      "word": "आउने",
+      "start_est": 10.25,
+      "caption_seen_at": 10.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 5,
+      "word": "लुगा,",
+      "start_est": 10.25,
+      "caption_seen_at": 10.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 5,
+      "word": "Gadget",
+      "start_est": 10.75,
+      "caption_seen_at": 11.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 5,
+      "word": "वा",
+      "start_est": 11.25,
+      "caption_seen_at": 11.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 5,
+      "word": "खाद्यान्नहरू",
+      "start_est": 12.25,
+      "caption_seen_at": 12.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 5,
+      "word": "एक्कासि",
+      "start_est": 12.75,
+      "caption_seen_at": 13.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 5,
+      "word": "सस्तो",
+      "start_est": 13.25,
+      "caption_seen_at": 13.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 5,
+      "word": "होलान्?",
+      "start_est": 13.75,
+      "caption_seen_at": 14.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 6,
+      "word": "भारतमा",
+      "start_est": 14.75,
+      "caption_seen_at": 15.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 6,
+      "word": "पसिना",
+      "start_est": 15.25,
+      "caption_seen_at": 15.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 6,
+      "word": "बगाइरहेका",
+      "start_est": 15.25,
+      "caption_seen_at": 15.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 6,
+      "word": "लाखौँ",
+      "start_est": 16.25,
+      "caption_seen_at": 16.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 6,
+      "word": "नेपाली",
+      "start_est": 16.75,
+      "caption_seen_at": 17.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 6,
+      "word": "दाजुभाइले",
+      "start_est": 16.75,
+      "caption_seen_at": 17.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 6,
+      "word": "पठाउने",
+      "start_est": 17.75,
+      "caption_seen_at": 18.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 6,
+      "word": "Remittance",
+      "start_est": 18.25,
+      "caption_seen_at": 18.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 6,
+      "word": "को",
+      "start_est": 18.75,
+      "caption_seen_at": 19.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 6,
+      "word": "मूल्य",
+      "start_est": 18.75,
+      "caption_seen_at": 19.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 6,
+      "word": "के",
+      "start_est": 19.75,
+      "caption_seen_at": 20.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 6,
+      "word": "होला?",
+      "start_est": 19.75,
+      "caption_seen_at": 20.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 7,
+      "word": "अनि",
+      "start_est": 20.75,
+      "caption_seen_at": 21.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 7,
+      "word": "के",
+      "start_est": 21.25,
+      "caption_seen_at": 21.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 7,
+      "word": "Exchange",
+      "start_est": 21.75,
+      "caption_seen_at": 22.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 7,
+      "word": "Rate",
+      "start_est": 22.25,
+      "caption_seen_at": 22.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 7,
+      "word": "परिवर्तन",
+      "start_est": 22.75,
+      "caption_seen_at": 23.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 7,
+      "word": "हुँदैमा",
+      "start_est": 23.25,
+      "caption_seen_at": 23.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 7,
+      "word": "हामी",
+      "start_est": 23.75,
+      "caption_seen_at": 24.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 7,
+      "word": "रातारात",
+      "start_est": 24.25,
+      "caption_seen_at": 24.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 7,
+      "word": "धनी",
+      "start_est": 24.75,
+      "caption_seen_at": 25.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 7,
+      "word": "बन्छौँ",
+      "start_est": 24.75,
+      "caption_seen_at": 25.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 7,
+      "word": "त?",
+      "start_est": 25.25,
+      "caption_seen_at": 25.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 8,
+      "word": "सुन्दा",
+      "start_est": 26.41,
+      "caption_seen_at": 26.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 8,
+      "word": "एउटा",
+      "start_est": 26.41,
+      "caption_seen_at": 26.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 8,
+      "word": "Currency",
+      "start_est": 27.75,
+      "caption_seen_at": 28.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 8,
+      "word": "Conversion",
+      "start_est": 28.25,
+      "caption_seen_at": 28.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 8,
+      "word": "को",
+      "start_est": 28.75,
+      "caption_seen_at": 29.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 8,
+      "word": "विषय",
+      "start_est": 28.75,
+      "caption_seen_at": 29.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 8,
+      "word": "जस्तो",
+      "start_est": 29.25,
+      "caption_seen_at": 29.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 8,
+      "word": "लाग्न",
+      "start_est": 29.25,
+      "caption_seen_at": 29.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 8,
+      "word": "सक्छ।",
+      "start_est": 29.75,
+      "caption_seen_at": 30.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 9,
+      "word": "तर,",
+      "start_est": 31.42,
+      "caption_seen_at": 31.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 9,
+      "word": "यो",
+      "start_est": 31.42,
+      "caption_seen_at": 31.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 9,
+      "word": "एउटा",
+      "start_est": 31.75,
+      "caption_seen_at": 32.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 9,
+      "word": "Conversion",
+      "start_est": 31.75,
+      "caption_seen_at": 32.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 9,
+      "word": "को",
+      "start_est": 31.75,
+      "caption_seen_at": 32.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 9,
+      "word": "पछाडि",
+      "start_est": 32.25,
+      "caption_seen_at": 32.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 9,
+      "word": "नेपालको",
+      "start_est": 33.25,
+      "caption_seen_at": 33.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 9,
+      "word": "आर्थिक",
+      "start_est": 33.75,
+      "caption_seen_at": 34.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 9,
+      "word": "इतिहास,",
+      "start_est": 34.25,
+      "caption_seen_at": 34.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 10,
+      "word": "अन्तर्राष्ट्रिय",
+      "start_est": 34.75,
+      "caption_seen_at": 35.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 10,
+      "word": "व्यापार",
+      "start_est": 35.25,
+      "caption_seen_at": 35.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 10,
+      "word": "र",
+      "start_est": 35.75,
+      "caption_seen_at": 36.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 10,
+      "word": "विश्व",
+      "start_est": 35.75,
+      "caption_seen_at": 36.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 10,
+      "word": "अर्थतन्त्रका",
+      "start_est": 36.25,
+      "caption_seen_at": 36.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 10,
+      "word": "जटिल",
+      "start_est": 37.25,
+      "caption_seen_at": 37.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 10,
+      "word": "सिद्धान्तहरू",
+      "start_est": 37.75,
+      "caption_seen_at": 38.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 10,
+      "word": "लुकेका",
+      "start_est": 38.25,
+      "caption_seen_at": 38.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 10,
+      "word": "छन्।",
+      "start_est": 38.75,
+      "caption_seen_at": 39.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 11,
+      "word": "आज",
+      "start_est": 39.83,
+      "caption_seen_at": 39.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 11,
+      "word": "हामी",
+      "start_est": 39.83,
+      "caption_seen_at": 40.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 11,
+      "word": "यही",
+      "start_est": 39.83,
+      "caption_seen_at": 40.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 11,
+      "word": "रोचक",
+      "start_est": 40.25,
+      "caption_seen_at": 40.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 11,
+      "word": "विषयलाई",
+      "start_est": 40.75,
+      "caption_seen_at": 41.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 11,
+      "word": "सरल",
+      "start_est": 41.25,
+      "caption_seen_at": 41.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 11,
+      "word": "भाषामा",
+      "start_est": 41.75,
+      "caption_seen_at": 42.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 11,
+      "word": "बुझ्ने",
+      "start_est": 42.25,
+      "caption_seen_at": 42.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 11,
+      "word": "प्रयास",
+      "start_est": 42.25,
+      "caption_seen_at": 42.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 11,
+      "word": "गर्नेछौँ।",
+      "start_est": 42.75,
+      "caption_seen_at": 43.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 12,
+      "word": "सबैभन्दा",
+      "start_est": 43.82,
+      "caption_seen_at": 44.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 12,
+      "word": "पहिले,",
+      "start_est": 44.25,
+      "caption_seen_at": 44.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 12,
+      "word": "अहिलेको",
+      "start_est": 45.25,
+      "caption_seen_at": 45.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 12,
+      "word": "Exchange",
+      "start_est": 45.75,
+      "caption_seen_at": 46.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 12,
+      "word": "Rate",
+      "start_est": 45.75,
+      "caption_seen_at": 46.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 13,
+      "word": "₹1 (India) = Rs 1.60 (Nepal)",
+      "start_est": 46.25,
+      "caption_seen_at": 46.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "अर्थात्,",
+      "start_est": 52.35,
+      "caption_seen_at": 52.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "यदि",
+      "start_est": 52.75,
+      "caption_seen_at": 53.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "तपाईंले",
+      "start_est": 52.75,
+      "caption_seen_at": 53.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "भारतको",
+      "start_est": 53.25,
+      "caption_seen_at": 53.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "100",
+      "start_est": 53.75,
+      "caption_seen_at": 54.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "रुपैयाँको",
+      "start_est": 54.25,
+      "caption_seen_at": 54.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "सामान",
+      "start_est": 54.25,
+      "caption_seen_at": 54.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "किन्नुभयो",
+      "start_est": 54.75,
+      "caption_seen_at": 55.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "भने",
+      "start_est": 55.25,
+      "caption_seen_at": 55.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "नेपालमा",
+      "start_est": 55.75,
+      "caption_seen_at": 56.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "त्यसको",
+      "start_est": 56.25,
+      "caption_seen_at": 56.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "मूल्य",
+      "start_est": 56.75,
+      "caption_seen_at": 57.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "160",
+      "start_est": 57.25,
+      "caption_seen_at": 57.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "रुपैयाँ",
+      "start_est": 58.25,
+      "caption_seen_at": 58.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "पर्न",
+      "start_est": 58.75,
+      "caption_seen_at": 59.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 14,
+      "word": "जान्छ।",
+      "start_est": 59.25,
+      "caption_seen_at": 59.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "नेपालले",
+      "start_est": 60.07,
+      "caption_seen_at": 60.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "भारतीय",
+      "start_est": 60.25,
+      "caption_seen_at": 60.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "रुपैयाँसँग",
+      "start_est": 60.75,
+      "caption_seen_at": 61.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "आफ्नो",
+      "start_est": 61.25,
+      "caption_seen_at": 61.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "Exchange",
+      "start_est": 61.75,
+      "caption_seen_at": 62.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "Rate",
+      "start_est": 62.25,
+      "caption_seen_at": 62.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "स्थिर",
+      "start_est": 62.25,
+      "caption_seen_at": 62.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "राखेको",
+      "start_est": 62.75,
+      "caption_seen_at": 63.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "छ,",
+      "start_est": 63.75,
+      "caption_seen_at": 64.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "जसलाई",
+      "start_est": 63.75,
+      "caption_seen_at": 64.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "Economics",
+      "start_est": 64.25,
+      "caption_seen_at": 64.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "मा",
+      "start_est": 64.25,
+      "caption_seen_at": 64.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "Currency",
+      "start_est": 65.25,
+      "caption_seen_at": 65.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "Peg",
+      "start_est": 65.75,
+      "caption_seen_at": 66.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 15,
+      "word": "भनिन्छ।",
+      "start_est": 66.25,
+      "caption_seen_at": 66.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 16,
+      "word": "तर",
+      "start_est": 67.25,
+      "caption_seen_at": 67.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 16,
+      "word": "यहाँ",
+      "start_est": 67.25,
+      "caption_seen_at": 67.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 16,
+      "word": "एउटा",
+      "start_est": 67.25,
+      "caption_seen_at": 67.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 16,
+      "word": "प्रश्न",
+      "start_est": 67.75,
+      "caption_seen_at": 68.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 16,
+      "word": "उठ्छ।",
+      "start_est": 68.25,
+      "caption_seen_at": 68.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 17,
+      "word": "नेपालले",
+      "start_est": 69.25,
+      "caption_seen_at": 69.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 17,
+      "word": "आफ्नो",
+      "start_est": 69.75,
+      "caption_seen_at": 70.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 17,
+      "word": "मुद्राको",
+      "start_est": 69.75,
+      "caption_seen_at": 70.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 17,
+      "word": "Exchange",
+      "start_est": 70.25,
+      "caption_seen_at": 70.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 17,
+      "word": "Rate",
+      "start_est": 70.75,
+      "caption_seen_at": 71.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 17,
+      "word": "भारतीय",
+      "start_est": 71.25,
+      "caption_seen_at": 71.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 17,
+      "word": "रुपैयाँसँगै",
+      "start_est": 71.75,
+      "caption_seen_at": 72.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 17,
+      "word": "किन",
+      "start_est": 72.25,
+      "caption_seen_at": 72.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 17,
+      "word": "स्थिर",
+      "start_est": 72.75,
+      "caption_seen_at": 73.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 17,
+      "word": "राख्यो",
+      "start_est": 73.24,
+      "caption_seen_at": 73.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 17,
+      "word": "त?",
+      "start_est": 73.24,
+      "caption_seen_at": 73.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 18,
+      "word": "डलर",
+      "start_est": 73.75,
+      "caption_seen_at": 74.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 18,
+      "word": "वा",
+      "start_est": 74.25,
+      "caption_seen_at": 74.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 18,
+      "word": "युरोसँग",
+      "start_est": 74.75,
+      "caption_seen_at": 75.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 18,
+      "word": "किन",
+      "start_est": 75.25,
+      "caption_seen_at": 75.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 18,
+      "word": "स्थिर",
+      "start_est": 75.25,
+      "caption_seen_at": 75.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 18,
+      "word": "राखेन?",
+      "start_est": 75.75,
+      "caption_seen_at": 76.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 19,
+      "word": "यसको",
+      "start_est": 76.75,
+      "caption_seen_at": 77.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 19,
+      "word": "एउटा",
+      "start_est": 76.75,
+      "caption_seen_at": 77.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 19,
+      "word": "मुख्य",
+      "start_est": 77.25,
+      "caption_seen_at": 77.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 19,
+      "word": "कारण",
+      "start_est": 77.75,
+      "caption_seen_at": 78.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 19,
+      "word": "हो,",
+      "start_est": 78.25,
+      "caption_seen_at": 78.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 19,
+      "word": "हाम्रो",
+      "start_est": 78.25,
+      "caption_seen_at": 78.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 19,
+      "word": "रोटीबेटी",
+      "start_est": 78.75,
+      "caption_seen_at": 79.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 19,
+      "word": "र",
+      "start_est": 79.25,
+      "caption_seen_at": 79.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 19,
+      "word": "व्यापारको",
+      "start_est": 79.75,
+      "caption_seen_at": 80.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 19,
+      "word": "सम्बन्ध।",
+      "start_est": 80.25,
+      "caption_seen_at": 80.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 20,
+      "word": "भारत",
+      "start_est": 80.94,
+      "caption_seen_at": 81.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 20,
+      "word": "नेपालको",
+      "start_est": 81.25,
+      "caption_seen_at": 81.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 20,
+      "word": "सबैभन्दा",
+      "start_est": 81.75,
+      "caption_seen_at": 82.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 20,
+      "word": "ठूलो",
+      "start_est": 82.25,
+      "caption_seen_at": 82.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 20,
+      "word": "व्यापारिक",
+      "start_est": 82.75,
+      "caption_seen_at": 83.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 20,
+      "word": "साझेदार",
+      "start_est": 83.25,
+      "caption_seen_at": 83.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 20,
+      "word": "हो।",
+      "start_est": 83.75,
+      "caption_seen_at": 84.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 21,
+      "word": "हाम्रो",
+      "start_est": 84.34,
+      "caption_seen_at": 84.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 21,
+      "word": "भान्सादेखि",
+      "start_est": 84.75,
+      "caption_seen_at": 85.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 21,
+      "word": "विकासका",
+      "start_est": 85.75,
+      "caption_seen_at": 86.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 21,
+      "word": "आयोजनासम्मका",
+      "start_est": 86.25,
+      "caption_seen_at": 86.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 21,
+      "word": "अधिकांश",
+      "start_est": 87.25,
+      "caption_seen_at": 87.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 21,
+      "word": "सामान",
+      "start_est": 87.75,
+      "caption_seen_at": 88.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 21,
+      "word": "भारतबाटै",
+      "start_est": 88.25,
+      "caption_seen_at": 88.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 21,
+      "word": "आउँछन्।",
+      "start_est": 89.25,
+      "caption_seen_at": 89.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 22,
+      "word": "खुला",
+      "start_est": 90.35,
+      "caption_seen_at": 90.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 22,
+      "word": "सिमाना,",
+      "start_est": 90.35,
+      "caption_seen_at": 90.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 22,
+      "word": "रोजगारी",
+      "start_est": 90.75,
+      "caption_seen_at": 91.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 22,
+      "word": "र",
+      "start_est": 91.25,
+      "caption_seen_at": 91.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 22,
+      "word": "पर्यटनका",
+      "start_est": 91.75,
+      "caption_seen_at": 92.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 22,
+      "word": "कारण",
+      "start_est": 92.25,
+      "caption_seen_at": 92.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 22,
+      "word": "दुई",
+      "start_est": 92.75,
+      "caption_seen_at": 93.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 22,
+      "word": "देशको",
+      "start_est": 93.25,
+      "caption_seen_at": 93.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 22,
+      "word": "अर्थतन्त्र",
+      "start_est": 93.25,
+      "caption_seen_at": 93.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 22,
+      "word": "एकअर्कासँग",
+      "start_est": 94.25,
+      "caption_seen_at": 94.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 22,
+      "word": "जोडिएका",
+      "start_est": 94.75,
+      "caption_seen_at": 95.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 22,
+      "word": "छन्।",
+      "start_est": 95.25,
+      "caption_seen_at": 95.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 23,
+      "word": "यस्तो",
+      "start_est": 96.3,
+      "caption_seen_at": 96.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 23,
+      "word": "अवस्थामा",
+      "start_est": 96.3,
+      "caption_seen_at": 96.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 23,
+      "word": "Exchange",
+      "start_est": 97.25,
+      "caption_seen_at": 97.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 23,
+      "word": "Rate",
+      "start_est": 97.75,
+      "caption_seen_at": 98.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 23,
+      "word": "स्थिर",
+      "start_est": 97.75,
+      "caption_seen_at": 98.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 23,
+      "word": "राख्दा",
+      "start_est": 98.25,
+      "caption_seen_at": 98.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 23,
+      "word": "व्यापारमा",
+      "start_est": 98.75,
+      "caption_seen_at": 99.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 23,
+      "word": "हुने",
+      "start_est": 99.25,
+      "caption_seen_at": 99.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 23,
+      "word": "अनिश्चितता",
+      "start_est": 99.75,
+      "caption_seen_at": 100.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 23,
+      "word": "र",
+      "start_est": 100.25,
+      "caption_seen_at": 100.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 23,
+      "word": "जोखिम",
+      "start_est": 100.25,
+      "caption_seen_at": 100.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 23,
+      "word": "कम",
+      "start_est": 100.75,
+      "caption_seen_at": 101.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 23,
+      "word": "हुन्छ,",
+      "start_est": 101.25,
+      "caption_seen_at": 101.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 23,
+      "word": "जसले",
+      "start_est": 101.75,
+      "caption_seen_at": 102.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 24,
+      "word": "आर्थिक",
+      "start_est": 102.25,
+      "caption_seen_at": 102.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 24,
+      "word": "कारोबारलाई",
+      "start_est": 102.75,
+      "caption_seen_at": 103.0,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 24,
+      "word": "सहज",
+      "start_est": 103.25,
+      "caption_seen_at": 103.5,
+      "uncertainty_s": 0.25
+    },
+    {
+      "segment": 24,
+      "word": "बनाउँछ।",
+      "start_est": 103.25,
+      "caption_seen_at": 103.5,
+      "uncertainty_s": 0.25
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+ "segment_id": 2,
+ "spoken": "नेपालले भारतीय रुपैयाँसँगको एक्सचेन्ज रेट स्थिर राखेको छ,",
+ "model_text": "नेपालले भारतीय रुपैयाँसँगको एक्सचेन्ज रेट स्थिर राखेको छ,",
+ "warnings": [],
+ "seed": 1993,
+ "speed": 0.87,
+ "nfe": 32,
+ "reference": "reference_f5.wav",
+ "raw_duration_s": 4.512,
+ "target_duration_s": 4.3,
+ "gen_time_s": 135.4
+}

@@ -1,0 +1,136 @@
+{
+ "file": "final_video_1.mp4",
+ "size_mb": 42.3,
+ "duration_s": 246.489,
+ "video": {
+  "codec": "h264",
+  "profile": "High",
+  "width": 1696,
+  "height": 956,
+  "fps": "30/1",
+  "pix_fmt": "yuv420p",
+  "frames": 7394,
+  "bitrate_kbps": 1120,
+  "duration_s": 246.466667,
+  "aspect_matches_original": true
+ },
+ "audio": {
+  "codec": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "bitrate_kbps": 246,
+  "duration_s": 246.489
+ },
+ "av_duration_diff_s": 0.022,
+ "source_duration_s": 246.489,
+ "duration_diff_vs_source_s": 0.0,
+ "black_segments": [
+  [
+   246.033,
+   246.433
+  ]
+ ],
+ "unintended_black_segments": [],
+ "frozen_segments_over_4s": [],
+ "decode_errors": [],
+ "loudness": {
+  "integrated_lufs": -15.0,
+  "lra_lu": 2.3,
+  "true_peak_dbtp": -2.7
+ },
+ "sample_peak_dbfs": -2.684579,
+ "audio_gaps_over_1_5s_below_-50dB": [],
+ "mix": {
+  "voice_master": {
+   "I": -24.1,
+   "TP": -3.4,
+   "LRA": 4.6
+  },
+  "voice_clean": {
+   "I": -16.0,
+   "TP": -2.0,
+   "LRA": 3.2
+  },
+  "voice_chain": "highpass=f=90:poles=2,equalizer=f=250:t=q:w=1.0:g=-1.5,equalizer=f=3200:t=q:w=0.9:g=2,deesser=i=0.25:m=0.5:f=0.5:s=o,acompressor=threshold=-22dB:ratio=2:attack=15:release=200:knee=4:makeup=1",
+  "final_integrated_lufs": -15.0,
+  "final_true_peak_dbtp": -2.7,
+  "final_lra_lu": 2.3,
+  "music_gain_db": 1.9,
+  "master_gain_db": 0.8,
+  "bed_lufs_during_speech": -24.2,
+  "bed_lufs_during_pauses": -17.7,
+  "sample_peak_dbfs": -2.69,
+  "duration_s": 246.489
+ },
+ "narration": {
+  "segments": 47,
+  "speech_overlaps": 0,
+  "min_gap_s": 0.18,
+  "max_offset_from_subtitle_s": 1.099,
+  "first_start_s": 0.18,
+  "last_end_s": 245.966,
+  "tempo_adjusted": 13,
+  "max_tempo": 1.1,
+  "constant_pitch_shift_st": 2.7
+ },
+ "voice_identity": {
+  "real_vs_real_loo": {
+   "mean": 0.87,
+   "min": 0.703,
+   "max": 0.919
+  },
+  "other_speakers": {
+   "example1.wav": -0.055,
+   "example2.flac": 0.129
+  },
+  "generated_final": {
+   "mean": 0.259,
+   "median": 0.268,
+   "min": 0.177,
+   "max": 0.344,
+   "std": 0.039
+  },
+  "generated_raw": {
+   "mean": 0.189,
+   "min": 0.078,
+   "max": 0.286
+  },
+  "pitch": {
+   "narrator_median_f0": 172.7,
+   "generated_segment_median_f0_mean": 175.0,
+   "generated_segment_median_f0_std": 8.8
+  },
+  "rate_chars_per_s": {
+   "mean": 12.21,
+   "std": 0.83,
+   "narrator_reference": 12.2
+  },
+  "outliers": []
+ },
+ "timeline_checks": {
+  "narration_inside_its_scene": true,
+  "captions_do_not_overlap": true,
+  "speech_overlaps": 0
+ },
+ "checks": {
+  "H.264 video": true,
+  "AAC audio": true,
+  "original aspect ratio (848:478)": true,
+  "original frame rate (30 fps)": true,
+  "full duration kept (±0.05 s of 246.489 s)": true,
+  "A/V streams aligned (±0.05 s)": true,
+  "no unintended black frames": true,
+  "no frozen picture > 4 s": true,
+  "decodes without errors": true,
+  "integrated loudness -16..-14 LUFS": true,
+  "true peak <= -1 dBTP": true,
+  "no audio dropouts > 1.5 s": true,
+  "music bed -26..-22 LUFS under speech": true,
+  "narration: 47 sentences, no overlapping speech": true,
+  "narration within 1.0 s of its subtitle cue": false,
+  "captions never overlap": true,
+  "narration stays in its scene": true,
+  "every segment closer to narrator than other speakers": true,
+  "no voice-identity outlier segments": true
+ }
+}

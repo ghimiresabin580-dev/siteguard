@@ -1,0 +1,13 @@
+{
+ "segment_id": 24,
+ "spoken": "यसको मतलब नेपाली रुपैयाँको मूल्य साठी प्रतिशतले बढ्छ।",
+ "model_text": "यसको मतलब नेपाली रुपैयाँको मूल्य साठी प्रतिशतले बढ्छ।",
+ "warnings": [],
+ "seed": 1993,
+ "speed": 0.87,
+ "nfe": 16,
+ "reference": "reference_f5.wav",
+ "raw_duration_s": 4.224,
+ "target_duration_s": 4.0,
+ "gen_time_s": 66.0
+}

@@ -1,0 +1,6767 @@
+{
+ "source": "source/video_1.mp4",
+ "fps_sampled": 10,
+ "threshold": 100,
+ "screens": [
+  {
+   "screen": 1,
+   "start": 0.0,
+   "end": 2.1,
+   "full_frame_t": 1.73,
+   "image": "data/screens/s001.png",
+   "words": [
+    {
+     "text": "तर",
+     "conf": 94.2,
+     "box": [
+      224,
+      159,
+      82,
+      47
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 0.0
+    },
+    {
+     "text": "यहाँनेर",
+     "conf": 27.7,
+     "box": [
+      321,
+      145,
+      163,
+      62
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 0.1
+    },
+    {
+     "text": "एउटा",
+     "conf": 96.8,
+     "box": [
+      500,
+      169,
+      123,
+      38
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 0.6
+    },
+    {
+     "text": "रोचक",
+     "conf": 95.6,
+     "box": [
+      166,
+      249,
+      140,
+      73
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 0.8
+    },
+    {
+     "text": "कुरा",
+     "conf": 95.3,
+     "box": [
+      322,
+      249,
+      106,
+      106
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 1.2
+    },
+    {
+     "text": "si",
+     "conf": 61.8,
+     "box": [
+      442,
+      267,
+      90,
+      53
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 1.4
+    },
+    {
+     "text": "जरुरो",
+     "conf": 88.1,
+     "box": [
+      547,
+      252,
+      136,
+      54
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 1.7
+    }
+   ]
+  },
+  {
+   "screen": 2,
+   "start": 2.1,
+   "end": 6.6,
+   "full_frame_t": 6.13,
+   "image": "data/screens/s002.png",
+   "words": [
+    {
+     "text": "नेपालले",
+     "conf": 95.8,
+     "box": [
+      289,
+      97,
+      270,
+      74
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 2.8
+    },
+    {
+     "text": "आरतीय",
+     "conf": 88.8,
+     "box": [
+      191,
+      219,
+      172,
+      48
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 3.4
+    },
+    {
+     "text": "रुपैयाँसँगको",
+     "conf": 90.6,
+     "box": [
+      378,
+      210,
+      283,
+      57
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 3.9
+    },
+    {
+     "text": "Exchange",
+     "conf": 95.5,
+     "box": [
+      63,
+      311,
+      280,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 4.9
+    },
+    {
+     "text": "Rate",
+     "conf": 96.9,
+     "box": [
+      365,
+      315,
+      124,
+      84
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 5.5
+    },
+    {
+     "text": "स्थिर",
+     "conf": 93.3,
+     "box": [
+      509,
+      301,
+      106,
+      52
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 5.8
+    },
+    {
+     "text": "राखेको",
+     "conf": 95.1,
+     "box": [
+      628,
+      303,
+      160,
+      50
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 6.1
+    }
+   ]
+  },
+  {
+   "screen": 3,
+   "start": 6.6,
+   "end": 10.0,
+   "full_frame_t": 9.43,
+   "image": "data/screens/s003.png",
+   "words": [
+    {
+     "text": "छ,",
+     "conf": 96.7,
+     "box": [
+      84,
+      168,
+      62,
+      48
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 6.6
+    },
+    {
+     "text": "१",
+     "conf": 70.4,
+     "box": [
+      418,
+      341,
+      13,
+      13
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 6.9
+    },
+    {
+     "text": "तर",
+     "conf": 93.7,
+     "box": [
+      166,
+      159,
+      81,
+      47
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 7.1
+    },
+    {
+     "text": "अमेरिकी",
+     "conf": 49.6,
+     "box": [
+      265,
+      151,
+      211,
+      56
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 7.4
+    },
+    {
+     "text": "डलरसँगको",
+     "conf": 89.6,
+     "box": [
+      493,
+      144,
+      271,
+      62
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 7.9
+    },
+    {
+     "text": "हाम्रो",
+     "conf": 93.3,
+     "box": [
+      222,
+      252,
+      120,
+      55
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 8.6
+    },
+    {
+     "text": "साम्बन्ध",
+     "conf": 88.5,
+     "box": [
+      359,
+      267,
+      168,
+      38
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 8.9
+    },
+    {
+     "text": "जने",
+     "conf": 92.1,
+     "box": [
+      546,
+      251,
+      80,
+      54
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 9.4
+    }
+   ]
+  },
+  {
+   "screen": 4,
+   "start": 10.0,
+   "end": 11.3,
+   "full_frame_t": 10.93,
+   "image": "data/screens/s004.png",
+   "words": [
+    {
+     "text": "परिवर्तन",
+     "conf": 94.6,
+     "box": [
+      171,
+      182,
+      257,
+      124
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 10.0
+    },
+    {
+     "text": "अइरहन्छ।",
+     "conf": 90.6,
+     "box": [
+      459,
+      216,
+      206,
+      43
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 10.7
+    }
+   ]
+  },
+  {
+   "screen": 5,
+   "start": 11.3,
+   "end": 13.2,
+   "full_frame_t": 12.83,
+   "image": "data/screens/s005.png",
+   "words": [
+    {
+     "text": "यसलाई",
+     "conf": 95.4,
+     "box": [
+      259,
+      80,
+      190,
+      60
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 11.3
+    },
+    {
+     "text": "एउटा",
+     "conf": 96.1,
+     "box": [
+      466,
+      96,
+      123,
+      38
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 11.7
+    },
+    {
+     "text": "dG",
+     "conf": 39.0,
+     "box": [
+      204,
+      200,
+      100,
+      80
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 12.1
+    },
+    {
+     "text": "lerUldic",
+     "conf": 16.7,
+     "box": [
+      206,
+      202,
+      435,
+      62
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 12.1
+    },
+    {
+     "text": "qsill",
+     "conf": 63.2,
+     "box": [
+      361,
+      306,
+      124,
+      74
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 12.8
+    }
+   ]
+  },
+  {
+   "screen": 6,
+   "start": 13.2,
+   "end": 19.5,
+   "full_frame_t": 18.63,
+   "image": "data/screens/s006.png",
+   "words": [
+    {
+     "text": "आनौँ,",
+     "conf": 76.7,
+     "box": [
+      188,
+      204,
+      108,
+      56
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 13.3
+    },
+    {
+     "text": "*",
+     "conf": 67.5,
+     "box": [
+      415,
+      332,
+      17,
+      18
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 13.5
+    },
+    {
+     "text": "$1",
+     "conf": 92.9,
+     "box": [
+      318,
+      271,
+      43,
+      35
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 14.3
+    },
+    {
+     "text": "USD=",
+     "conf": 91.9,
+     "box": [
+      372,
+      274,
+      111,
+      30
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 14.3
+    },
+    {
+     "text": "NPR",
+     "conf": 96.0,
+     "box": [
+      497,
+      274,
+      81,
+      31
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 16.7
+    },
+    {
+     "text": "150",
+     "conf": 96.8,
+     "box": [
+      591,
+      274,
+      68,
+      32
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 16.7
+    }
+   ]
+  },
+  {
+   "screen": 7,
+   "start": 19.5,
+   "end": 27.4,
+   "full_frame_t": 26.43,
+   "image": "data/screens/s007.png",
+   "words": [
+    {
+     "text": "NPR",
+     "conf": 94.1,
+     "box": [
+      198,
+      184,
+      85,
+      28
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 19.5
+    },
+    {
+     "text": "150",
+     "conf": 94.1,
+     "box": [
+      296,
+      182,
+      66,
+      30
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 19.5
+    },
+    {
+     "text": "+",
+     "conf": 81.0,
+     "box": [
+      415,
+      333,
+      17,
+      16
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 20.4
+    },
+    {
+     "text": "1.6",
+     "conf": 96.1,
+     "box": [
+      238,
+      251,
+      67,
+      38
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 21.3
+    },
+    {
+     "text": "——INR",
+     "conf": 67.2,
+     "box": [
+      373,
+      218,
+      148,
+      31
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 23.7
+    },
+    {
+     "text": "93.75",
+     "conf": 93.3,
+     "box": [
+      535,
+      215,
+      121,
+      34
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 23.7
+    }
+   ]
+  },
+  {
+   "screen": 8,
+   "start": 27.4,
+   "end": 28.9,
+   "full_frame_t": 28.43,
+   "image": "data/screens/s008.png",
+   "words": [
+    {
+     "text": "यसको",
+     "conf": 94.3,
+     "box": [
+      300,
+      132,
+      248,
+      80
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 27.4
+    },
+    {
+     "text": "अर्थ",
+     "conf": 94.5,
+     "box": [
+      246,
+      259,
+      94,
+      69
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 27.7
+    },
+    {
+     "text": "@",
+     "conf": 58.3,
+     "box": [
+      356,
+      263,
+      35,
+      53
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 27.9
+    },
+    {
+     "text": "él",
+     "conf": 59.5,
+     "box": [
+      427,
+      263,
+      55,
+      104
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 28.2
+    },
+    {
+     "text": "भने,",
+     "conf": 96.7,
+     "box": [
+      505,
+      263,
+      93,
+      63
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 28.3
+    }
+   ]
+  },
+  {
+   "screen": 9,
+   "start": 28.9,
+   "end": 32.5,
+   "full_frame_t": 32.13,
+   "image": "data/screens/s009.png",
+   "words": [
+    {
+     "text": "aie",
+     "conf": 56.5,
+     "box": [
+      378,
+      44,
+      92,
+      55
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 28.9
+    },
+    {
+     "text": "अन्तर्राष्ट्रिय",
+     "conf": 95.9,
+     "box": [
+      250,
+      134,
+      350,
+      90
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 29.2
+    },
+    {
+     "text": "बजारमा",
+     "conf": 92.5,
+     "box": [
+      161,
+      275,
+      183,
+      36
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 30.0
+    },
+    {
+     "text": "आारतीय",
+     "conf": 83.9,
+     "box": [
+      362,
+      262,
+      175,
+      49
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 30.6
+    },
+    {
+     "text": "रुपैयाँ",
+     "conf": 95.9,
+     "box": [
+      552,
+      252,
+      134,
+      58
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 31.1
+    },
+    {
+     "text": "इलरको",
+     "conf": 86.7,
+     "box": [
+      231,
+      346,
+      172,
+      58
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 31.6
+    },
+    {
+     "text": "तुलनामा",
+     "conf": 95.1,
+     "box": [
+      418,
+      346,
+      196,
+      96
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 32.0
+    }
+   ]
+  },
+  {
+   "screen": 10,
+   "start": 32.5,
+   "end": 35.5,
+   "full_frame_t": 34.93,
+   "image": "data/screens/s010.png",
+   "words": [
+    {
+     "text": "कमजोर",
+     "conf": 69.4,
+     "box": [
+      301,
+      146,
+      245,
+      68
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 32.5
+    },
+    {
+     "text": "अयो",
+     "conf": 91.3,
+     "box": [
+      62,
+      258,
+      88,
+      45
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 33.0
+    },
+    {
+     "text": "Wa",
+     "conf": 61.3,
+     "box": [
+      167,
+      258,
+      66,
+      45
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 33.2
+    },
+    {
+     "text": "नेपालो",
+     "conf": 91.0,
+     "box": [
+      247,
+      258,
+      141,
+      45
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 34.0
+    },
+    {
+     "text": "रुपैयाँ",
+     "conf": 96.1,
+     "box": [
+      403,
+      251,
+      121,
+      53
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 34.4
+    },
+    {
+     "text": "प्नि",
+     "conf": 63.8,
+     "box": [
+      537,
+      256,
+      83,
+      48
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 34.8
+    }
+   ]
+  },
+  {
+   "screen": 11,
+   "start": 35.5,
+   "end": 38.1,
+   "full_frame_t": 37.43,
+   "image": "data/screens/s011.png",
+   "words": [
+    {
+     "text": "तुलनामा",
+     "conf": 96.4,
+     "box": [
+      252,
+      96,
+      210,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 35.5
+    },
+    {
+     "text": "स्वतः",
+     "conf": 95.3,
+     "box": [
+      479,
+      96,
+      113,
+      38
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 36.0
+    },
+    {
+     "text": "कमजोर",
+     "conf": 95.9,
+     "box": [
+      280,
+      178,
+      287,
+      80
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 36.5
+    },
+    {
+     "text": "हुन्छ।",
+     "conf": 93.1,
+     "box": [
+      365,
+      324,
+      112,
+      53
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 36.9
+    }
+   ]
+  },
+  {
+   "screen": 12,
+   "start": 38.1,
+   "end": 40.8,
+   "full_frame_t": 40.43,
+   "image": "data/screens/s012.png",
+   "words": [
+    {
+     "text": "हामोले",
+     "conf": 91.3,
+     "box": [
+      88,
+      80,
+      169,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 38.1
+    },
+    {
+     "text": "केही",
+     "conf": 96.0,
+     "box": [
+      273,
+      80,
+      111,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 38.4
+    },
+    {
+     "text": "नगरे",
+     "conf": 94.4,
+     "box": [
+      401,
+      80,
+      110,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 38.7
+    },
+    {
+     "text": "पनि",
+     "conf": 96.4,
+     "box": [
+      526,
+      78,
+      98,
+      56
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 39.1
+    },
+    {
+     "text": "हाम्रो",
+     "conf": 94.8,
+     "box": [
+      640,
+      80,
+      120,
+      55
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 39.6
+    },
+    {
+     "text": "मुद्राको",
+     "conf": 86.4,
+     "box": [
+      294,
+      178,
+      260,
+      103
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 39.9
+    },
+    {
+     "text": "dest",
+     "conf": 26.0,
+     "box": [
+      362,
+      322,
+      128,
+      90
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 40.4
+    }
+   ]
+  },
+  {
+   "screen": 13,
+   "start": 40.8,
+   "end": 45.5,
+   "full_frame_t": 44.63,
+   "image": "data/screens/s013.png",
+   "words": [
+    {
+     "text": "आरतीय",
+     "conf": 87.9,
+     "box": [
+      294,
+      95,
+      263,
+      74
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 40.8
+    },
+    {
+     "text": "रुपैयाँसँगको",
+     "conf": 91.2,
+     "box": [
+      57,
+      208,
+      289,
+      58
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 41.4
+    },
+    {
+     "text": "RA",
+     "conf": 75.7,
+     "box": [
+      361,
+      214,
+      109,
+      52
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 42.3
+    },
+    {
+     "text": "Exchange",
+     "conf": 94.6,
+     "box": [
+      489,
+      224,
+      281,
+      57
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 42.6
+    },
+    {
+     "text": "Rate",
+     "conf": 96.8,
+     "box": [
+      85,
+      315,
+      126,
+      39
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 43.1
+    },
+    {
+     "text": "मार्फत",
+     "conf": 95.2,
+     "box": [
+      225,
+      303,
+      149,
+      51
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 43.1
+    },
+    {
+     "text": "Affected",
+     "conf": 96.8,
+     "box": [
+      392,
+      311,
+      242,
+      88
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 44.0
+    },
+    {
+     "text": "EDI",
+     "conf": 71.9,
+     "box": [
+      652,
+      319,
+      106,
+      49
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 44.5
+    }
+   ]
+  },
+  {
+   "screen": 14,
+   "start": 45.5,
+   "end": 49.5,
+   "full_frame_t": 49.13,
+   "image": "data/screens/s014.png",
+   "words": [
+    {
+     "text": "यसलाई",
+     "conf": 93.2,
+     "box": [
+      127,
+      79,
+      191,
+      60
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 45.5
+    },
+    {
+     "text": "Technically",
+     "conf": 95.5,
+     "box": [
+      338,
+      87,
+      364,
+      61
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 45.8
+    },
+    {
+     "text": "Cross",
+     "conf": 96.1,
+     "box": [
+      295,
+      200,
+      258,
+      59
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 47.1
+    },
+    {
+     "text": "Exchange",
+     "conf": 95.3,
+     "box": [
+      90,
+      317,
+      304,
+      60
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 47.4
+    },
+    {
+     "text": "Rate",
+     "conf": 96.9,
+     "box": [
+      419,
+      321,
+      135,
+      86
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 47.9
+    },
+    {
+     "text": "भनिन्छ।",
+     "conf": 90.8,
+     "box": [
+      580,
+      307,
+      174,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 48.1
+    }
+   ]
+  },
+  {
+   "screen": 15,
+   "start": 49.5,
+   "end": 52.7,
+   "full_frame_t": 52.33,
+   "image": "data/screens/s015.png",
+   "words": [
+    {
+     "text": "यसको",
+     "conf": 95.6,
+     "box": [
+      119,
+      80,
+      165,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 49.5
+    },
+    {
+     "text": "प्रत्यक्ष",
+     "conf": 95.3,
+     "box": [
+      301,
+      94,
+      153,
+      43
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 49.8
+    },
+    {
+     "text": "असर",
+     "conf": 95.3,
+     "box": [
+      473,
+      94,
+      119,
+      39
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 50.3
+    },
+    {
+     "text": "evil",
+     "conf": 73.3,
+     "box": [
+      608,
+      80,
+      120,
+      55
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 50.7
+    },
+    {
+     "text": "अहँगीमा",
+     "conf": 89.5,
+     "box": [
+      268,
+      164,
+      312,
+      93
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 51.0
+    },
+    {
+     "text": "पर्छ",
+     "conf": 85.9,
+     "box": [
+      369,
+      306,
+      87,
+      107
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 51.7
+    },
+    {
+     "text": "।",
+     "conf": 66.9,
+     "box": [
+      461,
+      324,
+      9,
+      38
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 51.7
+    }
+   ]
+  },
+  {
+   "screen": 16,
+   "start": 52.7,
+   "end": 55.9,
+   "full_frame_t": 55.43,
+   "image": "data/screens/s016.png",
+   "words": [
+    {
+     "text": "हामीले",
+     "conf": 67.3,
+     "box": [
+      346,
+      46,
+      158,
+      50
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 52.7
+    },
+    {
+     "text": "SORAT",
+     "conf": 87.6,
+     "box": [
+      305,
+      160,
+      239,
+      53
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 53.0
+    },
+    {
+     "text": "fog",
+     "conf": 33.4,
+     "box": [
+      175,
+      256,
+      108,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 53.6
+    },
+    {
+     "text": "fad",
+     "conf": 42.5,
+     "box": [
+      177,
+      258,
+      106,
+      52
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 53.6
+    },
+    {
+     "text": "cies",
+     "conf": 15.8,
+     "box": [
+      298,
+      256,
+      232,
+      62
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 53.9
+    },
+    {
+     "text": "पेटोलियम",
+     "conf": 77.6,
+     "box": [
+      298,
+      258,
+      231,
+      58
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 53.9
+    },
+    {
+     "text": "~",
+     "conf": 26.2,
+     "box": [
+      357,
+      261,
+      17,
+      12
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 53.9
+    },
+    {
+     "text": "पदार्थ",
+     "conf": 95.8,
+     "box": [
+      544,
+      259,
+      128,
+      55
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 54.5
+    },
+    {
+     "text": "वाउलेक्रोनिक्रा",
+     "conf": 68.9,
+     "box": [
+      238,
+      345,
+      373,
+      58
+     ],
+     "block": 5,
+     "line": 1,
+     "appear": 55.4
+    }
+   ]
+  },
+  {
+   "screen": 17,
+   "start": 55.9,
+   "end": 59.9,
+   "full_frame_t": 59.53,
+   "image": "data/screens/s017.png",
+   "words": [
+    {
+     "text": "सामानको",
+     "conf": 95.5,
+     "box": [
+      244,
+      46,
+      228,
+      50
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 55.9
+    },
+    {
+     "text": "मूल्य",
+     "conf": 95.5,
+     "box": [
+      487,
+      60,
+      116,
+      50
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 56.4
+    },
+    {
+     "text": "बढ्नुमा",
+     "conf": 96.2,
+     "box": [
+      299,
+      159,
+      248,
+      74
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 56.7
+    },
+    {
+     "text": "कहिलेकाहीँ",
+     "conf": 40.3,
+     "box": [
+      191,
+      252,
+      271,
+      58
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 57.5
+    },
+    {
+     "text": "आरतीय",
+     "conf": 84.6,
+     "box": [
+      480,
+      262,
+      175,
+      49
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 58.2
+    },
+    {
+     "text": "मुद्राको",
+     "conf": 27.6,
+     "box": [
+      155,
+      346,
+      164,
+      69
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 58.7
+    },
+    {
+     "text": "Fluctuation",
+     "conf": 95.4,
+     "box": [
+      339,
+      355,
+      333,
+      88
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 59.2
+    }
+   ]
+  },
+  {
+   "screen": 18,
+   "start": 59.9,
+   "end": 61.4,
+   "full_frame_t": 61.03,
+   "image": "data/screens/s018.png",
+   "words": [
+    {
+     "text": "पर्नि",
+     "conf": 85.4,
+     "box": [
+      160,
+      182,
+      101,
+      89
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 59.9
+    },
+    {
+     "text": "जिम्मेवार",
+     "conf": 37.9,
+     "box": [
+      274,
+      181,
+      277,
+      123
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 60.4
+    },
+    {
+     "text": "हुन्छ।",
+     "conf": 92.2,
+     "box": [
+      565,
+      216,
+      113,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 60.9
+    }
+   ]
+  },
+  {
+   "screen": 19,
+   "start": 61.4,
+   "end": 64.9,
+   "full_frame_t": 64.53,
+   "image": "data/screens/s019.png",
+   "words": [
+    {
+     "text": "यहाँ",
+     "conf": 95.4,
+     "box": [
+      223,
+      71,
+      100,
+      63
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 62.8
+    },
+    {
+     "text": "एउटा",
+     "conf": 96.3,
+     "box": [
+      339,
+      95,
+      123,
+      38
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 63.2
+    },
+    {
+     "text": "गहिरो",
+     "conf": 95.3,
+     "box": [
+      479,
+      77,
+      147,
+      56
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 63.5
+    },
+    {
+     "text": "सिद्धान्त",
+     "conf": 93.0,
+     "box": [
+      284,
+      174,
+      279,
+      102
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 64.0
+    },
+    {
+     "text": "आउँछ,",
+     "conf": 96.7,
+     "box": [
+      341,
+      298,
+      160,
+      111
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 64.4
+    }
+   ]
+  },
+  {
+   "screen": 20,
+   "start": 64.9,
+   "end": 70.3,
+   "full_frame_t": 69.63,
+   "image": "data/screens/s020.png",
+   "words": [
+    {
+     "text": "जसलाई",
+     "conf": 92.8,
+     "box": [
+      196,
+      102,
+      165,
+      51
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 65.1
+    },
+    {
+     "text": "ग्रर्थशारत्रीहरू",
+     "conf": 26.9,
+     "box": [
+      378,
+      102,
+      274,
+      47
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 65.4
+    },
+    {
+     "text": "‘Impossible",
+     "conf": 84.2,
+     "box": [
+      197,
+      193,
+      454,
+      80
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 66.4
+    },
+    {
+     "text": "Trinity’",
+     "conf": 45.0,
+     "box": [
+      60,
+      303,
+      198,
+      53
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 67.2
+    },
+    {
+     "text": "वा",
+     "conf": 78.1,
+     "box": [
+      275,
+      311,
+      51,
+      32
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 68.1
+    },
+    {
+     "text": "Trilemma",
+     "conf": 80.6,
+     "box": [
+      344,
+      301,
+      290,
+      90
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 68.3
+    },
+    {
+     "text": "भन्छन्‌।",
+     "conf": 91.9,
+     "box": [
+      653,
+      311,
+      131,
+      45
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 69.3
+    }
+   ]
+  },
+  {
+   "screen": 21,
+   "start": 70.3,
+   "end": 71.0,
+   "full_frame_t": 70.63,
+   "image": "data/screens/s021.png",
+   "words": [
+    {
+     "text": "यो",
+     "conf": 96.6,
+     "box": [
+      237,
+      200,
+      65,
+      52
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 70.4
+    },
+    {
+     "text": "सिद्धान्तले",
+     "conf": 93.4,
+     "box": [
+      318,
+      184,
+      291,
+      84
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 70.6
+    }
+   ]
+  },
+  {
+   "screen": 22,
+   "start": 71.0,
+   "end": 74.4,
+   "full_frame_t": 74.03,
+   "image": "data/screens/s022.png",
+   "words": [
+    {
+     "text": "कुने",
+     "conf": 94.1,
+     "box": [
+      187,
+      77,
+      94,
+      71
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 71.1
+    },
+    {
+     "text": "भन्छ",
+     "conf": 96.6,
+     "box": [
+      71,
+      95,
+      103,
+      38
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 71.1
+    },
+    {
+     "text": "पनि",
+     "conf": 96.2,
+     "box": [
+      297,
+      77,
+      98,
+      56
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 71.9
+    },
+    {
+     "text": "देशले",
+     "conf": 95.2,
+     "box": [
+      412,
+      80,
+      131,
+      57
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 72.1
+    },
+    {
+     "text": "एकैपटक",
+     "conf": 89.8,
+     "box": [
+      560,
+      77,
+      219,
+      56
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 72.7
+    },
+    {
+     "text": "तीनवटा",
+     "conf": 91.7,
+     "box": [
+      283,
+      179,
+      282,
+      78
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 73.5
+    },
+    {
+     "text": "कुरा",
+     "conf": 95.6,
+     "box": [
+      278,
+      324,
+      102,
+      53
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 73.8
+    }
+   ]
+  },
+  {
+   "screen": 23,
+   "start": 74.4,
+   "end": 74.9,
+   "full_frame_t": 74.53,
+   "image": "data/screens/s023.png",
+   "words": [
+    {
+     "text": "गर्न",
+     "conf": 96.0,
+     "box": [
+      266,
+      200,
+      83,
+      54
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 74.4
+    }
+   ]
+  },
+  {
+   "screen": 24,
+   "start": 74.9,
+   "end": 78.6,
+   "full_frame_t": 78.23,
+   "image": "data/screens/s024.png",
+   "words": [
+    {
+     "text": "Fixed",
+     "conf": 94.8,
+     "box": [
+      52,
+      57,
+      194,
+      54
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 77.7
+    },
+    {
+     "text": "Exchange",
+     "conf": 96.3,
+     "box": [
+      223,
+      182,
+      303,
+      60
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 77.9
+    }
+   ]
+  },
+  {
+   "screen": 25,
+   "start": 78.6,
+   "end": 80.2,
+   "full_frame_t": 79.03,
+   "image": "data/screens/s025.png",
+   "words": [
+    {
+     "text": "२,",
+     "conf": 65.0,
+     "box": [
+      364,
+      180,
+      119,
+      101
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 78.7
+    }
+   ]
+  },
+  {
+   "screen": 26,
+   "start": 80.2,
+   "end": 82.8,
+   "full_frame_t": 82.33,
+   "image": "data/screens/s026.png",
+   "words": [
+    {
+     "text": "Independent",
+     "conf": 89.0,
+     "box": [
+      71,
+      30,
+      381,
+      56
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 80.4
+    },
+    {
+     "text": "Monetary",
+     "conf": 96.5,
+     "box": [
+      371,
+      215,
+      302,
+      56
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 81.0
+    },
+    {
+     "text": "Policy",
+     "conf": 96.8,
+     "box": [
+      628,
+      361,
+      190,
+      61
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 81.5
+    }
+   ]
+  },
+  {
+   "screen": 27,
+   "start": 82.8,
+   "end": 84.5,
+   "full_frame_t": 83.43,
+   "image": "data/screens/s027.png",
+   "words": []
+  },
+  {
+   "screen": 28,
+   "start": 84.5,
+   "end": 87.6,
+   "full_frame_t": 87.23,
+   "image": "data/screens/s028.png",
+   "words": [
+    {
+     "text": "Free",
+     "conf": 93.5,
+     "box": [
+      43,
+      43,
+      167,
+      47
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 84.6
+    },
+    {
+     "text": "Capital",
+     "conf": 96.7,
+     "box": [
+      242,
+      196,
+      229,
+      63
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 86.0
+    },
+    {
+     "text": "Myc",
+     "conf": 23.9,
+     "box": [
+      496,
+      340,
+      161,
+      42
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 86.7
+    }
+   ]
+  },
+  {
+   "screen": 29,
+   "start": 87.6,
+   "end": 90.4,
+   "full_frame_t": 90.03,
+   "image": "data/screens/s029.png",
+   "words": [
+    {
+     "text": "नेपालले",
+     "conf": 92.1,
+     "box": [
+      277,
+      85,
+      294,
+      80
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 87.8
+    },
+    {
+     "text": "भारतसँग",
+     "conf": 93.3,
+     "box": [
+      149,
+      207,
+      214,
+      62
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 88.2
+    },
+    {
+     "text": "Exchange",
+     "conf": 96.7,
+     "box": [
+      384,
+      224,
+      299,
+      60
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 88.8
+    },
+    {
+     "text": "Rate",
+     "conf": 95.2,
+     "box": [
+      169,
+      321,
+      134,
+      42
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 89.2
+    },
+    {
+     "text": "स्थिर",
+     "conf": 95.3,
+     "box": [
+      323,
+      307,
+      115,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 89.5
+    },
+    {
+     "text": "राखे",
+     "conf": 93.4,
+     "box": [
+      454,
+      309,
+      99,
+      69
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 89.9
+    }
+   ]
+  },
+  {
+   "screen": 30,
+   "start": 90.4,
+   "end": 91.1,
+   "full_frame_t": 90.73,
+   "image": "data/screens/s030.png",
+   "words": [
+    {
+     "text": "रोगेको",
+     "conf": 91.2,
+     "box": [
+      278,
+      184,
+      209,
+      120
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 90.5
+    }
+   ]
+  },
+  {
+   "screen": 31,
+   "start": 91.1,
+   "end": 93.8,
+   "full_frame_t": 93.43,
+   "image": "data/screens/s031.png",
+   "words": [
+    {
+     "text": "AUD",
+     "conf": 62.6,
+     "box": [
+      252,
+      95,
+      169,
+      38
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 91.3
+    },
+    {
+     "text": "कारण",
+     "conf": 94.1,
+     "box": [
+      438,
+      95,
+      157,
+      38
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 91.6
+    },
+    {
+     "text": "नेपाल",
+     "conf": 95.4,
+     "box": [
+      313,
+      178,
+      221,
+      79
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 92.0
+    },
+    {
+     "text": "राष्ट",
+     "conf": 55.1,
+     "box": [
+      115,
+      324,
+      85,
+      46
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 92.3
+    },
+    {
+     "text": "बैंकले",
+     "conf": 92.5,
+     "box": [
+      215,
+      308,
+      143,
+      54
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 92.5
+    },
+    {
+     "text": "ठाफ्रा",
+     "conf": 38.0,
+     "box": [
+      375,
+      304,
+      144,
+      105
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 92.9
+    },
+    {
+     "text": "कतिपय",
+     "conf": 94.6,
+     "box": [
+      537,
+      306,
+      195,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 93.2
+    }
+   ]
+  },
+  {
+   "screen": 32,
+   "start": 93.8,
+   "end": 97.1,
+   "full_frame_t": 96.73,
+   "image": "data/screens/s032.png",
+   "words": [
+    {
+     "text": "मौदिक",
+     "conf": 83.2,
+     "box": [
+      209,
+      77,
+      174,
+      61
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 93.8
+    },
+    {
+     "text": "त",
+     "conf": 58.1,
+     "box": [
+      417,
+      396,
+      13,
+      14
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 94.1
+    },
+    {
+     "text": "निर्णयहरु",
+     "conf": 95.5,
+     "box": [
+      399,
+      77,
+      238,
+      56
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 94.2
+    },
+    {
+     "text": "सपतन्त्ा",
+     "conf": 17.6,
+     "box": [
+      302,
+      201,
+      243,
+      57
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 95.1
+    },
+    {
+     "text": "रूपमा",
+     "conf": 95.3,
+     "box": [
+      186,
+      325,
+      149,
+      38
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 95.6
+    },
+    {
+     "text": "लिन",
+     "conf": 87.4,
+     "box": [
+      351,
+      307,
+      109,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 95.8
+    },
+    {
+     "text": "पाउँदैन।",
+     "conf": 91.1,
+     "box": [
+      477,
+      300,
+      175,
+      66
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 96.1
+    }
+   ]
+  },
+  {
+   "screen": 33,
+   "start": 97.1,
+   "end": 100.1,
+   "full_frame_t": 99.73,
+   "image": "data/screens/s033.png",
+   "words": [
+    {
+     "text": "हामोले",
+     "conf": 91.1,
+     "box": [
+      198,
+      80,
+      169,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 97.2
+    },
+    {
+     "text": "UY",
+     "conf": 58.9,
+     "box": [
+      383,
+      77,
+      70,
+      56
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 97.6
+    },
+    {
+     "text": "हदसम्म",
+     "conf": 95.7,
+     "box": [
+      469,
+      95,
+      181,
+      42
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 97.9
+    },
+    {
+     "text": "आरतीय",
+     "conf": 61.5,
+     "box": [
+      287,
+      180,
+      280,
+      78
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 98.4
+    },
+    {
+     "text": "रिजर्भ",
+     "conf": 94.4,
+     "box": [
+      104,
+      304,
+      138,
+      65
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 98.9
+    },
+    {
+     "text": "बैंकका",
+     "conf": 95.9,
+     "box": [
+      258,
+      304,
+      169,
+      109
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 99.3
+    },
+    {
+     "text": "नीतिहरुलाई",
+     "conf": 90.0,
+     "box": [
+      444,
+      306,
+      297,
+      61
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 99.6
+    }
+   ]
+  },
+  {
+   "screen": 34,
+   "start": 100.1,
+   "end": 102.4,
+   "full_frame_t": 101.23,
+   "image": "data/screens/s034.png",
+   "words": [
+    {
+     "text": "पछ्याउनुपर्ने",
+     "conf": 91.7,
+     "box": [
+      114,
+      201,
+      287,
+      74
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 100.2
+    },
+    {
+     "text": "बाध्यता",
+     "conf": 78.4,
+     "box": [
+      417,
+      198,
+      233,
+      114
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 100.9
+    },
+    {
+     "text": "छ",
+     "conf": 92.8,
+     "box": [
+      666,
+      205,
+      65,
+      47
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 101.2
+    }
+   ]
+  },
+  {
+   "screen": 35,
+   "start": 102.4,
+   "end": 105.8,
+   "full_frame_t": 105.43,
+   "image": "data/screens/s035.png",
+   "words": [
+    {
+     "text": "अब",
+     "conf": 80.2,
+     "box": [
+      151,
+      95,
+      86,
+      39
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 102.5
+    },
+    {
+     "text": "फकाँ",
+     "conf": 56.5,
+     "box": [
+      253,
+      71,
+      135,
+      63
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 102.6
+    },
+    {
+     "text": "हाम्रो",
+     "conf": 96.2,
+     "box": [
+      401,
+      80,
+      121,
+      56
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 103.0
+    },
+    {
+     "text": "सुरुको",
+     "conf": 96.5,
+     "box": [
+      538,
+      80,
+      162,
+      69
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 103.5
+    },
+    {
+     "text": "प्रश्नमाके",
+     "conf": 57.0,
+     "box": [
+      264,
+      178,
+      321,
+      85
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 103.9
+    },
+    {
+     "text": "होला",
+     "conf": 64.6,
+     "box": [
+      331,
+      308,
+      126,
+      101
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 105.1
+    },
+    {
+     "text": "त",
+     "conf": 91.0,
+     "box": [
+      475,
+      325,
+      40,
+      38
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 105.3
+    }
+   ]
+  },
+  {
+   "screen": 36,
+   "start": 105.8,
+   "end": 108.6,
+   "full_frame_t": 106.23,
+   "image": "data/screens/s036.png",
+   "words": [
+    {
+     "text": "NPRI=INRI",
+     "conf": 79.4,
+     "box": [
+      69,
+      192,
+      680,
+      75
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 105.8
+    }
+   ]
+  },
+  {
+   "screen": 37,
+   "start": 108.6,
+   "end": 110.0,
+   "full_frame_t": 109.23,
+   "image": "data/screens/s037.png",
+   "words": [
+    {
+     "text": "भयो",
+     "conf": 93.5,
+     "box": [
+      328,
+      196,
+      103,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 108.6
+    },
+    {
+     "text": "१",
+     "conf": 60.0,
+     "box": [
+      416,
+      282,
+      17,
+      18
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 108.8
+    },
+    {
+     "text": "भने?",
+     "conf": 78.2,
+     "box": [
+      450,
+      214,
+      70,
+      36
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 108.9
+    }
+   ]
+  },
+  {
+   "screen": 38,
+   "start": 110.0,
+   "end": 113.1,
+   "full_frame_t": 112.53,
+   "image": "data/screens/s038.png",
+   "words": [
+    {
+     "text": "अहिले",
+     "conf": 95.5,
+     "box": [
+      61,
+      88,
+      141,
+      52
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 110.2
+    },
+    {
+     "text": "1",
+     "conf": 96.2,
+     "box": [
+      219,
+      103,
+      18,
+      36
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 110.6
+    },
+    {
+     "text": "भारतीय",
+     "conf": 95.8,
+     "box": [
+      257,
+      91,
+      174,
+      48
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 110.7
+    },
+    {
+     "text": "रुपैयाँको",
+     "conf": 96.2,
+     "box": [
+      446,
+      82,
+      202,
+      58
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 111.1
+    },
+    {
+     "text": "लागि",
+     "conf": 75.4,
+     "box": [
+      663,
+      88,
+      127,
+      52
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 111.6
+    },
+    {
+     "text": "160",
+     "conf": 96.2,
+     "box": [
+      360,
+      200,
+      127,
+      57
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 112.3
+    }
+   ]
+  },
+  {
+   "screen": 39,
+   "start": 113.1,
+   "end": 115.8,
+   "full_frame_t": 115.43,
+   "image": "data/screens/s039.png",
+   "words": [
+    {
+     "text": "तिर्ने",
+     "conf": 90.7,
+     "box": [
+      150,
+      79,
+      98,
+      55
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 113.2
+    },
+    {
+     "text": "हामीले",
+     "conf": 92.9,
+     "box": [
+      265,
+      81,
+      169,
+      54
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 113.5
+    },
+    {
+     "text": "ग्रब",
+     "conf": 45.8,
+     "box": [
+      452,
+      96,
+      86,
+      38
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 114.1
+    },
+    {
+     "text": "केवल",
+     "conf": 95.2,
+     "box": [
+      554,
+      81,
+      144,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 114.3
+    },
+    {
+     "text": "100",
+     "conf": 96.3,
+     "box": [
+      352,
+      199,
+      142,
+      60
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 115.1
+    },
+    {
+     "text": "पेसा",
+     "conf": 95.7,
+     "box": [
+      320,
+      308,
+      108,
+      101
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 115.3
+    }
+   ]
+  },
+  {
+   "screen": 40,
+   "start": 115.8,
+   "end": 116.6,
+   "full_frame_t": 116.23,
+   "image": "data/screens/s040.png",
+   "words": [
+    {
+     "text": "पुग्छ।",
+     "conf": 92.6,
+     "box": [
+      340,
+      207,
+      158,
+      101
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 115.9
+    }
+   ]
+  },
+  {
+   "screen": 41,
+   "start": 116.6,
+   "end": 118.8,
+   "full_frame_t": 118.43,
+   "image": "data/screens/s041.png",
+   "words": [
+    {
+     "text": "यसको",
+     "conf": 81.9,
+     "box": [
+      341,
+      91,
+      165,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 116.7
+    },
+    {
+     "text": "didod",
+     "conf": 0.2,
+     "box": [
+      317,
+      206,
+      212,
+      47
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 116.9
+    },
+    {
+     "text": "नेपालो",
+     "conf": 91.9,
+     "box": [
+      154,
+      298,
+      166,
+      53
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 117.5
+    },
+    {
+     "text": "9८",
+     "conf": 47.4,
+     "box": [
+      417,
+      385,
+      14,
+      15
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 117.8
+    },
+    {
+     "text": "रुपैयाँको",
+     "conf": 96.4,
+     "box": [
+      337,
+      289,
+      217,
+      63
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 117.9
+    }
+   ]
+  },
+  {
+   "screen": 42,
+   "start": 118.8,
+   "end": 120.7,
+   "full_frame_t": 120.23,
+   "image": "data/screens/s042.png",
+   "words": [
+    {
+     "text": "GO\"o",
+     "conf": 77.8,
+     "box": [
+      222,
+      178,
+      282,
+      101
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 118.9
+    },
+    {
+     "text": "1",
+     "conf": 94.1,
+     "box": [
+      570,
+      182,
+      39,
+      99
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 118.9
+    }
+   ]
+  },
+  {
+   "screen": 43,
+   "start": 120.7,
+   "end": 123.3,
+   "full_frame_t": 122.93,
+   "image": "data/screens/s043.png",
+   "words": [
+    {
+     "text": "यसलाई",
+     "conf": 96.1,
+     "box": [
+      327,
+      76,
+      191,
+      60
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 120.7
+    },
+    {
+     "text": "Currency",
+     "conf": 82.8,
+     "box": [
+      202,
+      196,
+      444,
+      80
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 121.0
+    },
+    {
+     "text": "Appreciation",
+     "conf": 96.8,
+     "box": [
+      95,
+      310,
+      454,
+      105
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 121.6
+    },
+    {
+     "text": "भनिन्छ।",
+     "conf": 88.1,
+     "box": [
+      570,
+      308,
+      177,
+      74
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 122.4
+    }
+   ]
+  },
+  {
+   "screen": 44,
+   "start": 123.3,
+   "end": 124.4,
+   "full_frame_t": 123.93,
+   "image": "data/screens/s044.png",
+   "words": [
+    {
+     "text": "यसको",
+     "conf": 96.5,
+     "box": [
+      296,
+      69,
+      199,
+      64
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 123.3
+    },
+    {
+     "text": "पहिलो",
+     "conf": 96.3,
+     "box": [
+      128,
+      177,
+      255,
+      99
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 123.5
+    },
+    {
+     "text": "छासर;",
+     "conf": 81.4,
+     "box": [
+      414,
+      180,
+      235,
+      152
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 123.9
+    }
+   ]
+  },
+  {
+   "screen": 45,
+   "start": 124.4,
+   "end": 127.0,
+   "full_frame_t": 126.53,
+   "image": "data/screens/s045.png",
+   "words": [
+    {
+     "text": "भारतघ॥८",
+     "conf": 36.4,
+     "box": [
+      266,
+      155,
+      320,
+      57
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 124.4
+    },
+    {
+     "text": "आउने",
+     "conf": 90.6,
+     "box": [
+      103,
+      262,
+      139,
+      72
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 125.1
+    },
+    {
+     "text": "सामान",
+     "conf": 96.0,
+     "box": [
+      256,
+      262,
+      172,
+      102
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 125.3
+    },
+    {
+     "text": "सस्तो",
+     "conf": 96.7,
+     "box": [
+      444,
+      264,
+      129,
+      53
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 125.7
+    },
+    {
+     "text": "हुनेछ",
+     "conf": 93.2,
+     "box": [
+      589,
+      264,
+      119,
+      68
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 126.0
+    },
+    {
+     "text": "!",
+     "conf": 93.2,
+     "box": [
+      725,
+      279,
+      15,
+      40
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 126.0
+    }
+   ]
+  },
+  {
+   "screen": 46,
+   "start": 127.0,
+   "end": 129.9,
+   "full_frame_t": 129.33,
+   "image": "data/screens/s046.png",
+   "words": [
+    {
+     "text": "जुन",
+     "conf": 95.0,
+     "box": [
+      159,
+      96,
+      86,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 127.0
+    },
+    {
+     "text": "सामानलाई",
+     "conf": 96.3,
+     "box": [
+      262,
+      80,
+      269,
+      60
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 127.3
+    },
+    {
+     "text": "पहिले",
+     "conf": 96.0,
+     "box": [
+      547,
+      78,
+      143,
+      56
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 127.7
+    },
+    {
+     "text": "160",
+     "conf": 91.3,
+     "box": [
+      356,
+      199,
+      136,
+      60
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 128.3
+    },
+    {
+     "text": "रुपैयाँ",
+     "conf": 96.6,
+     "box": [
+      218,
+      299,
+      144,
+      76
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 128.4
+    },
+    {
+     "text": "पर्थ्यो,",
+     "conf": 62.1,
+     "box": [
+      376,
+      299,
+      144,
+      111
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 129.1
+    }
+   ]
+  },
+  {
+   "screen": 47,
+   "start": 129.9,
+   "end": 132.5,
+   "full_frame_t": 132.03,
+   "image": "data/screens/s047.png",
+   "words": [
+    {
+     "text": "त्यो",
+     "conf": 95.8,
+     "box": [
+      381,
+      80,
+      87,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 129.9
+    },
+    {
+     "text": "100",
+     "conf": 94.7,
+     "box": [
+      353,
+      199,
+      141,
+      60
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 130.3
+    },
+    {
+     "text": "avai",
+     "conf": 24.3,
+     "box": [
+      154,
+      299,
+      188,
+      81
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 130.4
+    },
+    {
+     "text": "उपलब्ध",
+     "conf": 94.9,
+     "box": [
+      356,
+      297,
+      182,
+      112
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 130.9
+    },
+    {
+     "text": "हुनेछ",
+     "conf": 96.4,
+     "box": [
+      558,
+      310,
+      119,
+      68
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 131.4
+    }
+   ]
+  },
+  {
+   "screen": 48,
+   "start": 132.5,
+   "end": 135.5,
+   "full_frame_t": 135.13,
+   "image": "data/screens/s048.png",
+   "words": [
+    {
+     "text": "हागी",
+     "conf": 87.8,
+     "box": [
+      163,
+      47,
+      112,
+      49
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 132.5
+    },
+    {
+     "text": "जसरतो",
+     "conf": 58.6,
+     "box": [
+      286,
+      45,
+      122,
+      50
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 132.5
+    },
+    {
+     "text": "उपभोक्ताका",
+     "conf": 0.0,
+     "box": [
+      419,
+      45,
+      264,
+      50
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 132.5
+    },
+    {
+     "text": "लागि",
+     "conf": 95.2,
+     "box": [
+      260,
+      130,
+      128,
+      53
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 133.1
+    },
+    {
+     "text": "यो",
+     "conf": 91.7,
+     "box": [
+      403,
+      132,
+      61,
+      50
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 133.6
+    },
+    {
+     "text": "निकै",
+     "conf": 94.3,
+     "box": [
+      479,
+      130,
+      107,
+      52
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 133.8
+    },
+    {
+     "text": "खुसीको",
+     "conf": 95.5,
+     "box": [
+      286,
+      224,
+      274,
+      97
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 134.3
+    },
+    {
+     "text": "कुरा",
+     "conf": 72.2,
+     "box": [
+      330,
+      345,
+      98,
+      98
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 134.7
+    },
+    {
+     "text": "éll",
+     "conf": 86.2,
+     "box": [
+      443,
+      347,
+      66,
+      50
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 134.9
+    }
+   ]
+  },
+  {
+   "screen": 49,
+   "start": 135.5,
+   "end": 138.9,
+   "full_frame_t": 138.43,
+   "image": "data/screens/s049.png",
+   "words": [
+    {
+     "text": "Ay,",
+     "conf": 49.6,
+     "box": [
+      128,
+      160,
+      99,
+      59
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 135.5
+    },
+    {
+     "text": "+",
+     "conf": 81.7,
+     "box": [
+      417,
+      338,
+      14,
+      17
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 135.8
+    },
+    {
+     "text": "उार्थतन्त्रमा",
+     "conf": 50.3,
+     "box": [
+      251,
+      153,
+      253,
+      55
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 136.3
+    },
+    {
+     "text": "एउटाको",
+     "conf": 96.0,
+     "box": [
+      520,
+      154,
+      198,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 137.1
+    },
+    {
+     "text": "फाइदा",
+     "conf": 94.6,
+     "box": [
+      123,
+      268,
+      161,
+      44
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 137.6
+    },
+    {
+     "text": "अर्कोको",
+     "conf": 66.8,
+     "box": [
+      302,
+      252,
+      198,
+      54
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 137.9
+    },
+    {
+     "text": "घाटा",
+     "conf": 94.0,
+     "box": [
+      515,
+      268,
+      117,
+      38
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 138.4
+    }
+   ]
+  },
+  {
+   "screen": 50,
+   "start": 138.9,
+   "end": 140.3,
+   "full_frame_t": 139.23,
+   "image": "data/screens/s050.png",
+   "words": [
+    {
+     "text": "राफ्छ।",
+     "conf": 52.7,
+     "box": [
+      331,
+      206,
+      178,
+      47
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 138.9
+    }
+   ]
+  },
+  {
+   "screen": 51,
+   "start": 140.3,
+   "end": 142.4,
+   "full_frame_t": 142.03,
+   "image": "data/screens/s051.png",
+   "words": [
+    {
+     "text": "यसको",
+     "conf": 93.0,
+     "box": [
+      246,
+      80,
+      166,
+      54
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 140.3
+    },
+    {
+     "text": "टदोस्रोर",
+     "conf": 44.3,
+     "box": [
+      429,
+      80,
+      172,
+      57
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 140.6
+    },
+    {
+     "text": "गग्भीर",
+     "conf": 86.9,
+     "box": [
+      304,
+      180,
+      238,
+      78
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 141.2
+    },
+    {
+     "text": "कसर;",
+     "conf": 45.1,
+     "box": [
+      354,
+      322,
+      135,
+      87
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 141.6
+    }
+   ]
+  },
+  {
+   "screen": 52,
+   "start": 142.4,
+   "end": 145.8,
+   "full_frame_t": 145.33,
+   "image": "data/screens/s052.png",
+   "words": [
+    {
+     "text": "नेपालबाट",
+     "conf": 95.8,
+     "box": [
+      246,
+      85,
+      355,
+      80
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 142.5
+    },
+    {
+     "text": "+",
+     "conf": 96.8,
+     "box": [
+      415,
+      394,
+      17,
+      18
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 142.7
+    },
+    {
+     "text": "भारत",
+     "conf": 96.6,
+     "box": [
+      97,
+      232,
+      123,
+      38
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 143.0
+    },
+    {
+     "text": "निर्यात",
+     "conf": 89.8,
+     "box": [
+      237,
+      214,
+      161,
+      56
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 143.3
+    },
+    {
+     "text": "हुने",
+     "conf": 96.6,
+     "box": [
+      414,
+      216,
+      74,
+      68
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 143.7
+    },
+    {
+     "text": "सामानहरु",
+     "conf": 95.0,
+     "box": [
+      505,
+      232,
+      248,
+      38
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 143.9
+    },
+    {
+     "text": "भारतीय",
+     "conf": 93.0,
+     "box": [
+      226,
+      311,
+      187,
+      52
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 144.8
+    },
+    {
+     "text": "domi",
+     "conf": 0.0,
+     "box": [
+      427,
+      325,
+      198,
+      38
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 145.3
+    }
+   ]
+  },
+  {
+   "screen": 53,
+   "start": 145.8,
+   "end": 147.4,
+   "full_frame_t": 147.03,
+   "image": "data/screens/s053.png",
+   "words": [
+    {
+     "text": "महँगो",
+     "conf": 90.5,
+     "box": [
+      234,
+      174,
+      192,
+      133
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 145.8
+    },
+    {
+     "text": "हुनेछन्‌।",
+     "conf": 92.6,
+     "box": [
+      431,
+      173,
+      172,
+      98
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 146.4
+    }
+   ]
+  },
+  {
+   "screen": 54,
+   "start": 147.4,
+   "end": 150.4,
+   "full_frame_t": 150.03,
+   "image": "data/screens/s054.png",
+   "words": [
+    {
+     "text": "did",
+     "conf": 64.0,
+     "box": [
+      213,
+      96,
+      87,
+      38
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 147.4
+    },
+    {
+     "text": "हाम्रा",
+     "conf": 68.8,
+     "box": [
+      316,
+      96,
+      120,
+      40
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 147.5
+    },
+    {
+     "text": "ठत्पाल्न",
+     "conf": 77.8,
+     "box": [
+      453,
+      96,
+      182,
+      41
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 147.9
+    },
+    {
+     "text": "अहँगो",
+     "conf": 88.1,
+     "box": [
+      316,
+      165,
+      217,
+      93
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 148.4
+    },
+    {
+     "text": "हुन्छन्‌,",
+     "conf": 96.9,
+     "box": [
+      131,
+      307,
+      152,
+      73
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 148.8
+    },
+    {
+     "text": "भारतीय",
+     "conf": 95.4,
+     "box": [
+      306,
+      309,
+      188,
+      104
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 149.4
+    },
+    {
+     "text": "ग्राहकले",
+     "conf": 95.4,
+     "box": [
+      511,
+      309,
+      204,
+      55
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 149.9
+    }
+   ]
+  },
+  {
+   "screen": 55,
+   "start": 150.4,
+   "end": 152.5,
+   "full_frame_t": 151.73,
+   "image": "data/screens/s055.png",
+   "words": [
+    {
+     "text": "ती",
+     "conf": 95.7,
+     "box": [
+      238,
+      83,
+      60,
+      52
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 150.4
+    },
+    {
+     "text": "सामान",
+     "conf": 90.5,
+     "box": [
+      314,
+      97,
+      168,
+      38
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 150.6
+    },
+    {
+     "text": "कित्र",
+     "conf": 77.8,
+     "box": [
+      498,
+      79,
+      113,
+      55
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 150.9
+    },
+    {
+     "text": "छाड",
+     "conf": 70.4,
+     "box": [
+      350,
+      202,
+      149,
+      78
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 151.2
+    },
+    {
+     "text": "सक्छन्‌।",
+     "conf": 91.9,
+     "box": [
+      330,
+      325,
+      182,
+      83
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 151.6
+    }
+   ]
+  },
+  {
+   "screen": 56,
+   "start": 152.5,
+   "end": 155.7,
+   "full_frame_t": 155.33,
+   "image": "data/screens/s056.png",
+   "words": [
+    {
+     "text": "यसले",
+     "conf": 96.0,
+     "box": [
+      296,
+      80,
+      140,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 152.5
+    },
+    {
+     "text": "गर्दा",
+     "conf": 96.1,
+     "box": [
+      452,
+      78,
+      100,
+      58
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 152.7
+    },
+    {
+     "text": "नेपालको",
+     "conf": 96.1,
+     "box": [
+      258,
+      178,
+      332,
+      80
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 153.5
+    },
+    {
+     "text": "SUP",
+     "conf": 39.7,
+     "box": [
+      134,
+      309,
+      251,
+      57
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 154.0
+    },
+    {
+     "text": "र्‌",
+     "conf": 73.9,
+     "box": [
+      402,
+      324,
+      27,
+      38
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 154.8
+    },
+    {
+     "text": "निर्यात",
+     "conf": 94.8,
+     "box": [
+      446,
+      306,
+      161,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 154.9
+    },
+    {
+     "text": "क्षेत्र",
+     "conf": 92.0,
+     "box": [
+      626,
+      309,
+      86,
+      58
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 155.3
+    }
+   ]
+  },
+  {
+   "screen": 57,
+   "start": 155.7,
+   "end": 157.5,
+   "full_frame_t": 157.03,
+   "image": "data/screens/s057.png",
+   "words": [
+    {
+     "text": "घराशायौ",
+     "conf": 81.6,
+     "box": [
+      155,
+      187,
+      277,
+      121
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 155.7
+    },
+    {
+     "text": "हुन",
+     "conf": 93.3,
+     "box": [
+      449,
+      216,
+      74,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 156.2
+    },
+    {
+     "text": "सक्छ।",
+     "conf": 90.7,
+     "box": [
+      539,
+      216,
+      145,
+      38
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 156.4
+    }
+   ]
+  },
+  {
+   "screen": 58,
+   "start": 157.5,
+   "end": 158.7,
+   "full_frame_t": 158.03,
+   "image": "data/screens/s058.png",
+   "words": [
+    {
+     "text": "पेस्रो",
+     "conf": 85.4,
+     "box": [
+      276,
+      186,
+      142,
+      76
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 157.5
+    },
+    {
+     "text": "aR:",
+     "conf": 0.0,
+     "box": [
+      433,
+      206,
+      134,
+      56
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 157.8
+    }
+   ]
+  },
+  {
+   "screen": 59,
+   "start": 158.7,
+   "end": 161.4,
+   "full_frame_t": 160.83,
+   "image": "data/screens/s059.png",
+   "words": [
+    {
+     "text": "HARA",
+     "conf": 0.0,
+     "box": [
+      288,
+      156,
+      276,
+      57
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 158.7
+    },
+    {
+     "text": "काम",
+     "conf": 90.3,
+     "box": [
+      58,
+      278,
+      118,
+      37
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 159.1
+    },
+    {
+     "text": "गर्ने",
+     "conf": 82.5,
+     "box": [
+      192,
+      262,
+      84,
+      53
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 159.4
+    },
+    {
+     "text": "नेपालोहरुलाई",
+     "conf": 80.0,
+     "box": [
+      292,
+      260,
+      338,
+      102
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 159.7
+    },
+    {
+     "text": "पर्नेछ।",
+     "conf": 90.7,
+     "box": [
+      649,
+      262,
+      134,
+      53
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 160.4
+    }
+   ]
+  },
+  {
+   "screen": 60,
+   "start": 161.4,
+   "end": 164.8,
+   "full_frame_t": 164.33,
+   "image": "data/screens/s060.png",
+   "words": [
+    {
+     "text": "पहिले",
+     "conf": 96.0,
+     "box": [
+      354,
+      84,
+      139,
+      54
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 161.4
+    },
+    {
+     "text": "१६",
+     "conf": 55.9,
+     "box": [
+      417,
+      391,
+      13,
+      14
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 161.8
+    },
+    {
+     "text": "1000",
+     "conf": 96.0,
+     "box": [
+      326,
+      200,
+      192,
+      59
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 162.0
+    },
+    {
+     "text": "आरु",
+     "conf": 90.8,
+     "box": [
+      61,
+      322,
+      96,
+      37
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 162.3
+    },
+    {
+     "text": "पठाउँदा",
+     "conf": 96.0,
+     "box": [
+      173,
+      299,
+      174,
+      63
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 162.6
+    },
+    {
+     "text": "घरमा",
+     "conf": 96.1,
+     "box": [
+      363,
+      322,
+      128,
+      37
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 163.1
+    },
+    {
+     "text": "1600",
+     "conf": 96.0,
+     "box": [
+      508,
+      320,
+      88,
+      39
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 163.8
+    },
+    {
+     "text": "रुपैयाँ",
+     "conf": 91.4,
+     "box": [
+      651,
+      298,
+      140,
+      60
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 164.3
+    }
+   ]
+  },
+  {
+   "screen": 61,
+   "start": 164.8,
+   "end": 167.5,
+   "full_frame_t": 167.13,
+   "image": "data/screens/s061.png",
+   "words": [
+    {
+     "text": "भने",
+     "conf": 96.4,
+     "box": [
+      359,
+      78,
+      69,
+      73
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 165.1
+    },
+    {
+     "text": "+",
+     "conf": 97.0,
+     "box": [
+      415,
+      394,
+      17,
+      18
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 165.2
+    },
+    {
+     "text": "पुग्थ्यो",
+     "conf": 39.4,
+     "box": [
+      165,
+      80,
+      518,
+      69
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 165.3
+    },
+    {
+     "text": "अब",
+     "conf": 81.8,
+     "box": [
+      455,
+      78,
+      73,
+      73
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 165.8
+    },
+    {
+     "text": "केवल",
+     "conf": 94.7,
+     "box": [
+      555,
+      78,
+      128,
+      73
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 166.0
+    },
+    {
+     "text": "1000",
+     "conf": 95.6,
+     "box": [
+      324,
+      198,
+      199,
+      61
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 166.9
+    },
+    {
+     "text": "रुपैयाँ",
+     "conf": 95.3,
+     "box": [
+      292,
+      300,
+      143,
+      62
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 167.1
+    }
+   ]
+  },
+  {
+   "screen": 62,
+   "start": 167.5,
+   "end": 168.5,
+   "full_frame_t": 168.13,
+   "image": "data/screens/s062.png",
+   "words": [
+    {
+     "text": "पुग्नेछ",
+     "conf": 72.4,
+     "box": [
+      328,
+      185,
+      166,
+      120
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 167.5
+    },
+    {
+     "text": "।",
+     "conf": 86.8,
+     "box": [
+      497,
+      207,
+      12,
+      47
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 167.5
+    }
+   ]
+  },
+  {
+   "screen": 63,
+   "start": 168.5,
+   "end": 172.4,
+   "full_frame_t": 171.93,
+   "image": "data/screens/s063.png",
+   "words": [
+    {
+     "text": "शमट्यान्समा",
+     "conf": 49.1,
+     "box": [
+      184,
+      81,
+      475,
+      84
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 168.5
+    },
+    {
+     "text": "आजित",
+     "conf": 0.0,
+     "box": [
+      132,
+      214,
+      167,
+      56
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 169.2
+    },
+    {
+     "text": "लाखौँ",
+     "conf": 96.0,
+     "box": [
+      316,
+      208,
+      144,
+      62
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 169.6
+    },
+    {
+     "text": "परिवारको",
+     "conf": 78.4,
+     "box": [
+      475,
+      214,
+      243,
+      56
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 170.0
+    },
+    {
+     "text": "आम्दानी",
+     "conf": 94.0,
+     "box": [
+      150,
+      311,
+      203,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 170.6
+    },
+    {
+     "text": "एके",
+     "conf": 68.8,
+     "box": [
+      370,
+      307,
+      95,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 171.4
+    },
+    {
+     "text": "ह्यटकामा",
+     "conf": 29.8,
+     "box": [
+      481,
+      325,
+      220,
+      54
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 171.7
+    }
+   ]
+  },
+  {
+   "screen": 64,
+   "start": 172.4,
+   "end": 175.4,
+   "full_frame_t": 174.33,
+   "image": "data/screens/s064.png",
+   "words": [
+    {
+     "text": "1.6-1",
+     "conf": 90.7,
+     "box": [
+      142,
+      59,
+      153,
+      52
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 172.5
+    },
+    {
+     "text": "*",
+     "conf": 92.7,
+     "box": [
+      357,
+      177,
+      23,
+      22
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 172.6
+    },
+    {
+     "text": "100%",
+     "conf": 95.7,
+     "box": [
+      428,
+      177,
+      98,
+      39
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 172.6
+    },
+    {
+     "text": "1.6",
+     "conf": 93.7,
+     "box": [
+      149,
+      246,
+      123,
+      67
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 172.6
+    },
+    {
+     "text": "ie",
+     "conf": 0.0,
+     "box": [
+      581,
+      171,
+      27,
+      32
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 172.7
+    },
+    {
+     "text": "37",
+     "conf": 43.3,
+     "box": [
+      521,
+      301,
+      140,
+      57
+     ],
+     "block": 5,
+     "line": 1,
+     "appear": 172.7
+    },
+    {
+     "text": "%",
+     "conf": 76.6,
+     "box": [
+      682,
+      305,
+      49,
+      52
+     ],
+     "block": 5,
+     "line": 1,
+     "appear": 172.7
+    },
+    {
+     "text": "|",
+     "conf": 89.0,
+     "box": [
+      763,
+      306,
+      22,
+      53
+     ],
+     "block": 5,
+     "line": 1,
+     "appear": 172.7
+    }
+   ]
+  },
+  {
+   "screen": 65,
+   "start": 175.4,
+   "end": 177.8,
+   "full_frame_t": 177.43,
+   "image": "data/screens/s065.png",
+   "words": [
+    {
+     "text": "अन्त्यमा,",
+     "conf": 93.3,
+     "box": [
+      135,
+      152,
+      207,
+      48
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 175.4
+    },
+    {
+     "text": "हामोले",
+     "conf": 91.5,
+     "box": [
+      364,
+      138,
+      169,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 175.5
+    },
+    {
+     "text": "qsiad",
+     "conf": 33.8,
+     "box": [
+      549,
+      135,
+      166,
+      71
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 175.9
+    },
+    {
+     "text": "एउटा",
+     "conf": 96.1,
+     "box": [
+      180,
+      262,
+      123,
+      38
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 176.6
+    },
+    {
+     "text": "तितो",
+     "conf": 96.0,
+     "box": [
+      319,
+      230,
+      148,
+      70
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 176.9
+    },
+    {
+     "text": "सत्य",
+     "conf": 96.5,
+     "box": [
+      483,
+      262,
+      112,
+      38
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 177.3
+    }
+   ]
+  },
+  {
+   "screen": 66,
+   "start": 177.8,
+   "end": 180.9,
+   "full_frame_t": 180.53,
+   "image": "data/screens/s066.png",
+   "words": [
+    {
+     "text": "हो",
+     "conf": 81.2,
+     "box": [
+      290,
+      80,
+      56,
+      54
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 177.8
+    },
+    {
+     "text": "अने",
+     "conf": 42.6,
+     "box": [
+      367,
+      80,
+      78,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 178.1
+    },
+    {
+     "text": "मुद्रा",
+     "conf": 42.6,
+     "box": [
+      457,
+      95,
+      99,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 178.1
+    },
+    {
+     "text": "बलियो",
+     "conf": 95.2,
+     "box": [
+      293,
+      174,
+      259,
+      84
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 179.1
+    },
+    {
+     "text": "हुनु",
+     "conf": 95.7,
+     "box": [
+      166,
+      324,
+      74,
+      53
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 179.5
+    },
+    {
+     "text": "र",
+     "conf": 95.1,
+     "box": [
+      257,
+      324,
+      27,
+      38
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 179.7
+    },
+    {
+     "text": "ठार्थतन्त्र",
+     "conf": 76.5,
+     "box": [
+      300,
+      304,
+      190,
+      105
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 179.9
+    },
+    {
+     "text": "बलियो",
+     "conf": 96.1,
+     "box": [
+      506,
+      306,
+      175,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 180.5
+    }
+   ]
+  },
+  {
+   "screen": 67,
+   "start": 180.9,
+   "end": 182.8,
+   "full_frame_t": 182.33,
+   "image": "data/screens/s067.png",
+   "words": [
+    {
+     "text": "हुनु",
+     "conf": 96.3,
+     "box": [
+      177,
+      205,
+      92,
+      66
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 180.9
+    },
+    {
+     "text": "एउटै",
+     "conf": 95.6,
+     "box": [
+      286,
+      197,
+      103,
+      55
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 181.2
+    },
+    {
+     "text": "कुरा",
+     "conf": 78.9,
+     "box": [
+      406,
+      196,
+      102,
+      110
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 181.5
+    },
+    {
+     "text": "होइन।",
+     "conf": 70.3,
+     "box": [
+      524,
+      200,
+      139,
+      59
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 181.8
+    }
+   ]
+  },
+  {
+   "screen": 68,
+   "start": 182.8,
+   "end": 185.6,
+   "full_frame_t": 185.23,
+   "image": "data/screens/s068.png",
+   "words": [
+    {
+     "text": "कुवेतको",
+     "conf": 71.7,
+     "box": [
+      269,
+      131,
+      311,
+      103
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 182.8
+    },
+    {
+     "text": "दिनार",
+     "conf": 10.1,
+     "box": [
+      66,
+      260,
+      139,
+      60
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 183.2
+    },
+    {
+     "text": "संसारकै",
+     "conf": 96.1,
+     "box": [
+      221,
+      260,
+      193,
+      56
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 183.7
+    },
+    {
+     "text": "महँगो",
+     "conf": 93.2,
+     "box": [
+      420,
+      252,
+      152,
+      112
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 184.4
+    },
+    {
+     "text": "मुद्रा",
+     "conf": 92.7,
+     "box": [
+      591,
+      278,
+      99,
+      54
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 184.8
+    },
+    {
+     "text": "हो,",
+     "conf": 96.9,
+     "box": [
+      706,
+      263,
+      71,
+      63
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 185.1
+    }
+   ]
+  },
+  {
+   "screen": 69,
+   "start": 185.6,
+   "end": 187.8,
+   "full_frame_t": 187.33,
+   "image": "data/screens/s069.png",
+   "words": [
+    {
+     "text": "CR",
+     "conf": 42.6,
+     "box": [
+      58,
+      211,
+      65,
+      38
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 185.6
+    },
+    {
+     "text": "यसको",
+     "conf": 93.5,
+     "box": [
+      136,
+      206,
+      132,
+      43
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 185.7
+    },
+    {
+     "text": "मतलब",
+     "conf": 92.5,
+     "box": [
+      279,
+      201,
+      127,
+      96
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 186.0
+    },
+    {
+     "text": "यौ",
+     "conf": 76.9,
+     "box": [
+      429,
+      206,
+      52,
+      90
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 186.4
+    },
+    {
+     "text": "होइन",
+     "conf": 54.8,
+     "box": [
+      495,
+      206,
+      100,
+      47
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 186.6
+    },
+    {
+     "text": "कि",
+     "conf": 93.1,
+     "box": [
+      608,
+      204,
+      62,
+      45
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 187.0
+    },
+    {
+     "text": "फुवेत",
+     "conf": 72.4,
+     "box": [
+      682,
+      206,
+      106,
+      55
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 187.3
+    }
+   ]
+  },
+  {
+   "screen": 70,
+   "start": 187.8,
+   "end": 191.0,
+   "full_frame_t": 190.53,
+   "image": "data/screens/s070.png",
+   "words": [
+    {
+     "text": "आमेरिका",
+     "conf": 55.6,
+     "box": [
+      267,
+      128,
+      317,
+      84
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 187.8
+    },
+    {
+     "text": "वा",
+     "conf": 93.0,
+     "box": [
+      99,
+      279,
+      61,
+      38
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 188.4
+    },
+    {
+     "text": "चीनभन्दा",
+     "conf": 86.9,
+     "box": [
+      176,
+      265,
+      211,
+      55
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 188.6
+    },
+    {
+     "text": "शक्तिशाली",
+     "conf": 0.0,
+     "box": [
+      404,
+      259,
+      259,
+      107
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 189.2
+    },
+    {
+     "text": "Dl",
+     "conf": 59.3,
+     "box": [
+      681,
+      279,
+      61,
+      38
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 189.7
+    }
+   ]
+  },
+  {
+   "screen": 71,
+   "start": 191.0,
+   "end": 195.0,
+   "full_frame_t": 194.53,
+   "image": "data/screens/s071.png",
+   "words": [
+    {
+     "text": "वास्तावेक",
+     "conf": 87.1,
+     "box": [
+      205,
+      77,
+      234,
+      56
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 191.0
+    },
+    {
+     "text": "आर्थिक",
+     "conf": 94.3,
+     "box": [
+      457,
+      74,
+      187,
+      59
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 191.6
+    },
+    {
+     "text": "शक्ति",
+     "conf": 87.9,
+     "box": [
+      331,
+      174,
+      187,
+      84
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 192.1
+    },
+    {
+     "text": "मुद्राको",
+     "conf": 95.3,
+     "box": [
+      76,
+      309,
+      173,
+      69
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 192.6
+    },
+    {
+     "text": "मूल्यले",
+     "conf": 95.1,
+     "box": [
+      265,
+      324,
+      172,
+      53
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 193.1
+    },
+    {
+     "text": "होइन,",
+     "conf": 95.2,
+     "box": [
+      454,
+      309,
+      140,
+      63
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 193.6
+    },
+    {
+     "text": "देशको",
+     "conf": 96.3,
+     "box": [
+      615,
+      309,
+      158,
+      57
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 194.3
+    }
+   ]
+  },
+  {
+   "screen": 72,
+   "start": 195.0,
+   "end": 197.5,
+   "full_frame_t": 197.13,
+   "image": "data/screens/s072.png",
+   "words": [
+    {
+     "text": "Production",
+     "conf": 96.2,
+     "box": [
+      105,
+      204,
+      345,
+      93
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 195.0
+    },
+    {
+     "text": "Capacity",
+     "conf": 95.3,
+     "box": [
+      473,
+      201,
+      270,
+      64
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 195.5
+    }
+   ]
+  },
+  {
+   "screen": 73,
+   "start": 197.5,
+   "end": 199.7,
+   "full_frame_t": 198.03,
+   "image": "data/screens/s073.png",
+   "words": [
+    {
+     "text": "Productivity",
+     "conf": 96.4,
+     "box": [
+      200,
+      200,
+      451,
+      92
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 197.8
+    }
+   ]
+  },
+  {
+   "screen": 74,
+   "start": 199.7,
+   "end": 204.0,
+   "full_frame_t": 203.63,
+   "image": "data/screens/s074.png",
+   "words": [
+    {
+     "text": "रोजगारी",
+     "conf": 95.5,
+     "box": [
+      131,
+      131,
+      307,
+      80
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 200.1
+    },
+    {
+     "text": "सिर्जना",
+     "conf": 87.4,
+     "box": [
+      456,
+      128,
+      259,
+      84
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 200.1
+    },
+    {
+     "text": "र्‌",
+     "conf": 90.2,
+     "box": [
+      123,
+      278,
+      28,
+      38
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 201.8
+    },
+    {
+     "text": "प्रविधले",
+     "conf": 8.0,
+     "box": [
+      166,
+      260,
+      210,
+      56
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 202.0
+    },
+    {
+     "text": "निर्घारण",
+     "conf": 88.1,
+     "box": [
+      390,
+      258,
+      206,
+      110
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 202.6
+    },
+    {
+     "text": "ITI",
+     "conf": 65.0,
+     "box": [
+      611,
+      261,
+      106,
+      55
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 203.1
+    }
+   ]
+  },
+  {
+   "screen": 75,
+   "start": 204.0,
+   "end": 206.9,
+   "full_frame_t": 206.53,
+   "image": "data/screens/s075.png",
+   "words": [
+    {
+     "text": "aie",
+     "conf": 69.6,
+     "box": [
+      117,
+      77,
+      98,
+      59
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 204.1
+    },
+    {
+     "text": "हामीले",
+     "conf": 4.4,
+     "box": [
+      232,
+      80,
+      169,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 204.3
+    },
+    {
+     "text": "देशभित्र",
+     "conf": 91.5,
+     "box": [
+      418,
+      77,
+      183,
+      59
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 204.7
+    },
+    {
+     "text": "केही",
+     "conf": 95.7,
+     "box": [
+      618,
+      80,
+      111,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 205.2
+    },
+    {
+     "text": "छँत्पालन",
+     "conf": 21.1,
+     "box": [
+      286,
+      201,
+      275,
+      62
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 205.5
+    },
+    {
+     "text": "गर्दैनौँ",
+     "conf": 94.9,
+     "box": [
+      330,
+      298,
+      140,
+      112
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 205.9
+    }
+   ]
+  },
+  {
+   "screen": 76,
+   "start": 206.9,
+   "end": 210.6,
+   "full_frame_t": 210.03,
+   "image": "data/screens/s076.png",
+   "words": [
+    {
+     "text": "सियोदेखिं",
+     "conf": 73.8,
+     "box": [
+      305,
+      77,
+      236,
+      59
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 206.9
+    },
+    {
+     "text": "प॥20सग्मका",
+     "conf": 13.7,
+     "box": [
+      167,
+      201,
+      511,
+      57
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 207.7
+    },
+    {
+     "text": "लागि",
+     "conf": 96.0,
+     "box": [
+      82,
+      307,
+      137,
+      55
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 208.4
+    },
+    {
+     "text": "अरूकै",
+     "conf": 60.3,
+     "box": [
+      237,
+      307,
+      147,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 208.8
+    },
+    {
+     "text": "भर",
+     "conf": 96.4,
+     "box": [
+      404,
+      324,
+      64,
+      84
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 209.2
+    },
+    {
+     "text": "पर्नुपर्छ",
+     "conf": 96.2,
+     "box": [
+      486,
+      308,
+      161,
+      70
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 209.4
+    },
+    {
+     "text": "भने,",
+     "conf": 73.4,
+     "box": [
+      666,
+      309,
+      92,
+      63
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 210.0
+    }
+   ]
+  },
+  {
+   "screen": 77,
+   "start": 210.6,
+   "end": 213.3,
+   "full_frame_t": 212.83,
+   "image": "data/screens/s077.png",
+   "words": [
+    {
+     "text": "केवल",
+     "conf": 94.4,
+     "box": [
+      351,
+      80,
+      143,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 210.7
+    },
+    {
+     "text": "विनिमय",
+     "conf": 95.4,
+     "box": [
+      270,
+      174,
+      306,
+      83
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 211.1
+    },
+    {
+     "text": "दर",
+     "conf": 93.8,
+     "box": [
+      102,
+      325,
+      60,
+      41
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 211.5
+    },
+    {
+     "text": "परिवर्तन",
+     "conf": 94.7,
+     "box": [
+      178,
+      307,
+      198,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 211.7
+    },
+    {
+     "text": "गरेर",
+     "conf": 58.7,
+     "box": [
+      391,
+      305,
+      96,
+      109
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 212.2
+    },
+    {
+     "text": "हामी",
+     "conf": 86.2,
+     "box": [
+      505,
+      311,
+      120,
+      52
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 212.7
+    }
+   ]
+  },
+  {
+   "screen": 78,
+   "start": 213.3,
+   "end": 214.5,
+   "full_frame_t": 213.93,
+   "image": "data/screens/s078.png",
+   "words": [
+    {
+     "text": "बन्न",
+     "conf": 88.1,
+     "box": [
+      253,
+      186,
+      80,
+      75
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 213.3
+    },
+    {
+     "text": "सक्दैनौँ",
+     "conf": 54.0,
+     "box": [
+      345,
+      173,
+      224,
+      133
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 213.6
+    },
+    {
+     "text": "।",
+     "conf": 68.3,
+     "box": [
+      573,
+      205,
+      12,
+      47
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 213.6
+    }
+   ]
+  },
+  {
+   "screen": 79,
+   "start": 214.5,
+   "end": 218.7,
+   "full_frame_t": 218.23,
+   "image": "data/screens/s079.png",
+   "words": [
+    {
+     "text": "त्यसैले,",
+     "conf": 94.5,
+     "box": [
+      58,
+      78,
+      174,
+      65
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 214.6
+    },
+    {
+     "text": "~",
+     "conf": 41.1,
+     "box": [
+      416,
+      395,
+      14,
+      15
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 214.9
+    },
+    {
+     "text": "आजको",
+     "conf": 94.9,
+     "box": [
+      256,
+      81,
+      189,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 215.4
+    },
+    {
+     "text": "वास्तविक",
+     "conf": 65.8,
+     "box": [
+      460,
+      78,
+      232,
+      55
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 215.9
+    },
+    {
+     "text": "प्रश",
+     "conf": 82.6,
+     "box": [
+      709,
+      96,
+      80,
+      41
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 216.4
+    },
+    {
+     "text": "नेपाली",
+     "conf": 56.8,
+     "box": [
+      299,
+      178,
+      249,
+      80
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 217.2
+    },
+    {
+     "text": "रुपैयाँलाई",
+     "conf": 89.8,
+     "box": [
+      243,
+      300,
+      241,
+      68
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 217.6
+    },
+    {
+     "text": "भारु",
+     "conf": 86.5,
+     "box": [
+      504,
+      324,
+      100,
+      38
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 218.2
+    }
+   ]
+  },
+  {
+   "screen": 80,
+   "start": 218.7,
+   "end": 220.0,
+   "full_frame_t": 219.63,
+   "image": "data/screens/s080.png",
+   "words": [
+    {
+     "text": "बराबर",
+     "conf": 93.7,
+     "box": [
+      140,
+      198,
+      189,
+      63
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 218.7
+    },
+    {
+     "text": "कसरौ",
+     "conf": 72.3,
+     "box": [
+      341,
+      198,
+      152,
+      110
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 219.0
+    },
+    {
+     "text": "बनाउने?",
+     "conf": 63.4,
+     "box": [
+      507,
+      200,
+      193,
+      54
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 219.4
+    }
+   ]
+  },
+  {
+   "screen": 81,
+   "start": 220.0,
+   "end": 221.0,
+   "full_frame_t": 220.33,
+   "image": "data/screens/s081.png",
+   "words": [
+    {
+     "text": "अन्ने",
+     "conf": 91.7,
+     "box": [
+      297,
+      185,
+      96,
+      76
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 220.1
+    },
+    {
+     "text": "होइन",
+     "conf": 92.5,
+     "box": [
+      409,
+      189,
+      123,
+      118
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 220.3
+    },
+    {
+     "text": "।",
+     "conf": 84.7,
+     "box": [
+      537,
+      216,
+      9,
+      38
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 220.3
+    }
+   ]
+  },
+  {
+   "screen": 82,
+   "start": 221.0,
+   "end": 224.1,
+   "full_frame_t": 223.53,
+   "image": "data/screens/s082.png",
+   "words": [
+    {
+     "text": "dRdldw",
+     "conf": 52.7,
+     "box": [
+      153,
+      78,
+      233,
+      56
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 221.1
+    },
+    {
+     "text": "WI",
+     "conf": 59.2,
+     "box": [
+      402,
+      96,
+      81,
+      41
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 221.6
+    },
+    {
+     "text": "d",
+     "conf": 89.5,
+     "box": [
+      499,
+      96,
+      40,
+      38
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 222.0
+    },
+    {
+     "text": "ai",
+     "conf": 62.7,
+     "box": [
+      555,
+      80,
+      65,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 222.1
+    },
+    {
+     "text": "él",
+     "conf": 71.8,
+     "box": [
+      637,
+      80,
+      56,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 222.4
+    },
+    {
+     "text": "नेपालको",
+     "conf": 95.9,
+     "box": [
+      257,
+      178,
+      332,
+      80
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 222.9
+    },
+    {
+     "text": "छत",
+     "conf": 0.0,
+     "box": [
+      330,
+      323,
+      81,
+      86
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 223.5
+    },
+    {
+     "text": "कन",
+     "conf": 0.0,
+     "box": [
+      443,
+      323,
+      70,
+      86
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 223.5
+    }
+   ]
+  },
+  {
+   "screen": 83,
+   "start": 224.1,
+   "end": 227.9,
+   "full_frame_t": 227.23,
+   "image": "data/screens/s083.png",
+   "words": [
+    {
+     "text": "x",
+     "conf": 69.3,
+     "box": [
+      411,
+      110,
+      25,
+      34
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 224.1
+    },
+    {
+     "text": "उत्पादकत्वलाई",
+     "conf": 89.7,
+     "box": [
+      184,
+      183,
+      477,
+      80
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 224.3
+    },
+    {
+     "text": "+",
+     "conf": 96.9,
+     "box": [
+      415,
+      378,
+      16,
+      19
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 224.4
+    },
+    {
+     "text": "कसरी",
+     "conf": 96.4,
+     "box": [
+      58,
+      302,
+      131,
+      46
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 225.7
+    },
+    {
+     "text": "Bid",
+     "conf": 65.5,
+     "box": [
+      204,
+      299,
+      92,
+      50
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 226.2
+    },
+    {
+     "text": "बलियो",
+     "conf": 95.7,
+     "box": [
+      311,
+      299,
+      153,
+      50
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 226.4
+    },
+    {
+     "text": "बनाउने,",
+     "conf": 95.4,
+     "box": [
+      479,
+      301,
+      161,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 226.8
+    }
+   ]
+  },
+  {
+   "screen": 84,
+   "start": 227.9,
+   "end": 230.8,
+   "full_frame_t": 230.43,
+   "image": "data/screens/s084.png",
+   "words": [
+    {
+     "text": "गर्दा",
+     "conf": 96.7,
+     "box": [
+      87,
+      79,
+      100,
+      59
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 227.9
+    },
+    {
+     "text": "हाम्रो",
+     "conf": 96.6,
+     "box": [
+      203,
+      80,
+      120,
+      55
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 228.2
+    },
+    {
+     "text": "मुद्राको",
+     "conf": 93.1,
+     "box": [
+      339,
+      80,
+      174,
+      69
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 228.4
+    },
+    {
+     "text": "मूल्य",
+     "conf": 96.2,
+     "box": [
+      529,
+      96,
+      124,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 228.9
+    },
+    {
+     "text": "कुने",
+     "conf": 95.4,
+     "box": [
+      668,
+      78,
+      95,
+      71
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 229.6
+    },
+    {
+     "text": "कृत्रिम",
+     "conf": 96.0,
+     "box": [
+      305,
+      174,
+      239,
+      106
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 229.9
+    },
+    {
+     "text": "अंकमा",
+     "conf": 86.2,
+     "box": [
+      340,
+      310,
+      170,
+      100
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 230.4
+    }
+   ]
+  },
+  {
+   "screen": 85,
+   "start": 230.8,
+   "end": 235.0,
+   "full_frame_t": 233.53,
+   "image": "data/screens/s085.png",
+   "words": [
+    {
+     "text": "होइन,",
+     "conf": 75.1,
+     "box": [
+      59,
+      99,
+      121,
+      54
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 230.8
+    },
+    {
+     "text": "वास्तविक",
+     "conf": 95.5,
+     "box": [
+      199,
+      97,
+      203,
+      49
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 231.5
+    },
+    {
+     "text": "आर्थिक",
+     "conf": 95.4,
+     "box": [
+      418,
+      94,
+      163,
+      51
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 232.1
+    },
+    {
+     "text": "आधारमा",
+     "conf": 0.0,
+     "box": [
+      597,
+      112,
+      190,
+      34
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 232.7
+    },
+    {
+     "text": "aioe",
+     "conf": 58.4,
+     "box": [
+      310,
+      181,
+      226,
+      73
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 233.1
+    },
+    {
+     "text": "बनोस्‌?",
+     "conf": 80.0,
+     "box": [
+      346,
+      297,
+      149,
+      95
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 233.5
+    }
+   ]
+  },
+  {
+   "screen": 86,
+   "start": 235.0,
+   "end": 237.3,
+   "full_frame_t": 236.93,
+   "image": "data/screens/s086.png",
+   "words": [
+    {
+     "text": "तपाईलाई",
+     "conf": 74.2,
+     "box": [
+      179,
+      78,
+      235,
+      61
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 235.1
+    },
+    {
+     "text": "के",
+     "conf": 96.1,
+     "box": [
+      431,
+      80,
+      57,
+      53
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 235.4
+    },
+    {
+     "text": "20",
+     "conf": 58.9,
+     "box": [
+      416,
+      396,
+      15,
+      15
+     ],
+     "block": 4,
+     "line": 1,
+     "appear": 235.4
+    },
+    {
+     "text": "लाग्छ,",
+     "conf": 95.9,
+     "box": [
+      504,
+      95,
+      159,
+      47
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 235.5
+    },
+    {
+     "text": "नेपालले",
+     "conf": 93.6,
+     "box": [
+      277,
+      178,
+      294,
+      80
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 236.1
+    },
+    {
+     "text": "अहिलेको",
+     "conf": 94.2,
+     "box": [
+      270,
+      307,
+      226,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 236.6
+    },
+    {
+     "text": "यो",
+     "conf": 96.7,
+     "box": [
+      513,
+      309,
+      65,
+      53
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 236.9
+    }
+   ]
+  },
+  {
+   "screen": 87,
+   "start": 237.3,
+   "end": 241.0,
+   "full_frame_t": 240.63,
+   "image": "data/screens/s087.png",
+   "words": [
+    {
+     "text": "Exchange",
+     "conf": 96.1,
+     "box": [
+      142,
+      81,
+      373,
+      75
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 237.3
+    },
+    {
+     "text": "Rate",
+     "conf": 96.6,
+     "box": [
+      539,
+      86,
+      167,
+      52
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 237.3
+    },
+    {
+     "text": "(Pegging)",
+     "conf": 75.5,
+     "box": [
+      205,
+      199,
+      437,
+      91
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 238.1
+    },
+    {
+     "text": "लाई",
+     "conf": 96.6,
+     "box": [
+      57,
+      319,
+      102,
+      60
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 238.6
+    },
+    {
+     "text": "निरन्तरता",
+     "conf": 93.3,
+     "box": [
+      177,
+      317,
+      223,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 238.9
+    },
+    {
+     "text": "दिनुपर्छ",
+     "conf": 0.0,
+     "box": [
+      416,
+      314,
+      176,
+      105
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 239.6
+    },
+    {
+     "text": "कि",
+     "conf": 50.7,
+     "box": [
+      608,
+      317,
+      77,
+      56
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 240.2
+    }
+   ]
+  },
+  {
+   "screen": 88,
+   "start": 241.0,
+   "end": 242.9,
+   "full_frame_t": 242.43,
+   "image": "data/screens/s088.png",
+   "words": [
+    {
+     "text": "परिवर्तन",
+     "conf": 95.3,
+     "box": [
+      275,
+      128,
+      298,
+      84
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 241.0
+    },
+    {
+     "text": "गर्ने",
+     "conf": 96.0,
+     "box": [
+      227,
+      260,
+      87,
+      63
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 241.6
+    },
+    {
+     "text": "बेला",
+     "conf": 96.7,
+     "box": [
+      330,
+      260,
+      109,
+      106
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 241.8
+    },
+    {
+     "text": "आयो?",
+     "conf": 91.7,
+     "box": [
+      457,
+      263,
+      159,
+      54
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 242.1
+    }
+   ]
+  },
+  {
+   "screen": 89,
+   "start": 242.9,
+   "end": 245.4,
+   "full_frame_t": 244.93,
+   "image": "data/screens/s089.png",
+   "words": [
+    {
+     "text": "आफ्नो",
+     "conf": 86.5,
+     "box": [
+      352,
+      81,
+      143,
+      60
+     ],
+     "block": 1,
+     "line": 1,
+     "appear": 243.0
+    },
+    {
+     "text": "तर्कसाहित",
+     "conf": 84.9,
+     "box": [
+      249,
+      175,
+      348,
+      84
+     ],
+     "block": 2,
+     "line": 1,
+     "appear": 243.2
+    },
+    {
+     "text": "तल",
+     "conf": 92.0,
+     "box": [
+      131,
+      307,
+      91,
+      73
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 244.0
+    },
+    {
+     "text": "कमेन्टमा",
+     "conf": 88.0,
+     "box": [
+      236,
+      307,
+      214,
+      104
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 244.3
+    },
+    {
+     "text": "लेख्नुहोला।",
+     "conf": 81.3,
+     "box": [
+      467,
+      310,
+      240,
+      69
+     ],
+     "block": 3,
+     "line": 1,
+     "appear": 244.8
+    }
+   ]
+  },
+  {
+   "screen": 90,
+   "start": 245.4,
+   "end": 246.4,
+   "empty": true
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "segment_id": 5,
+ "spoken": "मानौँ, एक यूएसडी बराबर एनपीआर एक सय पचास।",
+ "model_text": "मानौँ, एक यूएसडी बराबर एनपीआर एक सय पचास।",
+ "warnings": [],
+ "seed": 1993,
+ "speed": 0.87,
+ "nfe": 32,
+ "reference": "reference_f5.wav",
+ "raw_duration_s": 3.115,
+ "target_duration_s": 6.2,
+ "gen_time_s": 179.3
+}

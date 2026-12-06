@@ -1,0 +1,66 @@
+{
+  "file": "final_edited_video.mp4",
+  "container": "mov,mp4,m4a,3gp,3g2,mj2",
+  "duration_s": 104.566667,
+  "video": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 1696,
+    "height": 956,
+    "fps": "30/1",
+    "pix_fmt": "yuv420p",
+    "frames": 3137,
+    "bitrate_kbps": 2065,
+    "duration_s": 104.566667,
+    "aspect_matches_original": true
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "bitrate_kbps": 263,
+    "duration_s": 104.559
+  },
+  "av_duration_diff_s": 0.008,
+  "narration_preserved": {
+    "source_audio_s": 104.556708,
+    "final_audio_s": 104.559,
+    "diff_s": 0.002
+  },
+  "black_segments": [],
+  "frozen_segments_over_4s": [],
+  "decode_errors": [],
+  "loudness": {
+    "integrated_lufs": -15.0,
+    "lra_lu": 1.5,
+    "true_peak_dbtp": -3.0
+  },
+  "sample_peak_dbfs": -2.992743,
+  "audio_gaps_over_1_5s_below_-50dB": [],
+  "mix": {
+    "final_integrated_lufs": -15.0,
+    "final_true_peak_dbtp": -3.0,
+    "final_lra_lu": 1.5,
+    "music_gain_db": 2.9,
+    "master_gain_db": 0.6,
+    "bed_lufs_during_speech": -24.1,
+    "bed_lufs_during_pauses": -17.9,
+    "sample_peak_dbfs": -2.99
+  },
+  "contact_sheet": "contact_sheet.jpg",
+  "checks": {
+    "H.264 video": true,
+    "AAC audio": true,
+    "original aspect ratio (848:478)": true,
+    "original frame rate (30 fps)": true,
+    "no black frames": true,
+    "no frozen picture > 4 s": true,
+    "decodes without errors": true,
+    "full narration length kept (±0.05 s)": true,
+    "A/V streams aligned (±0.05 s)": true,
+    "integrated loudness -16..-14 LUFS": true,
+    "true peak <= -1 dBTP": true,
+    "no audio gaps > 1.5 s": true,
+    "music bed -26..-22 LUFS under speech": true
+  }
+}

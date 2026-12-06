@@ -1,0 +1,13 @@
+{
+ "segment_id": 26,
+ "spoken": "यसको पहिलो असर: भारतबाट आउने सामान सस्तो हुनेछ!",
+ "model_text": "यसको पहिलो असर: भारतबाट आउने सामान सस्तो हुनेछ!",
+ "warnings": [],
+ "seed": 1993,
+ "speed": 0.87,
+ "nfe": 16,
+ "reference": "reference_f5.wav",
+ "raw_duration_s": 3.573,
+ "target_duration_s": 3.7,
+ "gen_time_s": 63.8
+}

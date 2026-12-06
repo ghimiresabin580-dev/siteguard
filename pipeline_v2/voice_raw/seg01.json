@@ -1,0 +1,13 @@
+{
+ "segment_id": 1,
+ "spoken": "तर यहाँनेर एउटा रोचक कुरा बुझ्न जरुरी,",
+ "model_text": "तर यहाँनेर एउटा रोचक कुरा बुझ्न जरुरी,",
+ "warnings": [],
+ "seed": 1993,
+ "speed": 0.87,
+ "nfe": 32,
+ "reference": "reference_f5.wav",
+ "raw_duration_s": 2.901,
+ "target_duration_s": 2.8,
+ "gen_time_s": 119.9
+}

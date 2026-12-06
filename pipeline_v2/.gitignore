@@ -1,0 +1,12 @@
+# large / regenerable
+source/*.mp4
+renders/
+qc/previews/
+qc/frames/
+data/screens/
+audio/
+bg_music.wav
+voice_master.wav
+voice_clean.wav
+final_audio.wav
+__pycache__/

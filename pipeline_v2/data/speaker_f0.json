@@ -1,0 +1,6 @@
+{
+ "source": "edit_pipeline/voice_clean.wav",
+ "median_f0": 172.7,
+ "p10": 129.4,
+ "p90": 207.7
+}
