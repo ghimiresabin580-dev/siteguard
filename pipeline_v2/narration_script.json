@@ -1,0 +1,728 @@
+{
+ "language": "ne",
+ "voice": "existing cloned narrator voice (edit_pipeline/clone_voice.py)",
+ "pronunciation_dictionary": {
+  "Exchange Rate": "एक्सचेन्ज रेट",
+  "Affected": "अफेक्टेड",
+  "Technically": "टेक्निकल्ली",
+  "Cross": "क्रस",
+  "Fluctuation": "फ्लक्चुएसन",
+  "Impossible Trinity": "इम्पसिबल ट्रिनिटी",
+  "Trilemma": "ट्राइलेमा",
+  "Fixed": "फिक्स्ड",
+  "Independent Monetary Policy": "इन्डिपेन्डेन्ट मनिटरी पोलिसी",
+  "Free Capital Movement": "फ्री क्यापिटल मुभमेन्ट",
+  "Currency Appreciation": "करेन्सी एप्रिसिएसन",
+  "Production Capacity": "प्रोडक्सन क्यापासिटी",
+  "Productivity": "प्रोडक्टिभिटी",
+  "Pegging": "पेगिङ",
+  "USD": "यूएसडी",
+  "NPR": "एनपीआर",
+  "INR": "आईएनआर"
+ },
+ "segments": [
+  {
+   "segment_id": 1,
+   "start_time": 0.0,
+   "cue_ids": [
+    1
+   ],
+   "scene_id": 1,
+   "text": "तर यहाँनेर एउटा रोचक कुरा बुझ्न जरुरी,",
+   "spoken": "तर यहाँनेर एउटा रोचक कुरा बुझ्न जरुरी,",
+   "pronunciation_notes": "",
+   "end_time": 2.8,
+   "target_duration": 2.8,
+   "visual_scene": "Currency comparison setup"
+  },
+  {
+   "segment_id": 2,
+   "start_time": 2.8,
+   "cue_ids": [
+    2,
+    3
+   ],
+   "scene_id": 1,
+   "text": "नेपालले भारतीय रुपैयाँसँगको Exchange Rate स्थिर राखेको छ,",
+   "spoken": "नेपालले भारतीय रुपैयाँसँगको एक्सचेन्ज रेट स्थिर राखेको छ,",
+   "pronunciation_notes": "Exchange Rate -> एक्सचेन्ज रेट",
+   "end_time": 7.1,
+   "target_duration": 4.3,
+   "visual_scene": "Currency comparison setup"
+  },
+  {
+   "segment_id": 3,
+   "start_time": 7.1,
+   "cue_ids": [
+    3,
+    4
+   ],
+   "scene_id": 1,
+   "text": "तर अमेरिकी डलरसँगको हाम्रो सम्बन्ध भने परिवर्तन भइरहन्छ।",
+   "spoken": "तर अमेरिकी डलरसँगको हाम्रो सम्बन्ध भने परिवर्तन भइरहन्छ।",
+   "pronunciation_notes": "cue 3 is shared: 'छ,' closes the previous sentence",
+   "end_time": 11.3,
+   "target_duration": 4.2,
+   "visual_scene": "Currency comparison setup"
+  },
+  {
+   "segment_id": 4,
+   "start_time": 11.3,
+   "cue_ids": [
+    5
+   ],
+   "scene_id": 1,
+   "text": "यसलाई एउटा उदाहरणबाट बुझौँ।",
+   "spoken": "यसलाई एउटा उदाहरणबाट बुझौँ।",
+   "pronunciation_notes": "",
+   "end_time": 13.3,
+   "target_duration": 2.0,
+   "visual_scene": "Currency comparison setup"
+  },
+  {
+   "segment_id": 5,
+   "start_time": 13.3,
+   "cue_ids": [
+    6
+   ],
+   "scene_id": 2,
+   "text": "मानौँ, $1 USD = NPR 150",
+   "spoken": "मानौँ, एक यूएसडी बराबर एनपीआर एक सय पचास।",
+   "pronunciation_notes": "equation read literally: '$1 USD' -> एक यूएसडी, '=' -> बराबर; USD -> यूएसडी; NPR -> एनपीआर",
+   "end_time": 19.5,
+   "target_duration": 6.2,
+   "visual_scene": "USD/NPR calculation"
+  },
+  {
+   "segment_id": 6,
+   "start_time": 19.5,
+   "cue_ids": [
+    7
+   ],
+   "scene_id": 2,
+   "text": "NPR 150 / 1.6 = INR 93.75",
+   "spoken": "एनपीआर एक सय पचास भाग एक दशमलव छ, बराबर आईएनआर त्रियानब्बे दशमलव सात पाँच।",
+   "pronunciation_notes": "equation read literally: '/' -> भाग, decimals digit by digit; NPR -> एनपीआर; INR -> आईएनआर",
+   "end_time": 27.4,
+   "target_duration": 7.9,
+   "visual_scene": "USD/NPR calculation"
+  },
+  {
+   "segment_id": 7,
+   "start_time": 27.4,
+   "cue_ids": [
+    8,
+    9,
+    10
+   ],
+   "scene_id": 3,
+   "text": "यसको अर्थ के हो भने, यदि अन्तर्राष्ट्रिय बजारमा भारतीय रुपैयाँ डलरको तुलनामा कमजोर भयो भने",
+   "spoken": "यसको अर्थ के हो भने, यदि अन्तर्राष्ट्रिय बजारमा भारतीय रुपैयाँ डलरको तुलनामा कमजोर भयो भने,",
+   "pronunciation_notes": "",
+   "end_time": 33.0,
+   "target_duration": 5.6,
+   "visual_scene": "Cross Exchange"
+  },
+  {
+   "segment_id": 8,
+   "start_time": 33.0,
+   "cue_ids": [
+    10,
+    11
+   ],
+   "scene_id": 3,
+   "text": "नेपाली रुपैयाँ पनि डलरको तुलनामा स्वतः कमजोर हुन्छ।",
+   "spoken": "नेपाली रुपैयाँ पनि डलरको तुलनामा स्वतः कमजोर हुन्छ।",
+   "pronunciation_notes": "",
+   "end_time": 38.1,
+   "target_duration": 5.1,
+   "visual_scene": "Cross Exchange"
+  },
+  {
+   "segment_id": 9,
+   "start_time": 38.1,
+   "cue_ids": [
+    12,
+    13
+   ],
+   "scene_id": 3,
+   "text": "हामीले केही नगरे पनि हाम्रो मुद्राको मूल्य भारतीय रुपैयाँसँगको स्थिर Exchange Rate मार्फत Affected हुन्छ।",
+   "spoken": "हामीले केही नगरे पनि हाम्रो मुद्राको मूल्य भारतीय रुपैयाँसँगको स्थिर एक्सचेन्ज रेट मार्फत अफेक्टेड हुन्छ।",
+   "pronunciation_notes": "Exchange Rate -> एक्सचेन्ज रेट; Affected -> अफेक्टेड",
+   "end_time": 45.5,
+   "target_duration": 7.4,
+   "visual_scene": "Cross Exchange"
+  },
+  {
+   "segment_id": 10,
+   "start_time": 45.5,
+   "cue_ids": [
+    14
+   ],
+   "scene_id": 3,
+   "text": "यसलाई Technically Cross Exchange Rate भनिन्छ।",
+   "spoken": "यसलाई टेक्निकल्ली क्रस एक्सचेन्ज रेट भनिन्छ।",
+   "pronunciation_notes": "Exchange Rate -> एक्सचेन्ज रेट; Technically -> टेक्निकल्ली; Cross -> क्रस",
+   "end_time": 49.5,
+   "target_duration": 4.0,
+   "visual_scene": "Cross Exchange"
+  },
+  {
+   "segment_id": 11,
+   "start_time": 49.5,
+   "cue_ids": [
+    15
+   ],
+   "scene_id": 4,
+   "text": "यसको प्रत्यक्ष असर हाम्रो महँगीमा पर्छ।",
+   "spoken": "यसको प्रत्यक्ष असर हाम्रो महँगीमा पर्छ।",
+   "pronunciation_notes": "",
+   "end_time": 52.7,
+   "target_duration": 3.2,
+   "visual_scene": "Inflation and price impact"
+  },
+  {
+   "segment_id": 12,
+   "start_time": 52.7,
+   "cue_ids": [
+    16,
+    17
+   ],
+   "scene_id": 4,
+   "text": "हामीले डलरमा किन्ने पेट्रोलियम पदार्थ वा इलेक्ट्रोनिक्स सामानको मूल्य बढ्नुमा",
+   "spoken": "हामीले डलरमा किन्ने पेट्रोलियम पदार्थ वा इलेक्ट्रोनिक्स सामानको मूल्य बढ्नुमा,",
+   "pronunciation_notes": "",
+   "end_time": 58.2,
+   "target_duration": 5.5,
+   "visual_scene": "Inflation and price impact"
+  },
+  {
+   "segment_id": 13,
+   "start_time": 58.2,
+   "cue_ids": [
+    17,
+    18
+   ],
+   "scene_id": 4,
+   "text": "कहिलेकाहीँ भारतीय मुद्राको Fluctuation पनि जिम्मेवार हुन्छ।",
+   "spoken": "कहिलेकाहीँ भारतीय मुद्राको फ्लक्चुएसन पनि जिम्मेवार हुन्छ।",
+   "pronunciation_notes": "Fluctuation -> फ्लक्चुएसन",
+   "end_time": 62.8,
+   "target_duration": 4.6,
+   "visual_scene": "Inflation and price impact"
+  },
+  {
+   "segment_id": 14,
+   "start_time": 62.8,
+   "cue_ids": [
+    19,
+    20
+   ],
+   "scene_id": 5,
+   "text": "यहाँ एउटा गहिरो सिद्धान्त आउँछ, जसलाई अर्थशास्त्रीहरु 'Impossible Trinity' वा 'Trilemma' भन्छन्।",
+   "spoken": "यहाँ एउटा गहिरो सिद्धान्त आउँछ, जसलाई अर्थशास्त्रीहरु इम्पसिबल ट्रिनिटी वा ट्राइलेमा भन्छन्।",
+   "pronunciation_notes": "Impossible Trinity -> इम्पसिबल ट्रिनिटी; Trilemma -> ट्राइलेमा",
+   "end_time": 70.4,
+   "target_duration": 7.6,
+   "visual_scene": "Impossible Trinity"
+  },
+  {
+   "segment_id": 15,
+   "start_time": 70.4,
+   "cue_ids": [
+    21,
+    22,
+    23
+   ],
+   "scene_id": 5,
+   "text": "यो सिद्धान्तले भन्छ कुनै पनि देशले एकैपटक तीनवटा कुरा हासिल गर्न सक्दैन:",
+   "spoken": "यो सिद्धान्तले भन्छ, कुनै पनि देशले एकैपटक तीनवटा कुरा हासिल गर्न सक्दैन।",
+   "pronunciation_notes": "",
+   "end_time": 76.3,
+   "target_duration": 5.9,
+   "visual_scene": "Impossible Trinity"
+  },
+  {
+   "segment_id": 16,
+   "start_time": 76.3,
+   "cue_ids": [
+    24
+   ],
+   "scene_id": 5,
+   "text": "1. Fixed Exchange Rate",
+   "spoken": "एक, फिक्स्ड एक्सचेन्ज रेट।",
+   "pronunciation_notes": "list marker '1.' read as एक; Exchange Rate -> एक्सचेन्ज रेट; Fixed -> फिक्स्ड",
+   "end_time": 79.25,
+   "target_duration": 2.95,
+   "visual_scene": "Impossible Trinity"
+  },
+  {
+   "segment_id": 17,
+   "start_time": 79.25,
+   "cue_ids": [
+    25,
+    26
+   ],
+   "scene_id": 5,
+   "text": "2. Independent Monetary Policy",
+   "spoken": "दुई, इन्डिपेन्डेन्ट मनिटरी पोलिसी।",
+   "pronunciation_notes": "list marker '2.' read as दुई; Independent Monetary Policy -> इन्डिपेन्डेन्ट मनिटरी पोलिसी",
+   "end_time": 83.5,
+   "target_duration": 4.25,
+   "visual_scene": "Impossible Trinity"
+  },
+  {
+   "segment_id": 18,
+   "start_time": 83.5,
+   "cue_ids": [
+    27,
+    28
+   ],
+   "scene_id": 5,
+   "text": "3. Free Capital Movement",
+   "spoken": "तीन, फ्री क्यापिटल मुभमेन्ट।",
+   "pronunciation_notes": "list marker '3.' read as तीन; Free Capital Movement -> फ्री क्यापिटल मुभमेन्ट",
+   "end_time": 87.8,
+   "target_duration": 4.3,
+   "visual_scene": "Impossible Trinity"
+  },
+  {
+   "segment_id": 19,
+   "start_time": 87.8,
+   "cue_ids": [
+    29,
+    30
+   ],
+   "scene_id": 5,
+   "text": "नेपालले भारतसँग Exchange Rate स्थिर राख्ने बाटो रोजेको छ,",
+   "spoken": "नेपालले भारतसँग एक्सचेन्ज रेट स्थिर राख्ने बाटो रोजेको छ,",
+   "pronunciation_notes": "Exchange Rate -> एक्सचेन्ज रेट",
+   "end_time": 91.6,
+   "target_duration": 3.8,
+   "visual_scene": "Impossible Trinity"
+  },
+  {
+   "segment_id": 20,
+   "start_time": 91.6,
+   "cue_ids": [
+    31,
+    32
+   ],
+   "scene_id": 5,
+   "text": "जसका कारण नेपाल राष्ट्र बैंकले आफ्ना कतिपय मौद्रिक निर्णयहरु स्वतन्त्र रूपमा लिन पाउँदैन।",
+   "spoken": "जसका कारण नेपाल राष्ट्र बैंकले आफ्ना कतिपय मौद्रिक निर्णयहरु स्वतन्त्र रूपमा लिन पाउँदैन।",
+   "pronunciation_notes": "",
+   "end_time": 97.2,
+   "target_duration": 5.6,
+   "visual_scene": "Impossible Trinity"
+  },
+  {
+   "segment_id": 21,
+   "start_time": 97.2,
+   "cue_ids": [
+    33,
+    34
+   ],
+   "scene_id": 5,
+   "text": "हामीले धेरै हदसम्म भारतीय रिजर्भ बैंकका नीतिहरुलाई पछ्याउनुपर्ने बाध्यता छ",
+   "spoken": "हामीले धेरै हदसम्म भारतीय रिजर्भ बैंकका नीतिहरुलाई पछ्याउनुपर्ने बाध्यता छ।",
+   "pronunciation_notes": "",
+   "end_time": 102.5,
+   "target_duration": 5.3,
+   "visual_scene": "Impossible Trinity"
+  },
+  {
+   "segment_id": 22,
+   "start_time": 102.5,
+   "cue_ids": [
+    35,
+    36,
+    37
+   ],
+   "scene_id": 6,
+   "text": "अब फर्कौँ हाम्रो सुरुको प्रश्नमा के होला त NPR 1 = INR 1 भयो भने?",
+   "spoken": "अब फर्कौँ हाम्रो सुरुको प्रश्नमा, के होला त, एनपीआर एक बराबर आईएनआर एक भयो भने?",
+   "pronunciation_notes": "hypothetical parity; '=' -> बराबर; NPR -> एनपीआर; INR -> आईएनआर",
+   "end_time": 110.2,
+   "target_duration": 7.7,
+   "visual_scene": "NPR 1 = INR 1 hypothetical"
+  },
+  {
+   "segment_id": 23,
+   "start_time": 110.2,
+   "cue_ids": [
+    38,
+    39,
+    40
+   ],
+   "scene_id": 6,
+   "text": "अहिले 1 भारतीय रुपैयाँको लागि 160 पैसा तिर्ने हामीले अब केवल 100 पैसा तिरे पुग्छ।",
+   "spoken": "अहिले एक भारतीय रुपैयाँको लागि एक सय साठी पैसा तिर्ने हामीले अब केवल एक सय पैसा तिरे पुग्छ।",
+   "pronunciation_notes": "",
+   "end_time": 116.7,
+   "target_duration": 6.5,
+   "visual_scene": "NPR 1 = INR 1 hypothetical"
+  },
+  {
+   "segment_id": 24,
+   "start_time": 116.7,
+   "cue_ids": [
+    41,
+    42
+   ],
+   "scene_id": 6,
+   "text": "यसको मतलब नेपाली रुपैयाँको मूल्य 60% ↑",
+   "spoken": "यसको मतलब नेपाली रुपैयाँको मूल्य साठी प्रतिशतले बढ्छ।",
+   "pronunciation_notes": "on-screen '60% ↑' verbalised; the arrow is read as 'बढ्छ' (increases) - the only word not printed on screen; review",
+   "end_time": 120.7,
+   "target_duration": 4.0,
+   "visual_scene": "NPR 1 = INR 1 hypothetical"
+  },
+  {
+   "segment_id": 25,
+   "start_time": 120.7,
+   "cue_ids": [
+    43
+   ],
+   "scene_id": 6,
+   "text": "यसलाई Currency Appreciation भनिन्छ।",
+   "spoken": "यसलाई करेन्सी एप्रिसिएसन भनिन्छ।",
+   "pronunciation_notes": "Currency Appreciation -> करेन्सी एप्रिसिएसन",
+   "end_time": 123.3,
+   "target_duration": 2.6,
+   "visual_scene": "NPR 1 = INR 1 hypothetical"
+  },
+  {
+   "segment_id": 26,
+   "start_time": 123.3,
+   "cue_ids": [
+    44,
+    45
+   ],
+   "scene_id": 7,
+   "text": "यसको पहिलो असर: भारतबाट आउने सामान सस्तो हुनेछ!",
+   "spoken": "यसको पहिलो असर: भारतबाट आउने सामान सस्तो हुनेछ!",
+   "pronunciation_notes": "",
+   "end_time": 127.0,
+   "target_duration": 3.7,
+   "visual_scene": "Economic consequences"
+  },
+  {
+   "segment_id": 27,
+   "start_time": 127.0,
+   "cue_ids": [
+    46,
+    47
+   ],
+   "scene_id": 7,
+   "text": "जुन सामानलाई पहिले 160 रुपैयाँ पर्थ्यो, अब त्यो 100 रुपैयाँमै उपलब्ध हुनेछ",
+   "spoken": "जुन सामानलाई पहिले एक सय साठी रुपैयाँ पर्थ्यो, अब त्यो एक सय रुपैयाँमै उपलब्ध हुनेछ।",
+   "pronunciation_notes": "",
+   "end_time": 132.5,
+   "target_duration": 5.5,
+   "visual_scene": "Economic consequences"
+  },
+  {
+   "segment_id": 28,
+   "start_time": 132.5,
+   "cue_ids": [
+    48
+   ],
+   "scene_id": 7,
+   "text": "हामी जस्तो उपभोक्ताका लागि यो निकै खुसीको कुरा हो।",
+   "spoken": "हामी जस्तो उपभोक्ताका लागि यो निकै खुसीको कुरा हो।",
+   "pronunciation_notes": "",
+   "end_time": 135.9,
+   "target_duration": 3.4,
+   "visual_scene": "Economic consequences"
+  },
+  {
+   "segment_id": 29,
+   "start_time": 135.9,
+   "cue_ids": [
+    49,
+    50
+   ],
+   "scene_id": 7,
+   "text": "तर, अर्थतन्त्रमा एउटाको फाइदा अर्कोको घाटा बन्न सक्छ।",
+   "spoken": "तर, अर्थतन्त्रमा एउटाको फाइदा अर्कोको घाटा बन्न सक्छ।",
+   "pronunciation_notes": "",
+   "end_time": 140.3,
+   "target_duration": 4.4,
+   "visual_scene": "Economic consequences"
+  },
+  {
+   "segment_id": 30,
+   "start_time": 140.3,
+   "cue_ids": [
+    51
+   ],
+   "scene_id": 7,
+   "text": "यसको दोस्रो र गम्भीर असर:",
+   "spoken": "यसको दोस्रो र गम्भीर असर:",
+   "pronunciation_notes": "",
+   "end_time": 142.5,
+   "target_duration": 2.2,
+   "visual_scene": "Economic consequences"
+  },
+  {
+   "segment_id": 31,
+   "start_time": 142.5,
+   "cue_ids": [
+    52,
+    53
+   ],
+   "scene_id": 7,
+   "text": "नेपालबाट भारत निर्यात हुने सामानहरु भारतीय बजारमा महँगो हुनेछन्।",
+   "spoken": "नेपालबाट भारत निर्यात हुने सामानहरु भारतीय बजारमा महँगो हुनेछन्।",
+   "pronunciation_notes": "",
+   "end_time": 147.45,
+   "target_duration": 4.95,
+   "visual_scene": "Economic consequences"
+  },
+  {
+   "segment_id": 32,
+   "start_time": 147.45,
+   "cue_ids": [
+    54,
+    55
+   ],
+   "scene_id": 7,
+   "text": "जब हाम्रा उत्पादन महँगो हुन्छन्, भारतीय ग्राहकले ती सामान किन्न छाड्न सक्छन्।",
+   "spoken": "जब हाम्रा उत्पादन महँगो हुन्छन्, भारतीय ग्राहकले ती सामान किन्न छाड्न सक्छन्।",
+   "pronunciation_notes": "",
+   "end_time": 152.5,
+   "target_duration": 5.05,
+   "visual_scene": "Economic consequences"
+  },
+  {
+   "segment_id": 33,
+   "start_time": 152.5,
+   "cue_ids": [
+    56,
+    57
+   ],
+   "scene_id": 7,
+   "text": "यसले गर्दा नेपालको उद्योगधन्दा र निर्यात क्षेत्र धराशायी हुन सक्छ।",
+   "spoken": "यसले गर्दा नेपालको उद्योगधन्दा र निर्यात क्षेत्र धराशायी हुन सक्छ।",
+   "pronunciation_notes": "",
+   "end_time": 157.5,
+   "target_duration": 5.0,
+   "visual_scene": "Economic consequences"
+  },
+  {
+   "segment_id": 34,
+   "start_time": 157.5,
+   "cue_ids": [
+    58,
+    59
+   ],
+   "scene_id": 7,
+   "text": "तेस्रो असर: भारतमा काम गर्ने नेपालीहरूलाई पर्नेछ।",
+   "spoken": "तेस्रो असर: भारतमा काम गर्ने नेपालीहरूलाई पर्नेछ।",
+   "pronunciation_notes": "",
+   "end_time": 161.4,
+   "target_duration": 3.9,
+   "visual_scene": "Economic consequences"
+  },
+  {
+   "segment_id": 35,
+   "start_time": 161.4,
+   "cue_ids": [
+    60,
+    61,
+    62
+   ],
+   "scene_id": 7,
+   "text": "पहिले 1000 भारु पठाउँदा घरमा 1600 रुपैयाँ पुग्थ्यो भने अब केवल 1000 रुपैयाँ मात्र पुग्नेछ।",
+   "spoken": "पहिले एक हजार भारु पठाउँदा घरमा एक हजार छ सय रुपैयाँ पुग्थ्यो भने, अब केवल एक हजार रुपैयाँ मात्र पुग्नेछ।",
+   "pronunciation_notes": "भारु = Indian rupees, read as written",
+   "end_time": 168.5,
+   "target_duration": 7.1,
+   "visual_scene": "Economic consequences"
+  },
+  {
+   "segment_id": 36,
+   "start_time": 168.5,
+   "cue_ids": [
+    63,
+    64
+   ],
+   "scene_id": 7,
+   "text": "रेमिट्यान्समा आश्रित लाखौँ परिवारको आम्दानी एकै झट्कामा 37.5 % ↓",
+   "spoken": "रेमिट्यान्समा आश्रित लाखौँ परिवारको आम्दानी एकै झट्कामा सैँतीस दशमलव पाँच प्रतिशतले घट्नेछ।",
+   "pronunciation_notes": "on-screen '37.5 % ↓' verbalised; the arrow is read as 'घट्नेछ' (will fall) - review. The formula (1.6-1)/1.6*100% stays visual (not read) to keep the sentence natural.",
+   "end_time": 175.4,
+   "target_duration": 6.9,
+   "visual_scene": "Economic consequences"
+  },
+  {
+   "segment_id": 37,
+   "start_time": 175.4,
+   "cue_ids": [
+    65,
+    66,
+    67
+   ],
+   "scene_id": 9,
+   "text": "अन्त्यमा, हामीले बुझ्नैपर्ने एउटा तितो सत्य के हो भने मुद्रा बलियो हुनु र अर्थतन्त्र बलियो हुनु एउटै कुरा होइन।",
+   "spoken": "अन्त्यमा, हामीले बुझ्नैपर्ने एउटा तितो सत्य के हो भने, मुद्रा बलियो हुनु र अर्थतन्त्र बलियो हुनु एउटै कुरा होइन।",
+   "pronunciation_notes": "",
+   "end_time": 182.8,
+   "target_duration": 7.4,
+   "visual_scene": "Real economic strength and productivity"
+  },
+  {
+   "segment_id": 38,
+   "start_time": 182.8,
+   "cue_ids": [
+    68
+   ],
+   "scene_id": 9,
+   "text": "कुवेतको दिनार संसारकै महँगो मुद्रा हो,",
+   "spoken": "कुवेतको दिनार संसारकै महँगो मुद्रा हो,",
+   "pronunciation_notes": "",
+   "end_time": 185.65,
+   "target_duration": 2.85,
+   "visual_scene": "Real economic strength and productivity"
+  },
+  {
+   "segment_id": 39,
+   "start_time": 185.65,
+   "cue_ids": [
+    69,
+    70
+   ],
+   "scene_id": 9,
+   "text": "तर यसको मतलब यो होइन कि कुवेत अमेरिका वा चीनभन्दा शक्तिशाली छ।",
+   "spoken": "तर यसको मतलब यो होइन कि कुवेत अमेरिका वा चीनभन्दा शक्तिशाली छ।",
+   "pronunciation_notes": "",
+   "end_time": 191.0,
+   "target_duration": 5.35,
+   "visual_scene": "Real economic strength and productivity"
+  },
+  {
+   "segment_id": 40,
+   "start_time": 191.0,
+   "cue_ids": [
+    71,
+    72,
+    73,
+    74
+   ],
+   "scene_id": 9,
+   "text": "वास्तविक आर्थिक शक्ति मुद्राको मूल्यले होइन, देशको Production Capacity, Productivity, रोजगारी सिर्जना र प्रविधिले निर्धारण गर्छ।",
+   "spoken": "वास्तविक आर्थिक शक्ति मुद्राको मूल्यले होइन, देशको प्रोडक्सन क्यापासिटी, प्रोडक्टिभिटी, रोजगारी सिर्जना र प्रविधिले निर्धारण गर्छ।",
+   "pronunciation_notes": "Production Capacity -> प्रोडक्सन क्यापासिटी; Productivity -> प्रोडक्टिभिटी",
+   "end_time": 204.15,
+   "target_duration": 13.15,
+   "visual_scene": "Real economic strength and productivity"
+  },
+  {
+   "segment_id": 41,
+   "start_time": 204.15,
+   "cue_ids": [
+    75,
+    76
+   ],
+   "scene_id": 9,
+   "text": "यदि हामीले देशभित्र केही उत्पादन गर्दैनौँ, सियोदेखि चामलसम्मका लागि अरूकै भर पर्नुपर्छ भने,",
+   "spoken": "यदि हामीले देशभित्र केही उत्पादन गर्दैनौँ, सियोदेखि चामलसम्मका लागि अरूकै भर पर्नुपर्छ भने,",
+   "pronunciation_notes": "",
+   "end_time": 210.7,
+   "target_duration": 6.55,
+   "visual_scene": "Real economic strength and productivity"
+  },
+  {
+   "segment_id": 42,
+   "start_time": 210.7,
+   "cue_ids": [
+    77,
+    78
+   ],
+   "scene_id": 9,
+   "text": "केवल विनिमय दर परिवर्तन गरेर हामी धनी बन्न सक्दैनौँ।",
+   "spoken": "केवल विनिमय दर परिवर्तन गरेर हामी धनी बन्न सक्दैनौँ।",
+   "pronunciation_notes": "",
+   "end_time": 214.6,
+   "target_duration": 3.9,
+   "visual_scene": "Real economic strength and productivity"
+  },
+  {
+   "segment_id": 43,
+   "start_time": 214.6,
+   "cue_ids": [
+    79,
+    80,
+    81
+   ],
+   "scene_id": 9,
+   "text": "त्यसैले, आजको वास्तविक प्रश्न नेपाली रुपैयाँलाई भारु बराबर कसरी बनाउने? भन्ने होइन।",
+   "spoken": "त्यसैले, आजको वास्तविक प्रश्न नेपाली रुपैयाँलाई भारु बराबर कसरी बनाउने भन्ने होइन।",
+   "pronunciation_notes": "",
+   "end_time": 221.35,
+   "target_duration": 6.75,
+   "visual_scene": "Real economic strength and productivity"
+  },
+  {
+   "segment_id": 44,
+   "start_time": 221.35,
+   "cue_ids": [
+    82,
+    83
+   ],
+   "scene_id": 9,
+   "text": "वास्तविक प्रश्न त यो हो नेपालको उत्पादन र उत्पादकत्वलाई कसरी यति बलियो बनाउने,",
+   "spoken": "वास्तविक प्रश्न त यो हो, नेपालको उत्पादन र उत्पादकत्वलाई कसरी यति बलियो बनाउने,",
+   "pronunciation_notes": "",
+   "end_time": 227.9,
+   "target_duration": 6.55,
+   "visual_scene": "Real economic strength and productivity"
+  },
+  {
+   "segment_id": 45,
+   "start_time": 227.9,
+   "cue_ids": [
+    84,
+    85
+   ],
+   "scene_id": 9,
+   "text": "गर्दा हाम्रो मुद्राको मूल्य कुनै कृत्रिम अंकमा होइन, वास्तविक आर्थिक आधारमा बलियो बनोस्?",
+   "spoken": "गर्दा हाम्रो मुद्राको मूल्य कुनै कृत्रिम अंकमा होइन, वास्तविक आर्थिक आधारमा बलियो बनोस्?",
+   "pronunciation_notes": "starts with 'गर्दा' exactly as on screen (see cue 84 review note)",
+   "end_time": 235.1,
+   "target_duration": 7.2,
+   "visual_scene": "Real economic strength and productivity"
+  },
+  {
+   "segment_id": 46,
+   "start_time": 235.1,
+   "cue_ids": [
+    86,
+    87,
+    88
+   ],
+   "scene_id": 9,
+   "text": "तपाईँलाई के लाग्छ, नेपालले अहिलेको यो Exchange Rate (Pegging) लाई निरन्तरता दिनुपर्छ कि परिवर्तन गर्ने बेला आयो?",
+   "spoken": "तपाईँलाई के लाग्छ, नेपालले अहिलेको यो एक्सचेन्ज रेट पेगिङलाई निरन्तरता दिनुपर्छ कि परिवर्तन गर्ने बेला आयो?",
+   "pronunciation_notes": "Exchange Rate -> एक्सचेन्ज रेट; Pegging -> पेगिङ",
+   "end_time": 243.0,
+   "target_duration": 7.9,
+   "visual_scene": "Real economic strength and productivity"
+  },
+  {
+   "segment_id": 47,
+   "start_time": 243.0,
+   "cue_ids": [
+    89
+   ],
+   "scene_id": 9,
+   "text": "आफ्नो तर्कसहित तल कमेन्टमा लेख्नुहोला।",
+   "spoken": "आफ्नो तर्कसहित तल कमेन्टमा लेख्नुहोला।",
+   "pronunciation_notes": "",
+   "end_time": 245.49,
+   "target_duration": 2.49,
+   "visual_scene": "Real economic strength and productivity"
+  }
+ ]
+}

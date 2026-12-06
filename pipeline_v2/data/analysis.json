@@ -1,0 +1,33 @@
+{
+ "parts": {
+  "part_a": {
+   "duration_s": 118.656833,
+   "video": "h264 848x478 30/1",
+   "audio": "aac 44100 Hz 2 ch",
+   "audio_integrated_lufs": -70.0
+  },
+  "part_b": {
+   "duration_s": 127.832375,
+   "video": "h264 848x478 30/1",
+   "audio": "aac 44100 Hz 2 ch",
+   "audio_integrated_lufs": -70.0
+  }
+ },
+ "joined": {
+  "duration_s": 246.489206,
+  "video": "h264 848x478 30/1",
+  "audio": "aac 44100 Hz 2 ch",
+  "audio_integrated_lufs": -70.0,
+  "sha256": "378a56b4de99cd57aa847a163dffb2cb4c58f0b793ba0ba368ad97134ba5490e"
+ },
+ "voice_over_present": false,
+ "palette": {
+  "background_median": "#3b100d",
+  "background_dark_p10": "#300c0b",
+  "background_light_p90": "#411310",
+  "text_median": "#dbae8d"
+ },
+ "screens": 90,
+ "words_ocr": 458,
+ "style_of_original": "kinetic typography: Nepali words appear one by one, 1-4 lines per screen, key word enlarged in gold, serif display type, maroon/brown textured ground with a vignette, thin vertical light streaks, small sparkle under the text; formulas in yellow/gold numerals"
+}
