@@ -3,11 +3,11 @@
  "spoken": "यसको दोस्रो र गम्भीर असर:",
  "model_text": "यसको दोस्रो र गम्भीर असर:",
  "warnings": [],
- "seed": 1993,
+ "seed": 2024,
  "speed": 0.87,
  "nfe": 16,
  "reference": "reference_f5.wav",
  "raw_duration_s": 1.888,
  "target_duration_s": 2.2,
- "gen_time_s": 54.1
+ "gen_time_s": 54.8
 }
