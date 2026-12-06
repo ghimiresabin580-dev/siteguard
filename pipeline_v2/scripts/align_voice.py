@@ -26,7 +26,7 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT.parent / "edit_pipeline"))
+sys.path.append(str(ROOT.parent / "edit_pipeline"))
 import clone_voice as cv  # noqa: E402
 
 from config import DURATION, load_json, save_json  # noqa: E402

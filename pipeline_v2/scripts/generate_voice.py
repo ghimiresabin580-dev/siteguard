@@ -19,7 +19,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT.parent / "edit_pipeline"))
+sys.path.append(str(ROOT.parent / "edit_pipeline"))
 import clone_voice as cv  # noqa: E402  (the established voice clone)
 
 RAW = ROOT / "voice_raw"
