@@ -32,6 +32,8 @@ SR = 24000
 REF_SEGMENTS = (20, 21)
 PAUSE_SENT = 0.42      # pause after । / ?
 PAUSE_COMMA = 0.0      # commas are left to the model's own prosody
+SPEED = 0.87           # model reads ~15% faster than the narrator (12.2 vs ~14 chars/s measured)
+MAX_SHIFT_ST = 3.0     # pitch correction limit, semitones
 
 # English loanwords common in Nepali explainers -> Devanagari (model vocab has no Latin letters)
 TRANSLIT = {
@@ -167,7 +169,7 @@ class Cloner:
             save_file({k: v.contiguous() for k, v in ema.items() if hasattr(v, "contiguous")}, str(slim))
         return slim
 
-    def say(self, ref_wav, ref_text, text, seed=1993, speed=1.0):
+    def say(self, ref_wav, ref_text, text, seed=1993, speed=SPEED):
         import torch
         from f5_tts.infer.utils_infer import infer_process, preprocess_ref_audio_text
         torch.manual_seed(seed)
@@ -176,6 +178,28 @@ class Cloner:
                                    nfe_step=self.nfe, speed=speed, device=self.device)
         assert sr == SR
         return np.asarray(wav, np.float32)
+
+
+def median_f0(x):
+    import librosa
+    f0, _, _ = librosa.pyin(x, fmin=60, fmax=350, sr=SR, frame_length=1024)
+    f0 = f0[~np.isnan(f0)]
+    return float(np.median(f0)) if len(f0) else None
+
+
+def match_pitch(x, target_f0):
+    """The model renders the voice ~2 semitones low; shift each take to the narrator's median F0
+    with formant preservation (timbre kept) via rubberband."""
+    f = median_f0(x)
+    if not f or not target_f0:
+        return x, 0.0
+    st = float(np.clip(12 * np.log2(target_f0 / f), -MAX_SHIFT_ST, MAX_SHIFT_ST))
+    if abs(st) < 0.3:
+        return x, st
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-",
+                          "-af", f"rubberband=pitch={2 ** (st / 12):.5f}:formant=preserved:pitchq=quality",
+                          "-f", "f32le", "-"], input=x.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.float32).copy(), st
 
 
 def trim_silence(x, thr_db=-45):
@@ -200,6 +224,7 @@ def voice_chain():
 def synthesize_script(cloner, script_path, out_dir, only=None):
     out_dir = Path(out_dir); (out_dir / "sentences").mkdir(parents=True, exist_ok=True)
     ref_wav, ref_text = build_reference()
+    target_f0 = median_f0(ffmpeg_read(ref_wav))
     raw = Path(script_path).read_text(encoding="utf-8")
     sentences = split_sentences(raw)
     takes, meta, t = [], [], 0.0
@@ -208,7 +233,9 @@ def synthesize_script(cloner, script_path, out_dir, only=None):
         norm = normalize(s, cloner.vocab, warn)
         f = out_dir / "sentences" / f"{i:02d}.wav"
         if only is None or i in only or not f.exists():
-            x = trim_silence(cloner.say(ref_wav, ref_text, norm))
+            x = trim_silence(cloner.say(ref_wav, ref_text, norm, speed=SPEED))
+            x, st = match_pitch(x, target_f0)
+            warn += [f"pitch {st:+.1f} st"] if abs(st) >= 0.3 else []
             ffmpeg_write(f, x)
         else:
             x = ffmpeg_read(f)

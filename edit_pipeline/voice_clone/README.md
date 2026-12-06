@@ -26,6 +26,7 @@ The output goes to `voice_clone/out/my_video/`:
 
 - **Model:** [F5-TTS-OpenBible-Nepali](https://huggingface.co/multilingual-tts/F5-TTS-OpenBible-Nepali), a zero-shot flow-matching TTS. Your voice comes from a reference clip, so there's no training step. Audio is decoded by the [Vocos](https://huggingface.co/charactr/vocos-mel-24khz) vocoder at 24 kHz.
 - **Reference:** `reference_f5.wav` and `reference_f5.txt`. This is 8.3 s of pure-Nepali narration (transcript segments 20–21) with its exact transcript.
+- **Matching your delivery:** the model reads about 15% faster and about 2–3 semitones lower than you. Each take is generated at `SPEED = 0.87`, then pitch-shifted to your median pitch (172 Hz) with formant preservation using rubberband. The test lines measured 161–175 Hz with MFCC timbre similarity 0.95–0.97 to your real voice; two different stretches of your real narration score 0.976.
 - **Hardware:** it runs on CPU, with no GPU needed. Expect roughly 1–3× real time per sentence.
 - **Setup** (one time per container):
   ```bash
