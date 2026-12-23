@@ -1,7 +1,7 @@
-// Small per-device preferences: text size and the welcome screen.
+// Small per-device preferences: text size, language and the welcome screen.
 
 const KEY = 'siteguard.prefs';
-const DEFAULTS = { textSize: 'normal', welcome: true };
+const DEFAULTS = { textSize: 'normal', welcome: true, lang: 'en' };
 
 export function prefs() {
   try { return { ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; }

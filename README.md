@@ -23,14 +23,21 @@ Pick a demo account on the sign-in page. They all use the password `SiteGuard202
 The app opens with a **Get Started** screen, then sign-in, then the home screen. Home shows how the site is doing (open and high-risk hazards, inspections today) with a quick **Report a hazard** button, then the main menu. On phones a bottom bar gives one-tap access to Home, Reports, Report, Inspect and Map.
 
 - **Dashboard**: total, open and resolved reports, this month's count, and the latest reports.
-- **Report Hazard**: title, description, category, risk level, location and photos (GPS optional). High-risk reports alert the HSE coordinator.
+- **Report Hazard**: picture-first. Tap the hazard type (picture tiles) and how serious it is, then add a photo, a voice note (up to one minute) or a few words in any language. Location and GPS are optional. High-risk reports alert the HSE coordinator.
+- **Safety induction** (`#/induction`): eight picture cards with the site rules, each confirmed with "I understand", then signed. Home shows a reminder until it is done. Site leads see who has done it and in which language.
 - **View Reports**: search, status filters (all, open, in progress, resolved), and risk or category filters. Tap a report to see it; leads can assign and close it.
 - **Site Map**: satellite map with a pin for each open hazard and those resolved in the last week.
 - **Inspections**: checklists anyone can run (scaffold, ladder, PPE, excavation, fire and hot work, electrical, housekeeping, mobile plant). Each check is Pass, Fail or N/A, with a note and photo for failures. The score is passed ÷ (passed + failed). Failed checks can be reported as hazards automatically; failed critical checks become high risk. Site leads also get the daily site walk (`#/checks`), lift checks (`#/checks/lifts`) and TR measurement (`#/checks/tr`) here.
 - **Statistics**: reports by risk level and by status for the last week, this month, three months or all time, plus the top categories.
-- **Settings**: profile, text size, the welcome screen, downloading reports as CSV, administration (admins) and sign out.
+- **Settings**: profile, language, safety induction, text size, the welcome screen, downloading reports as CSV, administration (admins) and sign out.
 
 Hazard reports are the same records as the "Don't walk by" observations, so nothing was lost in the redesign.
+
+## Languages
+
+Everyone picks the language they read best: English, Finnish (Suomi), Ukrainian (Українська) or Nepali (नेपाली). It can be chosen on the welcome screen, from the button on Home, in Settings and at the start of the induction, and is saved on the device. The worker screens, checklists, hazard types and induction are translated (`js/i18n-dict.js`, keyed by the English text; anything missing falls back to English). Have native speakers check the translations before real use on site.
+
+A report remembers the language it was written in. Someone reading in another language sees it named by its hazard type in their own language, and gets a **Translate** link (Google Translate) for the description. Email alerts stay in English with the worker's words as written.
 
 ### More pages, not in the menu yet
 

@@ -8,6 +8,7 @@ import { esc, today, toCSV, download, fmtDateTime } from '../util.js';
 import { icon } from '../icons.js';
 import { openDialog, closeDialog, toast, avatar } from '../ui.js';
 import { prefs, setPrefs } from '../prefs.js';
+import { t, langInfo } from '../i18n.js';
 
 const card = (ic, title, desc, attrs) => `
   <${attrs.startsWith('href') ? 'a' : 'button type="button"'} class="m-card m-link" ${attrs}>
@@ -23,15 +24,17 @@ export default {
     return `<a class="m-card me-card" href="#/profile">
       ${avatar(u.name, '', 'lg')}
       <span class="me-text"><b>${esc(u.name)}</b><small>${esc(ROLES[u.role].label)}, ${esc(store.settings().siteName)}</small></span>
-      <span class="me-edit">Edit</span>
+      <span class="me-edit">${t('Edit')}</span>
     </a>
     <div class="m-menu">
-      ${card('settings', 'App Settings', 'Text size and welcome screen', 'data-act="stApp"')}
-      ${card('database', 'Data & Storage', 'Report data and backup', 'data-act="stData"')}
+      ${card('languages', t('Language'), langInfo().native, 'data-act="pickLang"')}
+      ${card('graduation-cap', t('Safety induction'), t('Site rules in your own language'), 'href="#/induction"')}
+      ${card('settings', t('App Settings'), t('Text size and welcome screen'), 'data-act="stApp"')}
+      ${card('database', t('Data & Storage'), t('Report data and backup'), 'data-act="stData"')}
       ${isAdmin(u) ? card('shield-check', 'Administration', 'Users, access requests and email', 'href="#/admin"') : ''}
-      ${card('info', 'About', 'App version and information', 'data-act="stAbout"')}
+      ${card('info', t('About'), t('App version and information'), 'data-act="stAbout"')}
     </div>
-    <button type="button" class="m-btn ghost" data-act="signOut">${icon('log-out')}Sign out</button>`;
+    <button type="button" class="m-btn ghost" data-act="signOut">${icon('log-out')}${t('Sign out')}</button>`;
   },
 
   actions: {
@@ -47,7 +50,7 @@ export default {
             </div></fieldset>
           <label class="m-check"><input type="checkbox" name="welcome" ${p.welcome ? 'checked' : ''}>
             <span><b>Welcome screen</b><small>Show the Get Started screen before signing in</small></span></label>
-          <p class="m-note">Language: English. Email alerts for serious hazards are set by the site administrator.</p>
+          <p class="m-note">Email alerts for serious hazards are set by the site administrator.</p>
         </form>`,
         footer: `<button type="button" class="btn ghost" data-act="closeDialog">Cancel</button>
           <button type="submit" class="btn primary" form="stAppForm">Save</button>`

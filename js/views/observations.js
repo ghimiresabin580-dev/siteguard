@@ -1,6 +1,7 @@
 // Don't walk by: anyone can raise a hazard, near miss, unsafe act or good practice.
 // Leads assign it to a company with a due date and close it out with what was done.
 
+import { t, lang, langInfo, translateUrl } from '../i18n.js';
 import * as store from '../store.js';
 import { can } from '../auth.js';
 import { esc, today, daysUntil, timeAgo, fmtDateTime, fmtStamp, fmtDayShort, nowIso, toCSV, download } from '../util.js';
@@ -107,7 +108,10 @@ function detail(o) {
   ];
   return `
     <div class="detail-top">${sevBadge(o)} ${statusBadge(o)} ${o.due && o.status !== 'closed' ? `<span class="small">${dueText(o)}</span>` : ''}</div>
-    <p class="detail-lead">${esc(o.description)}</p>
+    ${o.description ? `<p class="detail-lead" ${o.lang ? `lang="${o.lang}"` : ''}>${esc(o.description)}</p>` : ''}
+    ${o.description && o.lang && o.lang !== lang() ? `<p class="tr-note">${icon('languages')}<span>${esc(t('Written in {lang}.', { lang: langInfo(o.lang).native }))}
+      <a href="${translateUrl(o.description, o.lang)}" target="_blank" rel="noopener">${esc(t('Translate to {lang}', { lang: langInfo().native }))}</a></span></p>` : ''}
+    ${o.voice ? `<h3 class="sub-head">${t('Voice note')}</h3><audio class="vn-play" controls data-audio="${o.voice}"></audio>` : ''}
     <dl class="facts cols">
       <div><dt>Type</dt><dd>${obsType(o.type).label}</dd></div>
       <div><dt>Where</dt><dd>${esc(zoneName(o.zoneId) || 'Site')}${o.lat ? `<br><a href="https://www.openstreetmap.org/?mlat=${o.lat}&mlon=${o.lon}#map=19/${o.lat}/${o.lon}" target="_blank" rel="noopener" class="small">GPS position</a>` : ''}</dd></div>

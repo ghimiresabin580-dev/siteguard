@@ -11,9 +11,11 @@ import { savePhoto, hydratePhotos } from '../photos.js';
 import { trIndex } from '../domain.js';
 import * as D from '../derive.js';
 import { notify } from '../monitor.js';
+import { t, lang } from '../i18n.js';
 
 const CATEGORY = { scaffold: 'height', ladder: 'height', ppe: 'ppe', excavation: 'height', fire: 'fire', electrical: 'electrical', housekeeping: 'housekeeping', plant: 'vehicles' };
 const GRADE_TEXT = { good: 'Good', fair: 'Needs attention', poor: 'Unsafe', none: 'No score' };
+const grade = s => t(GRADE_TEXT[C.grade(s)]);
 
 let run = null;   // { tpl, answers: { k: { r, note, photo } }, zoneId, notes, raise }
 
@@ -65,36 +67,36 @@ function hub() {
     <section class="m-card insp-sum">
       ${ring(avg, 76, 8)}
       <div class="insp-sum-text">
-        <b>${week.length ? `${week.length} inspection${week.length === 1 ? '' : 's'} this week` : 'No inspections this week'}</b>
-        <small>${avg == null ? 'Run a checklist to get a safety score.' : `Average score ${avg}%. ${failed ? `${failed} item${failed === 1 ? '' : 's'} failed.` : 'Nothing failed.'}`}</small>
+        <b>${week.length ? t('Inspections this week: {n}', { n: week.length }) : t('No inspections this week')}</b>
+        <small>${avg == null ? t('Run a checklist to get a safety score.') : `${t('Average score {n}%.', { n: avg })} ${failed ? t('Failed checks: {n}.', { n: failed }) : t('Nothing failed.')}`}</small>
       </div>
     </section>
 
-    <h2 class="sec-title">Start an inspection</h2>
-    <div class="tpl-grid">${C.TEMPLATES.map(t => {
-      const last = C.lastFor(t.key);
-      return `<a class="tpl" href="#/inspections/run/${t.key}">
-        <span class="tpl-ic t-${t.tone}">${icon(t.icon)}</span>
-        <b>${t.title}</b>
-        <small>${esc(t.every)}</small>
-        <em>${t.items.length} checks, ${last ? `last done ${timeAgo(last.createdAt)}` : 'not done yet'}</em>
+    <h2 class="sec-title">${t('Start an inspection')}</h2>
+    <div class="tpl-grid">${C.TEMPLATES.map(tp => {
+      const last = C.lastFor(tp.key);
+      return `<a class="tpl" href="#/inspections/run/${tp.key}">
+        <span class="tpl-ic t-${tp.tone}">${icon(tp.icon)}</span>
+        <b>${t(tp.title)}</b>
+        <small>${esc(t(tp.every))}</small>
+        <em>${t('Checks: {n}', { n: tp.items.length })}${last ? '' : `, ${t('not done yet')}`}</em>
       </a>`;
     }).join('')}</div>
 
     ${siteChecks()}
 
-    <h2 class="sec-title">Recent inspections</h2>
+    <h2 class="sec-title">${t('Recent inspections')}</h2>
     <div class="m-card list">${list.length ? list.slice(0, 12).map(i => {
-      const t = C.template(i.template);
+      const tp = C.template(i.template);
       const fails = Object.values(i.answers).filter(a => a.r === 'fail').length;
       return `<button type="button" class="h-row" data-act="inspOpen" data-id="${i.id}">
-        <span class="thumb thumb-ic tint-${C.grade(i.score)}">${icon(t?.icon || 'clipboard-check')}</span>
-        <span class="h-main"><b>${esc(t?.title || 'Inspection')}${i.zoneId ? `, ${esc(store.get('items', i.zoneId)?.name || '')}` : ''}</b>
-          <small>${H.when(i)} by ${esc(i.by)}</small>
-          <small class="${fails ? 'txt-bad' : 'txt-ok'}">${fails ? `${fails} failed` : 'All passed'}</small></span>
+        <span class="thumb thumb-ic tint-${C.grade(i.score)}">${icon(tp?.icon || 'clipboard-check')}</span>
+        <span class="h-main"><b>${esc(tp ? t(tp.title) : t('Inspection'))}${i.zoneId ? `, ${esc(store.get('items', i.zoneId)?.name || '')}` : ''}</b>
+          <small>${H.when(i)}, ${esc(i.by)}</small>
+          <small class="${fails ? 'txt-bad' : 'txt-ok'}">${fails ? t('Failed: {n}', { n: fails }) : t('All passed')}</small></span>
         ${scorePill(i.score)}
         <span class="h-go">${icon('chevron-right')}</span></button>`;
-    }).join('') : '<p class="m-empty">Finished inspections appear here.</p>'}</div>`;
+    }).join('') : `<p class="m-empty">${t('Finished inspections appear here.')}</p>`}</div>`;
 }
 
 // ---------- running a checklist ----------
@@ -103,7 +105,7 @@ function answered() { return Object.values(run.answers).filter(a => a.r).length;
 function progressHtml() {
   const n = run.tpl.items.length, done = answered();
   const s = C.score(run.answers);
-  return `<div class="run-prog-row"><span><b>${done}</b> of ${n} answered</span>${s == null ? '' : scorePill(s)}</div>
+  return `<div class="run-prog-row"><span>${t('Answered: {done} of {n}', { done: `<b>${done}</b>`, n })}</span>${s == null ? '' : scorePill(s)}</div>
     <span class="run-bar"><i style="width:${(100 * done / n).toFixed(1)}%"></i></span>`;
 }
 
@@ -112,35 +114,35 @@ function itemHtml(k) {
   const a = run.answers[k] || {};
   const btn = (r, label, ic) => `<button type="button" class="ans ans-${r} ${a.r === r ? 'on' : ''}" data-act="inspAnswer" data-k="${k}" data-r="${r}" aria-pressed="${a.r === r}">${icon(ic)}${label}</button>`;
   return `<li class="ck ${a.r ? 'is-' + a.r : ''}" id="ck${k}">
-    <p class="ck-q"><span class="ck-n">${k + 1}</span><span>${esc(it.t)}${it.critical ? '<em class="crit">Critical</em>' : ''}</span></p>
-    <div class="ans-row" role="group" aria-label="Answer for check ${k + 1}">
-      ${btn('pass', 'Pass', 'check')}${btn('fail', 'Fail', 'x')}${btn('na', 'N/A', 'circle-dot')}
+    <p class="ck-q"><span class="ck-n">${k + 1}</span><span>${esc(t(it.t))}${it.critical ? `<em class="crit">${t('Critical')}</em>` : ''}</span></p>
+    <div class="ans-row" role="group" aria-label="${t('Answer for check {n}', { n: k + 1 })}">
+      ${btn('pass', t('Pass'), 'check')}${btn('fail', t('Fail'), 'x')}${btn('na', t('N/A'), 'circle-dot')}
     </div>
     ${a.r === 'fail' ? `<div class="ck-fail">
-      <textarea rows="2" maxlength="300" placeholder="What is wrong?" data-change="inspNote" data-live data-k="${k}" aria-label="What is wrong with check ${k + 1}">${esc(a.note || '')}</textarea>
+      <textarea rows="2" maxlength="300" placeholder="${t('What is wrong? Any language is fine.')}" data-change="inspNote" data-live data-k="${k}" aria-label="What is wrong with check ${k + 1}">${esc(a.note || '')}</textarea>
       ${a.photo ? `<span class="ph-tile sm"><img data-photo="${a.photo}" alt="Photo for check ${k + 1}">
         <button type="button" class="ph-x" data-act="inspPhotoRemove" data-k="${k}" aria-label="Remove photo">${icon('x')}</button></span>`
-        : `<label class="ph-tile sm ph-add">${icon('camera')}<span>Photo</span><input type="file" accept="image/*" capture="environment" hidden data-change="inspPhoto" data-k="${k}"></label>`}
+        : `<label class="ph-tile sm ph-add">${icon('camera')}<span>${t('Photo')}</span><input type="file" accept="image/*" capture="environment" hidden data-change="inspPhoto" data-k="${k}"></label>`}
     </div>` : ''}
   </li>`;
 }
 
 function runHtml() {
-  const t = run.tpl;
+  const tp = run.tpl;
   return `<div class="run">
     <header class="run-head m-card">
-      <span class="tpl-ic lg t-${t.tone}">${icon(t.icon)}</span>
-      <div><b>${t.title} inspection</b><small>${t.items.length} checks. ${esc(t.every)}.</small></div>
+      <span class="tpl-ic lg t-${tp.tone}">${icon(tp.icon)}</span>
+      <div><b>${t(tp.title)}</b><small>${t('Checks: {n}', { n: tp.items.length })}. ${esc(t(tp.every))}.</small></div>
     </header>
     <div class="run-prog" id="runProg">${progressHtml()}</div>
-    <label class="m-field"><span>Location</span><span class="sel-ic">${icon('map-pin')}</span>
-      <select class="with-ic" data-change="inspZone">${options(places(), run.zoneId || '', { blank: 'Whole site' })}</select></label>
-    <ol class="ck-list" id="ckList">${t.items.map((_, k) => itemHtml(k)).join('')}</ol>
-    <label class="m-field"><span>Notes (optional)</span>
-      <textarea rows="2" maxlength="400" data-change="inspNotes" data-live placeholder="Anything else the next person should know">${esc(run.notes || '')}</textarea></label>
+    <label class="m-field"><span>${t('Location')}</span><span class="sel-ic">${icon('map-pin')}</span>
+      <select class="with-ic" data-change="inspZone">${options(places(), run.zoneId || '', { blank: t('Whole site') })}</select></label>
+    <ol class="ck-list" id="ckList">${tp.items.map((_, k) => itemHtml(k)).join('')}</ol>
+    <label class="m-field"><span>${t('Notes (optional)')}</span>
+      <textarea rows="2" maxlength="400" data-change="inspNotes" data-live placeholder="${t('Anything else the next person should know')}">${esc(run.notes || '')}</textarea></label>
     ${can('obs.create') ? `<label class="m-check"><input type="checkbox" data-change="inspRaise" ${run.raise ? 'checked' : ''}>
-      <span><b>Report failed checks as hazards</b><small>Each failed check goes to View Reports so it gets fixed.</small></span></label>` : ''}
-    <button type="button" class="m-btn" data-act="inspFinish">${icon('clipboard-check')}Finish inspection</button>
+      <span><b>${t('Report failed checks as hazards')}</b><small>${t('Each failed check goes to View Reports so it gets fixed.')}</small></span></label>` : ''}
+    <button type="button" class="m-btn" data-act="inspFinish">${icon('clipboard-check')}${t('Finish inspection')}</button>
   </div>`;
 }
 
@@ -152,41 +154,41 @@ function refreshItem(k) {
 
 // ---------- finished inspection ----------
 function detail(i) {
-  const t = C.template(i.template);
+  const tp = C.template(i.template);
   const vals = Object.values(i.answers);
   const count = r => vals.filter(a => a.r === r).length;
   return `<div class="insp-detail">
     <div class="insp-sum flat">${ring(i.score, 84, 9)}
-      <div class="insp-sum-text"><b>${GRADE_TEXT[C.grade(i.score)]}</b>
-        <small>${count('pass')} passed, ${count('fail')} failed, ${count('na')} not applicable</small></div></div>
+      <div class="insp-sum-text"><b>${grade(i.score)}</b>
+        <small>${t('Passed {p}, failed {f}, not applicable {n}', { p: count('pass'), f: count('fail'), n: count('na') })}</small></div></div>
     <dl class="m-facts">
-      <div><dt>Location</dt><dd>${esc(store.get('items', i.zoneId)?.name || 'Whole site')}</dd></div>
-      <div><dt>Inspected by</dt><dd>${esc(i.by)}</dd></div>
-      <div><dt>When</dt><dd>${fmtStamp(i.createdAt)}</dd></div>
+      <div><dt>${t('Location')}</dt><dd>${esc(store.get('items', i.zoneId)?.name || t('Whole site'))}</dd></div>
+      <div><dt>${t('Inspected by')}</dt><dd>${esc(i.by)}</dd></div>
+      <div><dt>${t('When')}</dt><dd>${fmtStamp(i.createdAt)}</dd></div>
     </dl>
-    <ol class="res-list">${(t?.items || []).map((it, k) => {
+    <ol class="res-list">${(tp?.items || []).map((it, k) => {
       const a = i.answers[k] || {};
       return `<li class="res res-${a.r || 'na'}"><span class="res-ic">${icon(a.r === 'pass' ? 'check' : a.r === 'fail' ? 'x' : 'circle-dot')}</span>
-        <div><p>${esc(it.t)}</p>${a.note ? `<small>${esc(a.note)}</small>` : ''}${a.photo ? `<img class="res-ph" data-photo="${a.photo}" alt="">` : ''}</div></li>`;
+        <div><p>${esc(t(it.t))}</p>${a.note ? `<small>${esc(a.note)}</small>` : ''}${a.photo ? `<img class="res-ph" data-photo="${a.photo}" alt="">` : ''}</div></li>`;
     }).join('')}</ol>
     ${i.notes ? `<p class="m-note">${esc(i.notes)}</p>` : ''}
-    ${i.hazards?.length ? `<p class="m-note">Reported as hazards: ${i.hazards.map(id => { const o = store.get('observations', id); return o ? `<a href="#/hazards/${o.id}" data-act="closeDialog">${esc(o.ref)}</a>` : ''; }).join(', ')}</p>` : ''}
+    ${i.hazards?.length ? `<p class="m-note">${t('Reported as hazards:')} ${i.hazards.map(id => { const o = store.get('observations', id); return o ? `<a href="#/hazards/${o.id}" data-act="closeDialog">${esc(o.ref)}</a>` : ''; }).join(', ')}</p>` : ''}
   </div>`;
 }
 
 function openInspection(id) {
   const i = store.get('inspections', id);
   if (!i) return toast('That inspection was not found.', 'err');
-  const t = C.template(i.template);
-  openDialog({ title: `${esc(t?.title || 'Inspection')} inspection`, label: esc(i.ref), body: detail(i), panel: true });
+  const tp = C.template(i.template);
+  openDialog({ title: esc(tp ? t(tp.title) : t('Inspection')), label: esc(i.ref), body: detail(i), panel: true });
   hydratePhotos(document.getElementById('dlg'));
 }
 
 export default {
   meta: { key: 'inspections', label: 'Inspections', icon: 'clipboard-check' },
   header: ctx => {
-    const t = ctx.route.params[0] === 'run' && C.template(ctx.route.params[1]);
-    return { title: t ? `${t.title} Inspection` : 'Inspections' };
+    const tp = ctx.route.params[0] === 'run' && C.template(ctx.route.params[1]);
+    return { title: tp ? t(tp.title) : 'Inspections' };
   },
 
   render(ctx) {
@@ -220,7 +222,7 @@ export default {
       if (left) {
         const first = run.tpl.items.findIndex((_, k) => !run.answers[k]?.r);
         document.getElementById(`ck${first}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        return toast(`Answer every check first. ${left} left.`, 'err');
+        return toast(t('Answer every check first. Left: {n}.', { n: left }), 'err');
       }
       const user = ctx.user;
       el.disabled = true;
@@ -235,9 +237,10 @@ export default {
           const a = answers[k];
           if (a.r !== 'fail') return;
           const o = store.insert('observations', {
-            ref: store.nextRef('DWB'), type: 'hazard', title: a.note.trim() ? a.note.trim().slice(0, 80) : `Failed ${run.tpl.title.toLowerCase()} check: ${it.t.charAt(0).toLowerCase()}${it.t.slice(1)}`,
+            ref: store.nextRef('DWB'), type: 'hazard', lang: a.note.trim() ? lang() : 'en',
+            title: a.note.trim() ? '' : `Failed ${run.tpl.title.toLowerCase()} check: ${it.t.charAt(0).toLowerCase()}${it.t.slice(1)}`,
             category: CATEGORY[run.tpl.key], severity: it.critical ? 'high' : 'medium', zoneId: rec.zoneId,
-            description: `Failed in ${run.tpl.title.toLowerCase()} inspection ${rec.ref}: ${it.t}.${a.note ? ` ${a.note}` : ''}`, action: '',
+            description: a.note.trim() || `Failed in ${run.tpl.title.toLowerCase()} inspection ${rec.ref}: ${it.t}.`, action: '',
             reportedBy: user.name, reportedById: user.id, status: 'open', contractorId: null, due: null, assignedAt: null, assignedBy: null,
             closedAt: null, closedBy: null, closeNote: '', photos: a.photo ? [a.photo] : [], closePhoto: null, lat: null, lon: null, inspectionId: rec.id
           }, { front: true });
@@ -248,7 +251,7 @@ export default {
       }
       store.audit(user, 'Finished inspection', `${rec.ref} ${run.tpl.title}, ${rec.score ?? '–'} %`);
       run = null;
-      toast(`${rec.ref} saved${hazards.length ? `, ${hazards.length} hazard${hazards.length === 1 ? '' : 's'} reported` : ''}.`, 'ok', 5000);
+      toast(`${t('{ref} saved.', { ref: rec.ref })}${hazards.length ? ' ' + t('Hazards reported: {n}.', { n: hazards.length }) : ''}`, 'ok', 5000);
       ctx.go('#/inspections');
       setTimeout(() => openInspection(rec.id), 250);
     }

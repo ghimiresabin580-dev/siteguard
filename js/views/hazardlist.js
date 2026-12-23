@@ -6,6 +6,7 @@ import { icon } from '../icons.js';
 import { openDialog, closeDialog, options } from '../ui.js';
 import { openDetail } from './observations.js';
 import { hydratePhotos } from '../photos.js';
+import { t } from '../i18n.js';
 
 const STATUS_KEYS = ['all', 'open', 'progress', 'closed'];
 const filter = { status: 'all', q: '', risk: '', category: '' };
@@ -21,13 +22,13 @@ function listHtml() {
   const n = s => base.filter(o => s === 'all' || o.status === s).length;
   const list = all.filter(matches);
   const chips = [['all', 'All'], ['open', 'Open'], ['progress', 'In Progress'], ['closed', 'Resolved']]
-    .map(([k, label]) => `<button type="button" class="chip ${filter.status === k ? 'on' : ''}" data-act="hlStatus" data-key="${k}" aria-pressed="${filter.status === k}">${label} (${n(k)})</button>`).join('');
+    .map(([k, label]) => `<button type="button" class="chip ${filter.status === k ? 'on' : ''}" data-act="hlStatus" data-key="${k}" aria-pressed="${filter.status === k}">${t(label)} (${n(k)})</button>`).join('');
   const extra = [filter.risk && H.RISK[filter.risk].label, filter.category && H.CATEGORIES.find(c => c.key === filter.category).label].filter(Boolean);
   return `
     <div class="chips" role="group" aria-label="Status">${chips}</div>
-    ${extra.length ? `<p class="m-filtered">Filtered: ${extra.map(esc).join(', ')} <button type="button" class="link-btn" data-act="hlClear">Clear</button></p>` : ''}
-    <div class="m-card list">${list.length ? list.map(o => H.row(o)).join('') : '<p class="m-empty">No reports match.</p>'}</div>
-    ${list.length ? `<p class="m-foot">${list.length} of ${all.length} reports</p>` : ''}`;
+    ${extra.length ? `<p class="m-filtered">${t('Filtered:')} ${extra.map(esc).join(', ')} <button type="button" class="link-btn" data-act="hlClear">${t('Clear')}</button></p>` : ''}
+    <div class="m-card list">${list.length ? list.map(o => H.row(o)).join('') : `<p class="m-empty">${t('No reports match.')}</p>`}</div>
+    ${list.length ? `<p class="m-foot">${t('Reports shown: {n} of {all}', { n: list.length, all: all.length })}</p>` : ''}`;
 }
 
 export default {
@@ -40,7 +41,7 @@ export default {
   render: ctx => {
     const p = ctx.route.params[0];
     if (STATUS_KEYS.includes(p)) filter.status = p;
-    return `<label class="m-search">${icon('search')}<input type="search" placeholder="Search reports..." value="${esc(filter.q)}" data-change="hlSearch" data-live aria-label="Search reports"></label>
+    return `<label class="m-search">${icon('search')}<input type="search" placeholder="${t('Search reports…')}" value="${esc(filter.q)}" data-change="hlSearch" data-live aria-label="${t('Search reports…')}"></label>
       <div id="hlList">${listHtml()}</div>`;
   },
   update() { const el = document.getElementById('hlList'); if (el) { el.innerHTML = listHtml(); hydratePhotos(el); } },

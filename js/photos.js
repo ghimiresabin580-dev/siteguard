@@ -45,6 +45,20 @@ export async function savePhoto(file) {
   return id;
 }
 
+// Any other recording (a voice note), stored as it is
+export async function saveBlob(blob, prefix = 'vn') {
+  const id = prefix + '-' + (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36));
+  const db = await open();
+  if (db) {
+    await new Promise((res, rej) => {
+      const tx = db.transaction('photos', 'readwrite');
+      tx.objectStore('photos').put(blob, id);
+      tx.oncomplete = res; tx.onerror = () => rej(tx.error);
+    });
+  } else memory.set(id, blob);
+  return id;
+}
+
 export async function photoUrl(id) {
   if (!id) return null;
   if (urls.has(id)) return urls.get(id);
@@ -75,5 +89,10 @@ export function hydratePhotos(root = document) {
     const url = await photoUrl(img.dataset.photo);
     if (url) img.src = url;
     else img.replaceWith(Object.assign(document.createElement('span'), { className: 'photo-missing', textContent: 'Photo not on this device' }));
+  });
+  root.querySelectorAll('audio[data-audio]:not([src])').forEach(async el => {
+    const url = await photoUrl(el.dataset.audio);
+    if (url) el.src = url;
+    else el.replaceWith(Object.assign(document.createElement('span'), { className: 'photo-missing', textContent: 'Voice note not on this device' }));
   });
 }

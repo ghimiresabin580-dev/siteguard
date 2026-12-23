@@ -36,16 +36,18 @@ import hazardMap from './views/hazardmap.js';
 import stats from './views/stats.js';
 import settings from './views/settings.js';
 import { prefs, applyPrefs } from './prefs.js';
+import induction from './views/induction.js';
+import { t, applyLang, setLang, langButtons, langInfo } from './i18n.js';
 
-const VIEWS = { home, overview, report, hazards, sitemap: hazardMap, stats, settings, dashboard, meeting, map: sitemap, lookahead, deliveries, observations, spa, permits, inspections, checks, plant, workforce, reports, contacts, profile, admin };
+const VIEWS = { home, overview, report, induction, hazards, sitemap: hazardMap, stats, settings, dashboard, meeting, map: sitemap, lookahead, deliveries, observations, spa, permits, inspections, checks, plant, workforce, reports, contacts, profile, admin };
 
 // The screens of the new design. Every other page still works from links and opens
 // in a wider layout; add it to the home menu when it should be shown again.
-const MAIN = new Set(['home', 'overview', 'report', 'hazards', 'sitemap', 'stats', 'settings', 'inspections', 'checks']);
+const MAIN = new Set(['home', 'overview', 'report', 'hazards', 'sitemap', 'stats', 'settings', 'inspections', 'checks', 'induction']);
 
 // Bottom bar on phones. "Report" sits in the middle as the main action.
 const TABS = [
-  ['home', '#/home', 'layout-dashboard', 'Home', ['home', 'overview', 'stats', 'settings', 'profile']],
+  ['home', '#/home', 'layout-dashboard', 'Home', ['home', 'overview', 'stats', 'settings', 'profile', 'induction']],
   ['hazards', '#/hazards', 'clipboard-list', 'Reports', ['hazards']],
   ['report', '#/report', 'plus', 'Report', ['report']],
   ['inspections', '#/inspections', 'clipboard-check', 'Inspect', ['inspections', 'checks']],
@@ -102,6 +104,7 @@ function show() {
 
 function renderHeader(withActions = true) {
   const head = current.header ? current.header(ctx) : { title: current.meta.label };
+  head.title = t(head.title);
   $('#pageTitle').textContent = head.title;
   const main = MAIN.has(current.meta.key);
   $('#pageSub').textContent = main ? '' : head.sub || '';
@@ -150,7 +153,7 @@ function renderChrome() {
   $('#tabbar').innerHTML = TABS.filter(t => t[0] !== 'report' || auth.can('obs.create', user)).map(([key, href, ic, label, views]) => {
     const on = views.includes(route.view);
     return `<a class="tb ${key === 'report' ? 'tb-main' : ''} ${on ? 'on' : ''}" href="${href}" ${on ? 'aria-current="page"' : ''}>
-      <span class="tb-ic">${icon(ic)}</span><span class="tb-l">${label}</span></a>`;
+      <span class="tb-ic">${icon(ic)}</span><span class="tb-l">${t(label)}</span></a>`;
   }).join('');
   const unread = unreadCount(user);
   $('#bellCount').textContent = unread > 9 ? '9+' : unread;
@@ -249,6 +252,7 @@ Object.assign(ACTIONS, {
   goBack: () => {
     $$('.pop').forEach(p => { p.hidden = true; });
     const up = { profile: '#/settings', admin: '#/settings', checks: '#/inspections' };
+    if (route.view === 'induction' && route.params[0]) return ctx.go('#/induction');
     if (route.view === 'inspections' && route.params[0] === 'run') return ctx.go('#/inspections');
     ctx.go(up[route.view] || '#/home');
   },
@@ -271,7 +275,22 @@ Object.assign(ACTIONS, {
     el.innerHTML = icon(show ? 'eye-off' : 'eye');
     el.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
   },
-  loginPanel: el => renderLogin(el.dataset.panel)
+  loginPanel: el => renderLogin(el.dataset.panel),
+  // language, from the welcome screen, Home, Settings or the induction
+  chooseLang: el => { closeDialog(); setLang(el.dataset.lang); },
+  pickLang: () => openDialog({
+    title: t('Language'),
+    body: `<p class="m-note">${t('Choose the language you read best. It is saved on this device.')}</p>
+      <div class="lang-grid">${langButtons()}</div>`
+  })
+});
+
+// Redraw what is on screen in the new language
+window.addEventListener('langchange', () => {
+  if (auth.currentUser() && !$('#app').hidden) { renderChrome(); renderView(); }
+  else if ($('#login').querySelector('.splash')) renderSplash();
+  else renderLogin('signin');
+  toast(t('Language: {lang}', { lang: langInfo().native }), 'ok', 2000);
 });
 
 Object.assign(SUBMITS, {
@@ -340,9 +359,10 @@ function renderSplash() {
       <div class="splash-in">
         ${logo('splash-logo')}
         <h1 class="splash-name">Site<span>Guard</span></h1>
-        <p class="splash-tag">Construction Site Safety</p>
+        <p class="splash-tag">${t('Construction Site Safety')}</p>
       </div>
-      <button type="button" class="splash-go" data-act="getStarted">Get Started ${icon('arrow-right')}</button>
+      <div class="splash-lang" role="group" aria-label="${t('Choose your language')}">${langButtons('lang-pill')}</div>
+      <button type="button" class="splash-go" data-act="getStarted">${t('Get Started')} ${icon('arrow-right')}</button>
     </div>`;
 }
 
@@ -551,9 +571,10 @@ document.addEventListener('submit', async e => {
   const invalid = [...form.elements].find(el => el.willValidate && !el.checkValidity());
   if (invalid) {
     invalid.focus();
-    const label = (invalid.closest('label, fieldset')?.querySelector('.field-label, .m-field > span:first-child, .m-field > legend')?.textContent || 'This field').replace('*', '').trim();
-    if (invalid.type === 'checkbox') toast('Tick every box that is needed before saving.', 'err');
-    else toast(invalid.validity.valueMissing ? `${label}: fill this in.` : `${label}: ${invalid.validationMessage}`, 'err');
+    const label = (invalid.closest(invalid.type === 'radio' ? 'fieldset' : 'label, fieldset')?.querySelector('.field-label, .m-field > span:first-child, .m-field > legend')?.textContent || t('This field')).replace('*', '').trim();
+    if (invalid.type === 'checkbox') toast(t('Tick every box that is needed before saving.'), 'err');
+    else if (invalid.type === 'radio') toast(t('{label}: choose one.', { label }), 'err');
+    else toast(invalid.validity.valueMissing ? t('{label}: fill this in.', { label }) : `${label}: ${invalid.validationMessage}`, 'err');
     return;
   }
   const btn = e.submitter || form.querySelector('[type=submit]') || document.querySelector(`[form="${form.id}"][type=submit]`);
@@ -605,6 +626,7 @@ try {
 setupDialog();
 setupTooltips();
 applyPrefs();
+applyLang();
 $('#brandLogo').innerHTML = logo('brand-logo');
 $('#backBtn').innerHTML = icon('arrow-left');
 store.onChange(debounce(() => { if (!$('#app').hidden) renderChrome(); }, 50));
