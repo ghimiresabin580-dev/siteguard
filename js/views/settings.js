@@ -9,6 +9,7 @@ import { icon } from '../icons.js';
 import { openDialog, closeDialog, toast, avatar } from '../ui.js';
 import { prefs, setPrefs } from '../prefs.js';
 import { t, langInfo } from '../i18n.js';
+import { installed, canPrompt, isIOS, promptInstall } from '../install.js';
 
 const card = (ic, title, desc, attrs) => `
   <${attrs.startsWith('href') ? 'a' : 'button type="button"'} class="m-card m-link" ${attrs}>
@@ -29,6 +30,7 @@ export default {
     <div class="m-menu">
       ${card('languages', t('Language'), langInfo().native, 'data-act="pickLang"')}
       ${card('graduation-cap', t('Safety induction'), t('Site rules in your own language'), 'href="#/induction"')}
+      ${installed() ? '' : card('download', t('Install the app'), t('Use SiteGuard like a phone app, also offline'), 'data-act="stInstall"')}
       ${card('settings', t('App Settings'), t('Text size and welcome screen'), 'data-act="stApp"')}
       ${card('database', t('Data & Storage'), t('Report data and backup'), 'data-act="stData"')}
       ${isAdmin(u) ? card('shield-check', 'Administration', 'Users, access requests and email', 'href="#/admin"') : ''}
@@ -38,6 +40,17 @@ export default {
   },
 
   actions: {
+    async stInstall() {
+      if (canPrompt()) { await promptInstall(); return; }
+      openDialog({
+        title: t('Install the app'),
+        body: `<p class="m-note">${t('SiteGuard then opens from your home screen like any app, and works without a connection.')}</p>
+          <ol class="steps-list">
+            ${isIOS() ? `<li>${t('In Safari, tap the Share button.')}</li><li>${t('Choose Add to Home Screen, then Add.')}</li>`
+              : `<li>${t('Open the browser menu (⋮ or ⋯).')}</li><li>${t('Choose Install app or Add to Home screen.')}</li><li>${t('On a computer, you can also use the install icon in the address bar.')}</li>`}
+          </ol>`
+      });
+    },
     stApp() {
       const p = prefs();
       openDialog({

@@ -251,7 +251,18 @@ export default {
   "Seat belt is fitted and worn": "Turvavyö on asennettu ja käytössä",
   "No hydraulic or fuel leaks": "Ei hydrauliikka- tai polttoainevuotoja",
   "Operator holds a valid card for this machine": "Kuljettajalla on voimassa oleva pätevyys tähän koneeseen",
-  "Exclusion zone or banksman is in place": "Vaara-alue on rajattu tai opastaja on paikalla"
+  "Exclusion zone or banksman is in place": "Vaara-alue on rajattu tai opastaja on paikalla",
+  "SiteGuard is installed. Open it from your home screen.": "SiteGuard on asennettu. Avaa se aloitusnäytöltä.",
+  "You are offline. Your work is saved on this device.": "Ei verkkoyhteyttä. Työsi tallentuu tähän laitteeseen.",
+  "Back online.": "Yhteys palasi.",
+  "Install the app": "Asenna sovellus",
+  "Use SiteGuard like a phone app, also offline": "Käytä SiteGuardia puhelinsovelluksena, myös ilman verkkoa",
+  "SiteGuard then opens from your home screen like any app, and works without a connection.": "SiteGuard aukeaa silloin aloitusnäytöltä kuten mikä tahansa sovellus ja toimii ilman verkkoyhteyttä.",
+  "In Safari, tap the Share button.": "Napauta Safarissa Jaa-painiketta.",
+  "Choose Add to Home Screen, then Add.": "Valitse Lisää Koti-valikkoon ja sitten Lisää.",
+  "Open the browser menu (⋮ or ⋯).": "Avaa selaimen valikko (⋮ tai ⋯).",
+  "Choose Install app or Add to Home screen.": "Valitse Asenna sovellus tai Lisää aloitusnäytölle.",
+  "On a computer, you can also use the install icon in the address bar.": "Tietokoneella voit käyttää myös osoiterivin asennuskuvaketta."
  },
  "uk": {
   "Language": "Мова",
@@ -502,7 +513,18 @@ export default {
   "Seat belt is fitted and worn": "Пасок безпеки є і пристебнутий",
   "No hydraulic or fuel leaks": "Немає витоків гідравліки чи пального",
   "Operator holds a valid card for this machine": "Оператор має чинне посвідчення на цю машину",
-  "Exclusion zone or banksman is in place": "Є огороджена зона або сигнальник"
+  "Exclusion zone or banksman is in place": "Є огороджена зона або сигнальник",
+  "SiteGuard is installed. Open it from your home screen.": "SiteGuard встановлено. Відкривайте його з головного екрана.",
+  "You are offline. Your work is saved on this device.": "Немає з’єднання. Ваша робота зберігається на цьому пристрої.",
+  "Back online.": "З’єднання відновлено.",
+  "Install the app": "Встановити застосунок",
+  "Use SiteGuard like a phone app, also offline": "Користуйтеся SiteGuard як застосунком, навіть без інтернету",
+  "SiteGuard then opens from your home screen like any app, and works without a connection.": "Тоді SiteGuard відкриватиметься з головного екрана, як будь-який застосунок, і працюватиме без інтернету.",
+  "In Safari, tap the Share button.": "У Safari натисніть кнопку «Поділитися».",
+  "Choose Add to Home Screen, then Add.": "Оберіть «На початковий екран», потім «Додати».",
+  "Open the browser menu (⋮ or ⋯).": "Відкрийте меню браузера (⋮ або ⋯).",
+  "Choose Install app or Add to Home screen.": "Оберіть «Установити застосунок» або «Додати на головний екран».",
+  "On a computer, you can also use the install icon in the address bar.": "На комп’ютері можна також натиснути значок встановлення в адресному рядку."
  },
  "ne": {
   "Language": "भाषा",
@@ -753,6 +775,17 @@ export default {
   "Seat belt is fitted and worn": "सिट बेल्ट जडान गरिएको र लगाइएको छ",
   "No hydraulic or fuel leaks": "हाइड्रोलिक वा इन्धन चुहिएको छैन",
   "Operator holds a valid card for this machine": "चालकसँग यो मेसिनको मान्य कार्ड छ",
-  "Exclusion zone or banksman is in place": "प्रतिबन्धित क्षेत्र वा संकेतकर्ता छ"
+  "Exclusion zone or banksman is in place": "प्रतिबन्धित क्षेत्र वा संकेतकर्ता छ",
+  "SiteGuard is installed. Open it from your home screen.": "SiteGuard इन्स्टल भयो। यसलाई होम स्क्रिनबाट खोल्नुहोस्।",
+  "You are offline. Your work is saved on this device.": "इन्टरनेट छैन। तपाईंको काम यही उपकरणमा सुरक्षित हुन्छ।",
+  "Back online.": "इन्टरनेट फर्कियो।",
+  "Install the app": "एप इन्स्टल गर्नुहोस्",
+  "Use SiteGuard like a phone app, also offline": "SiteGuard लाई फोन एप जस्तै प्रयोग गर्नुहोस्, इन्टरनेट बिना पनि",
+  "SiteGuard then opens from your home screen like any app, and works without a connection.": "त्यसपछि SiteGuard अरू एप जस्तै होम स्क्रिनबाट खुल्छ र इन्टरनेट बिना पनि चल्छ।",
+  "In Safari, tap the Share button.": "Safari मा \"Share\" बटन थिच्नुहोस्।",
+  "Choose Add to Home Screen, then Add.": "\"Add to Home Screen\" छान्नुहोस्, त्यसपछि \"Add\"।",
+  "Open the browser menu (⋮ or ⋯).": "ब्राउजरको मेनु खोल्नुहोस् (⋮ वा ⋯)।",
+  "Choose Install app or Add to Home screen.": "\"Install app\" वा \"Add to Home screen\" छान्नुहोस्।",
+  "On a computer, you can also use the install icon in the address bar.": "कम्प्युटरमा ठेगाना पट्टीको इन्स्टल आइकन पनि प्रयोग गर्न सक्नुहुन्छ।"
  }
 };

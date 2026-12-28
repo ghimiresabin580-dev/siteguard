@@ -38,6 +38,7 @@ import settings from './views/settings.js';
 import { prefs, applyPrefs } from './prefs.js';
 import induction from './views/induction.js';
 import { t, applyLang, setLang, langButtons, langInfo } from './i18n.js';
+import { setupInstall } from './install.js';
 
 const VIEWS = { home, overview, report, induction, hazards, sitemap: hazardMap, stats, settings, dashboard, meeting, map: sitemap, lookahead, deliveries, observations, spa, permits, inspections, checks, plant, workforce, reports, contacts, profile, admin };
 
@@ -113,7 +114,7 @@ function renderHeader(withActions = true) {
     $('#subActions').innerHTML = main ? '' : head.actions || '';
   }
   $('#subbar').hidden = main || (!head.sub && !head.actions);
-  document.title = `${head.title} - ${CONFIG.app}`;
+  document.title = head.title === CONFIG.app ? CONFIG.app : `${head.title} - ${CONFIG.app}`;
 }
 
 function renderView() {
@@ -627,6 +628,7 @@ setupDialog();
 setupTooltips();
 applyPrefs();
 applyLang();
+setupInstall();
 $('#brandLogo').innerHTML = logo('brand-logo');
 $('#backBtn').innerHTML = icon('arrow-left');
 store.onChange(debounce(() => { if (!$('#app').hidden) renderChrome(); }, 50));

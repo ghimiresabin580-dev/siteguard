@@ -941,6 +941,8 @@ dialog:not(.panel) .dlg-shell { max-height: calc(100vh - 32px); }
   .table td[data-label] { display: flex; gap: 10px; align-items: baseline; }
   .table td[data-label]::before { content: attr(data-label); flex: 0 0 96px; color: var(--muted); font-size: 13px; }
   .table td[data-label] > small.block { display: inline; margin-left: 6px; }
+  .table td[data-label] { flex-wrap: wrap; row-gap: 0; }
+  .table td.nowrap { white-space: normal; }
   .table .what { max-width: none; }
   .row-actions { text-align: left; padding-top: 6px !important; }
   .table.steps tr { border-bottom: 1px solid var(--line); }
@@ -1557,3 +1559,4 @@ body[data-layout="main"]:is([data-view="home"], [data-view="overview"], [data-vi
 .tb { min-width: 0; }
 .tb-l { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 html[lang="uk"] .tb-l, html[lang="fi"] .tb-l { font-size: 11.5px; }
+.steps-list { margin: 8px 0 0; padding-left: 22px; display: grid; gap: 8px; font-size: 16px; line-height: 1.45; }

@@ -4,7 +4,7 @@
 
 export const CONFIG = {
   app: 'SiteGuard',
-  version: '3.0',
+  version: '3.1',
 
   site: {
     name: 'Malmi Airfield',
